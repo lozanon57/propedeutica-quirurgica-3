@@ -19,6 +19,9 @@ export const fmtTime = (sec = 0) => {
 
 export const LETTERS = ["A", "B", "C", "D"];
 
+// Algunas explicaciones ya empiezan por "Correcta:" o "Falsa:"; la interfaz pone su propia etiqueta.
+export const stripVerdict = (s = "") => s.replace(/^(correcta|falsa|incorrecta)\s*[:.]\s*/i, "");
+
 export function toast(msg) {
   const t = document.createElement("div");
   t.className = "toast";

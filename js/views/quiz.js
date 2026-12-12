@@ -1,5 +1,5 @@
 // Autoevaluación: test de 4 opciones, respuesta corta (3-7 palabras) y desarrollo (~300 palabras).
-import { esc, rich, paras, norm, words, LETTERS, ring, toast } from "../util.js";
+import { esc, rich, paras, norm, words, LETTERS, ring, toast, stripVerdict } from "../util.js";
 import * as store from "../store.js";
 
 const LONG_TARGET = 300;
@@ -43,7 +43,7 @@ export function renderTest(items, { persist = true, color = "var(--accent)", onR
           <div class="opts">${it.q.o
             .map((o, k) => {
               const state = done ? (k === it.q.c ? "right" : k === a ? "wrong" : "") : "";
-              const why = done ? `<div class="why"><b>${k === it.q.c ? "Correcta." : "Falsa."}</b> ${rich(it.q.e[k])}</div>` : "";
+              const why = done ? `<div class="why"><b>${k === it.q.c ? "Correcta." : "Falsa."}</b> ${rich(stripVerdict(it.q.e[k]))}</div>` : "";
               return `<button class="opt ${state}" data-k="${k}" ${done ? "disabled" : ""}><span class="L">${LETTERS[k]}</span><span>${rich(o)}</span>${why}</button>`;
             })
             .join("")}</div>
@@ -59,6 +59,8 @@ export function renderTest(items, { persist = true, color = "var(--accent)", onR
           const k = Number(b.dataset.k);
           answers.set(pos, k);
           if (persist) store.set(it.cid, "test", it.i, k);
+          // Todo fallo, también en el simulacro, queda anotado para el repaso espaciado.
+          if (k !== it.q.c) store.set(it.cid, "fallos", it.i, true);
           drawQuestion();
           box.querySelector(".verdict")?.scrollIntoView({ behavior: "smooth", block: "nearest" });
         })

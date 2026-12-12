@@ -32,8 +32,18 @@ export function set(cid, area, key, value) {
 }
 
 export function resetClass(cid) {
-  const { [cid]: _dropped, ...rest } = state;
-  state = rest;
+  const { [cid]: _dropped, _srs = {}, ...rest } = state;
+  const srs = Object.fromEntries(Object.entries(_srs).filter(([id]) => !id.startsWith(`${cid}:`)));
+  state = { ...rest, _srs: srs };
+  persist();
+}
+
+// Repaso espaciado: estado de cada tarjeta y datos del día (racha, nuevas introducidas).
+export const getSrs = () => state._srs ?? {};
+export const getSrsMeta = () => state._srsMeta ?? {};
+
+export function setSrs(id, card, meta) {
+  state = { ...state, _srs: { ...getSrs(), [id]: card }, _srsMeta: meta };
   persist();
 }
 

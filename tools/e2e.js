@@ -70,6 +70,25 @@
     ok($("[data-score]").textContent === "10", `${id}: rúbrica no suma 10`);
   }
 
+  // Repaso espaciado: tras el test hay fallos, que deben salir como tarjetas y reprogramarse.
+  await go("#/repaso");
+  ok($(".rv-card .q-text"), "repaso: no hay tarjeta");
+  // El test de cada clase acaba con "repetir falladas", que borra los fallos: se comprueba con uno sintético.
+  const { cardsFor } = await import(new URL("js/srs.js", location.href).href);
+  const t25 = await (await fetch("data/t25.json", { cache: "no-store" })).json();
+  const fails = cardsFor(t25, { 0: (t25.test[0].c + 1) % 4, 1: t25.test[1].c }).filter((c) => c.kind === "Fallo del test");
+  ok(fails.length === 1 && fails[0].back === t25.test[0].o[t25.test[0].c], "repaso: los fallos del test no se convierten en tarjetas");
+  const histFails = JSON.parse(localStorage.getItem("pq3-progress-v1"))?.t25?.fallos ?? {};
+  ok(Object.keys(histFails).length > 0, "repaso: los fallos del test no quedan anotados tras repetir");
+  $('[data-conf="blank"]').click(); await wait(30);
+  ok($(".rv-answer") && $(".verdict.bad"), "repaso: 'No la sé' no muestra respuesta");
+  $("[data-next]").click(); await wait(30);
+  $('[data-conf="sure"]').click(); await wait(30);
+  $('[data-grade="1"]').click(); await wait(30);
+  ok($(".verdict.ok")?.textContent.includes("mañana"), "repaso: acierto seguro no se programa a mañana");
+  const st = JSON.parse(localStorage.getItem("pq3-progress-v1"));
+  ok(Object.keys(st._srs ?? {}).length === 2 && st._srsMeta?.streak === 1, "repaso: estado no guardado");
+
   await go("#/progreso");
   ok($$(".prog-grid .card").length === 4, "progreso: tarjetas");
   await go("#/simulacro");

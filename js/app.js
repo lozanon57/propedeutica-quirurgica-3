@@ -4,6 +4,8 @@ import { esc, ring, fmtTime, shuffle } from "./util.js";
 import * as store from "./store.js";
 import { renderCase, renderContent, renderAudio } from "./views/lesson.js";
 import { renderTest, renderShort, renderLong } from "./views/quiz.js";
+import { renderReview, todayStatus, allCards } from "./views/review.js";
+import { strength } from "./srs.js";
 
 const view = document.getElementById("view");
 const SIM_SIZE = 20;
@@ -38,6 +40,10 @@ function home(data) {
   const totalPct = Math.round(sums.reduce((a, s) => a + s.pct, 0) / sums.length);
   const totalMin = Math.round(Object.values(data.audio).flat().reduce((a, t) => a + t.seg, 0) / 60);
   const nQ = data.classes.reduce((a, c) => a + c.test.length + c.cortas.length + c.largas.length, 0);
+  const today = todayStatus(data);
+  const pending = today.cards.length;
+  const meta = store.getSrsMeta();
+  const mem = strength(allCards(data), store.getSrs());
   return {
     html: `
       <section class="hero">
@@ -50,6 +56,16 @@ function home(data) {
           <div class="stat"><b>${nQ}</b><span>preguntas</span></div>
         </div>
       </section>
+      <a class="card today-card" href="#/repaso">
+        <div class="row">
+          <div><span class="eyebrow">Repaso de hoy</span>
+            <h3 style="margin:4px 0 0">${pending ? `${pending} tarjetas te esperan` : "Al día: vuelve mañana"}</h3></div>
+          <span class="spacer"></span>
+          <span class="chip lime mono">${meta.streak ?? 0} 🔥</span>
+        </div>
+        <p class="muted" style="margin:8px 0 10px">Recuperar de memoria, mezclando las cuatro clases, justo cuando empiezas a olvidar. Cinco minutos al día.</p>
+        <div class="meta"><span class="bar"><i style="width:${mem.pct}%"></i></span><span class="mono" style="font-size:.85rem">${mem.solid}/${mem.total} consolidados</span></div>
+      </a>
       <section class="bento">
         ${data.classes
           .map(
@@ -70,6 +86,7 @@ function home(data) {
           <li><span><b>Clase y audioguía.</b> Estudia los bloques; escucha la clase diapositiva a diapositiva.</span></li>
           <li><span><b>Resolución.</b> Contrasta tu decisión con el razonamiento del caso.</span></li>
           <li><span><b>Autoevaluación.</b> Test, preguntas cortas y una de desarrollo con respuesta modelo.</span></li>
+          <li><span><b>Repaso espaciado.</b> Cada día, unas tarjetas de todas las clases. Lo que fallas vuelve antes; lo que sabes, cada vez más tarde.</span></li>
         </ol>
       </section>
       <p class="footer-note">Pablo Lozano Lominchar · Cirugía General, Hospital General Universitario Gregorio Marañón<br>Tu progreso se guarda solo en este dispositivo.</p>`,
@@ -151,11 +168,26 @@ function simulacro(data) {
   };
 }
 
+/* ---------------- Repaso espaciado ---------------- */
+
+function review(data) {
+  const inner = renderReview(data);
+  return {
+    html: `
+      <span class="eyebrow">Repaso espaciado</span>
+      <h1 style="margin-top:6px">Lo que toca hoy</h1>
+      <p class="muted">Intenta recordar antes de mirar y di qué seguridad tienes. Lo que fallas vuelve en esta misma sesión y mañana; lo que sabes con seguridad, cada vez más tarde.</p>
+      ${inner.html}`,
+    bind: inner.bind,
+  };
+}
+
 /* ---------------- Progreso ---------------- */
 
 function progress(data) {
   const rows = data.classes.map((c) => {
     const s = store.summary(c, data.audio[c.id]);
+    const m = strength(allCards({ classes: [c] }), store.getSrs());
     const line = (label, n, total) =>
       `<div class="prog-row"><span>${label}</span><span class="bar"><i style="width:${(n / Math.max(1, total)) * 100}%"></i></span><span class="mono">${n}/${total}</span></div>`;
     return `
@@ -165,6 +197,7 @@ function progress(data) {
         ${line("Cortas (aciertos)", s.cortasOk, c.cortas.length)}
         ${line("Desarrollo", s.largasDone, c.largas.length)}
         ${line("Audioguía", s.audioDone, (data.audio[c.id] ?? []).length)}
+        ${line("Consolidados", m.solid, m.total)}
         <div class="row" style="margin-top:12px"><a class="btn" href="#/clase/${c.id}/test">Ir al test</a><span class="spacer"></span><button class="linkbtn" data-reset="${c.id}">Reiniciar</button></div>
       </div>`;
   });
@@ -211,6 +244,7 @@ async function route() {
   if (section === "clase") mount(classPage(data, cid, tab || "caso"), "home");
   else if (section === "audio") mount(audioIndex(data), "audio");
   else if (section === "simulacro") mount(simulacro(data), "simulacro");
+  else if (section === "repaso") mount(review(data), "repaso");
   else if (section === "progreso") mount(progress(data), "progreso");
   else mount(home(data), "home");
   // Al cambiar de pestaña dentro de la misma clase, mantener la cabecera a la vista.
