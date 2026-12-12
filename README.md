@@ -6,6 +6,10 @@ App de estudio de la asignatura completa de Fisiopatología y Propedéutica Quir
 y reels (minicasos verticales con pregunta), en `data/feed/<id>.json`. Todo sale de la clase y cita su página.
 `python3 tools/validate_feed.py` comprueba el formato. Los reels fallados y los posts guardados entran en el repaso espaciado.
 
+**Feed de 30 días** (`js/schedule.js`, pruebas en `tools/schedule.test.mjs`). Las 694 piezas se reparten en 30 entregas en orden de temario;
+cada día se abre una a partir del día en que el alumno entra por primera vez, con piezas de 1, 3 y 7 días antes para recordar.
+Se guarda qué historia, post y reel ha visto cada alumno y qué días dejó a medias. `#/explorar` muestra todo sin esperar.
+
 **Temas ligeros (33).** Test, cortas y desarrollo importados del banco QUAERO 3.º con `python3 tools/import_banco.py`
 (formato de examen: 4 opciones, cortas de hasta 20 palabras, desarrollo con rúbrica sobre 10).
 

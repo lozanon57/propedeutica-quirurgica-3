@@ -105,9 +105,23 @@
     ok(await head(`data/${t.id}.json`), `falta data/${t.id}.json`);
     ok(await head(`data/feed/${t.id}.json`), `falta data/feed/${t.id}.json`);
   }
+  // Feed de 30 días: día 1 abierto, el resto cerrado, y lo visto se recuerda.
   await go("#/feed");
+  await wait(300);
+  ok($$(".cal-day").length === 30, "calendario de 30 días");
+  ok($$(".cal-day.locked").length === 29, "solo el día 1 abierto el primer día");
+  ok(/0\/\d+ vistos/.test($("[data-day-count]").textContent), "contador del día");
+  ok($$(".badge.new").length > 3, "piezas nuevas marcadas");
+  $(".story").click();
+  await wait(200);
+  document.dispatchEvent(new KeyboardEvent("keydown", { key: "Escape" }));
+  await wait(200);
+  ok(Object.keys(JSON.parse(localStorage.getItem("pq3-progress-v1"))._seen ?? {}).some((k) => k.startsWith("story:")), "la historia vista no se recuerda");
+  await go("#/feed/dia/5");
+  ok(/Se abre dentro/.test(document.body.textContent), "día futuro no bloqueado");
+  await go("#/explorar/all");
   await wait(400);
-  ok($$(".story").length === 37, `historias en el feed: ${$$(".story").length}`);
+  ok($$(".story").length === 37, `historias en explorar: ${$$(".story").length}`);
   ok($$(".post").length >= 5, "el feed no muestra posts");
   $(".story").click();
   await wait(300);

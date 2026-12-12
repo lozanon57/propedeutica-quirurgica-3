@@ -4,6 +4,9 @@ import { esc, rich, LETTERS } from "../util.js";
 import * as store from "../store.js";
 import { colorVars } from "../data.js";
 
+const SEEN_AFTER_MS = 2500;
+const seenKey = (sec) => `reel:${sec.dataset.cid}:${sec.dataset.i}`;
+
 const KIND = { caso: "Caso", trampa: "Trampa de examen", mito: "Mito o verdad" };
 
 function reelHtml(data, { cid, i }) {
@@ -50,8 +53,14 @@ export function openReels(data, list, start = 0, onClose) {
   document.body.classList.add("noscroll");
   const scroller = el.querySelector(".reel-scroll");
 
+  const timers = new Map();
   const io = new IntersectionObserver(
-    (entries) => entries.forEach((e) => e.target.classList.toggle("play", e.isIntersecting)),
+    (entries) =>
+      entries.forEach((e) => {
+        e.target.classList.toggle("play", e.isIntersecting);
+        clearTimeout(timers.get(e.target));
+        if (e.isIntersecting) timers.set(e.target, setTimeout(() => store.markSeen(seenKey(e.target)), SEEN_AFTER_MS));
+      }),
     { root: scroller, threshold: 0.6 }
   );
   scroller.querySelectorAll(".reel").forEach((r) => io.observe(r));
@@ -65,6 +74,7 @@ export function openReels(data, list, start = 0, onClose) {
       b.addEventListener("click", () => {
         const k = Number(b.dataset.k);
         store.set(cid, "reels", i, k);
+        store.markSeen(seenKey(sec));
         sec.classList.add("answered");
         sec.querySelectorAll(".reel-opt").forEach((o, j) => {
           o.disabled = true;
@@ -88,6 +98,7 @@ export function openReels(data, list, start = 0, onClose) {
     if (closed) return;
     closed = true;
     io.disconnect();
+    timers.forEach((t) => clearTimeout(t));
     document.removeEventListener("keydown", onKey);
     window.removeEventListener("hashchange", close);
     document.body.classList.remove("noscroll");

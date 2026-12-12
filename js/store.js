@@ -82,3 +82,22 @@ export function summary(cls, audio) {
   const pct = Math.round((parts.reduce((a, b) => a + b, 0) / parts.length) * 100);
   return { testDone, testOk, cortasDone, cortasOk, largasDone, audioDone, pct };
 }
+
+// Feed de 30 días: día de inicio (número de día local) y piezas vistas ("tipo:tema:índice" → fecha).
+export const getSeen = () => state._seen ?? {};
+
+export function markSeen(key) {
+  if (getSeen()[key]) return false;
+  state = { ...state, _seen: { ...getSeen(), [key]: Date.now() } };
+  persist();
+  return true;
+}
+
+export const getPlanStart = () => state._planStart ?? null;
+
+export function ensurePlanStart(day) {
+  if (state._planStart != null) return state._planStart;
+  state = { ...state, _planStart: day };
+  persist();
+  return day;
+}

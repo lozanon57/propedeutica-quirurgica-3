@@ -6,8 +6,9 @@ import { renderCase, renderContent, renderAudio } from "./views/lesson.js";
 import { renderTest, renderShort, renderLong } from "./views/quiz.js";
 import { renderReview, todayStatus, allCards } from "./views/review.js";
 import { strength } from "./srs.js";
-import { renderFeed, renderProfile } from "./views/social.js";
-import { storiesRow, openStories } from "./views/stories.js";
+import { renderExplore, renderProfile, bindStories } from "./views/social.js";
+import { storiesRow } from "./views/stories.js";
+import { renderDaily, dailyStatus, getPlan } from "./views/daily.js";
 
 const view = document.getElementById("view");
 const SIM_SIZE = 20;
@@ -52,6 +53,8 @@ function home(data) {
   const pending = today.cards.length;
   const meta = store.getSrsMeta();
   const mem = strength(allCards(data), store.getSrs());
+  const daily = dailyStatus(data);
+  const todayStories = getPlan(data)[daily.today - 1].items.filter((x) => x.type === "story");
   const byBlock = Object.entries(data.bloques).map(([k, name]) => [name, data.classes.filter((c) => c.bloque === k)]);
   return {
     html: `
@@ -65,7 +68,17 @@ function home(data) {
           <div class="stat"><b>${totalMin}′</b><span>de audioguía</span></div>
         </div>
       </section>
-      ${storiesRow(data)}
+      ${storiesRow(data, todayStories)}
+      <a class="card today-card feed-day" href="#/feed">
+        <div class="row">
+          <div><span class="eyebrow">Feed · día ${daily.today} de 30</span>
+            <h3 style="margin:4px 0 0">${!daily.started ? "Empieza tu plan de 30 días" : daily.complete ? "Entrega de hoy vista" : `${daily.total - daily.seen} piezas nuevas hoy`}</h3></div>
+          <span class="spacer"></span>
+          ${daily.pending.length ? `<span class="chip warn mono">${daily.pending.length} pendiente${daily.pending.length > 1 ? "s" : ""}</span>` : ""}
+        </div>
+        <p class="muted" style="margin:8px 0 10px">Cada día se abre una entrega con historias, posts y reels del siguiente tramo del temario, más lo que toca recordar.</p>
+        <div class="meta"><span class="bar"><i style="width:${(daily.seen / daily.total) * 100}%"></i></span><span class="mono" style="font-size:.85rem">${daily.seen}/${daily.total} vistos</span></div>
+      </a>
       <a class="card today-card" href="#/repaso">
         <div class="row">
           <div><span class="eyebrow">Repaso de hoy</span>
@@ -75,11 +88,6 @@ function home(data) {
         </div>
         <p class="muted" style="margin:8px 0 10px">Recuperar de memoria, mezclando temas, justo cuando empiezas a olvidar. Cinco minutos al día.</p>
         <div class="meta"><span class="bar"><i style="width:${mem.pct}%"></i></span><span class="mono" style="font-size:.85rem">${mem.solid}/${mem.total} consolidados</span></div>
-      </a>
-      <a class="card feed-cta" href="#/feed">
-        <span class="eyebrow">Feed</span>
-        <h3 style="margin:4px 0 4px">El temario, como una red social</h3>
-        <p class="muted" style="margin:0">Carruseles, minicasos en reel y trampas de examen. Cada pieza cita la página de la clase.</p>
       </a>
       <h2 style="margin:26px 0 10px">Clases completas</h2>
       <p class="muted" style="margin-top:-4px">Con caso clínico, clase por bloques y audioguía.</p>
@@ -118,19 +126,15 @@ function home(data) {
       <section class="card" style="margin-top:16px">
         <span class="eyebrow">Cómo estudiar</span>
         <ol class="discussion" style="margin-top:12px;--c:var(--accent)">
-          <li><span><b>Feed.</b> Historias y posts para la primera vuelta; los reels te obligan a decidir en un caso.</span></li>
+          <li><span><b>Feed de 30 días.</b> Una entrega diaria con historias, posts y reels; la app recuerda lo que ya has visto y lo que dejaste a medias.</span></li>
           <li><span><b>Clase.</b> En los cuatro temas completos, caso, bloques y audioguía.</span></li>
           <li><span><b>Test, cortas y desarrollo.</b> Con el formato y la penalización del examen.</span></li>
           <li><span><b>Repaso espaciado.</b> Lo que fallas en test y reels, y los posts que guardas, vuelven justo cuando empiezas a olvidarlos.</span></li>
         </ol>
       </section>
       <p class="footer-note">Pablo Lozano Lominchar · Cirugía General, Hospital General Universitario Gregorio Marañón<br>Tu progreso se guarda solo en este dispositivo.</p>`,
-    bind: (root) => bindStoryButtons(root, data),
+    bind: (root) => bindStories(root, data, todayStories, () => route()),
   };
-}
-
-function bindStoryButtons(root, data) {
-  root.querySelectorAll("[data-story]").forEach((b) => b.addEventListener("click", () => openStories(data, b.dataset.story, () => route())));
 }
 
 /* ---------------- Clase ---------------- */
@@ -297,7 +301,8 @@ async function route() {
   else if (section === "simulacro") mount(simulacro(data), "simulacro");
   else if (section === "repaso") mount(review(data), "repaso");
   else if (section === "progreso") mount(progress(data), "progreso");
-  else if (section === "feed") mount(renderFeed(data, cid || "all"), "feed");
+  else if (section === "feed") mount(renderDaily(data, cid === "dia" ? tab : null, () => route()), "feed");
+  else if (section === "explorar") mount(renderExplore(data, cid || "all"), "feed");
   else if (section === "perfil") mount(renderProfile(data, cid, tab) ?? notFound(), "feed");
   else mount(home(data), "home");
   // Al cambiar de pestaña dentro de la misma clase, mantener la cabecera a la vista.
@@ -306,7 +311,7 @@ async function route() {
     const header = view.querySelector(".class-head");
     const top = header ? header.offsetTop + header.offsetHeight - 50 : 0;
     window.scrollTo({ top: Math.min(window.scrollY, top) });
-  } else window.scrollTo({ top: 0 });
+  } else if (path !== lastPath) window.scrollTo({ top: 0 });
   lastPath = path;
 }
 

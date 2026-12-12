@@ -3,7 +3,10 @@
 import { esc, rich, toast } from "../util.js";
 import * as store from "../store.js";
 import { colorVars } from "../data.js";
-import { openStories, storiesRow } from "./stories.js";
+import { openStories, storiesRow, accountStories } from "./stories.js";
+import { pieceKey } from "../schedule.js";
+
+const SEEN_AFTER_MS = 1500;
 import { openReels } from "./reels.js";
 
 const PAGE = 10;
@@ -28,17 +31,24 @@ function slideHtml(s) {
   return parts.join("");
 }
 
-export function postCard(cls, feed, i) {
+/** Etiqueta de estado para el feed diario: «Nuevo», «Visto» o «Para recordar». */
+export function badgeHtml(key, review = false) {
+  const seen = !!store.getSeen()[key];
+  const label = review ? "Para recordar" : seen ? "Visto ✓" : "Nuevo";
+  return `<span class="badge ${review ? "review" : seen ? "seen" : "new"}" data-badge>${label}</span>`;
+}
+
+export function postCard(cls, feed, i, badge = "") {
   const p = feed.posts[i];
   const liked = !!store.get(cls.id, "likes")[i];
   const saved = !!store.get(cls.id, "saved")[i];
   const n = p.slides.length + 1;
   return `
-  <article class="post" style="${colorVars(cls.id)}" data-post="${cls.id}:${i}">
+  <article class="post" style="${colorVars(cls.id)}" data-post="${cls.id}:${i}" data-seen-key="${pieceKey({ type: "post", cid: cls.id, i })}">
     <header class="post-head">
       <a href="#/perfil/${cls.id}" class="row" style="gap:10px;color:inherit">${avatar(cls, feed, 36, true)}
         <span class="post-who"><b>${handle(cls)}</b><small>Tema ${cls.n} · ${esc(TIPO[p.tipo] ?? "Post")}</small></span></a>
-      <span class="spacer"></span><span class="chip mono" title="Página de la clase">p. ${p.fuente.pagina}</span>
+      <span class="spacer"></span>${badge}<span class="chip mono" title="Página de la clase">p. ${p.fuente.pagina}</span>
     </header>
     <div class="carousel" data-carousel>
       <section class="slide cover"><span class="eyebrow">${esc(TIPO[p.tipo] ?? "")}</span><h3>${rich(p.titulo)}</h3><span class="swipe">${n > 1 ? "Desliza →" : ""}</span></section>
@@ -54,12 +64,12 @@ export function postCard(cls, feed, i) {
   </article>`;
 }
 
-export function reelTile(cls, feed, i, big = false) {
+export function reelTile(cls, feed, i, big = false, badge = "") {
   const r = feed.reels[i];
   const done = store.get(cls.id, "reels")[i];
   return `
   <button class="reel-tile ${big ? "big" : ""}" style="${colorVars(cls.id)}" data-reel="${cls.id}:${i}">
-    <span class="reel-badge">▶ Reel</span>
+    <span class="reel-badge">▶ Reel</span>${badge ? `<span class="reel-state">${badge}</span>` : ""}
     ${big ? `<span class="row reel-who">${avatar(cls, feed, 26)}<b>${handle(cls)}</b></span>` : ""}
     <span class="reel-hook">${rich(r.gancho)}</span>
     ${done != null ? `<span class="reel-done ${done === r.c ? "ok" : "bad"}">${done === r.c ? "Acertado" : "Fallado"}</span>` : ""}
@@ -67,7 +77,7 @@ export function reelTile(cls, feed, i, big = false) {
 }
 
 /** Eventos comunes de posts y reels dentro de un contenedor. */
-function bindSocial(root, data, reelList, rerender) {
+export function bindSocial(root, data, reelList, rerender) {
   root.querySelectorAll("[data-carousel]").forEach((car) => {
     const dots = car.parentElement.querySelectorAll(".dots i");
     car.addEventListener("scroll", () => {
@@ -97,6 +107,40 @@ function bindSocial(root, data, reelList, rerender) {
       openReels(data, reelList, Math.max(0, start), rerender);
     })
   );
+}
+
+/** Marca como vistos los posts que pasan un rato en pantalla. Devuelve la función que lo detiene. */
+export function observeSeen(root) {
+  const timers = new Map();
+  const io = new IntersectionObserver(
+    (entries) =>
+      entries.forEach((e) => {
+        clearTimeout(timers.get(e.target));
+        if (!e.isIntersecting) return;
+        timers.set(
+          e.target,
+          setTimeout(() => {
+            if (!store.markSeen(e.target.dataset.seenKey)) return;
+            const b = e.target.querySelector("[data-badge]");
+            if (b && !b.classList.contains("review")) {
+              b.className = "badge seen";
+              b.textContent = "Visto ✓";
+            }
+            e.target.dispatchEvent(new CustomEvent("seen", { bubbles: true }));
+          }, SEEN_AFTER_MS)
+        );
+      }),
+    { threshold: 0.6 }
+  );
+  const watch = (scope) => scope.querySelectorAll("[data-seen-key]").forEach((el) => io.observe(el));
+  watch(root);
+  return {
+    watch,
+    stop: () => {
+      io.disconnect();
+      timers.forEach((t) => clearTimeout(t));
+    },
+  };
 }
 
 /* ---------- orden del feed ---------- */
@@ -143,17 +187,20 @@ export const allReels = (data, cids) =>
 
 /* ---------- feed ---------- */
 
-export function renderFeed(data, filter = "all") {
+export const allStories = (data) => [...data.classes].sort((a, b) => a.n - b.n).flatMap((c) => accountStories(data, c.id));
+
+export function renderExplore(data, filter = "all") {
   const items = feedItems(data, filter);
   const reelList = items.filter((it) => it.type === "reel");
-  const chip = (k, label) => `<a class="chip ${k === filter ? "on" : ""}" href="#/feed/${k}">${esc(label)}</a>`;
+  const chip = (k, label) => `<a class="chip ${k === filter ? "on" : ""}" href="#/explorar/${k}">${esc(label)}</a>`;
+  const stories = allStories(data).filter((s) => filter === "all" || data.byId[s.cid].bloque === filter);
   const html = `
     <div class="feed-top">
-      <span class="eyebrow">Fisiopatología y Propedéutica Quirúrgica</span>
-      <h1 style="margin:4px 0 4px">El temario, en tu feed</h1>
-      <p class="muted" style="margin:0">37 temas, 37 cuentas. Cada pieza cita la página de la clase de la que sale.</p>
+      <a class="back" href="#/feed">← Feed de hoy</a>
+      <h1 style="margin:4px 0 4px">Explorar el temario</h1>
+      <p class="muted" style="margin:0">Todo lo publicado por las 37 cuentas, sin esperar a su día. Cada pieza cita la página de la clase.</p>
     </div>
-    ${storiesRow(data)}
+    ${storiesRow(data, stories)}
     <nav class="chips-row" aria-label="Filtrar por bloque">${chip("all", "Todo")}${Object.entries(data.bloques).map(([k, v]) => chip(k, v)).join("")}</nav>
     <div class="feed" data-feed></div>
     <div data-more class="feed-more muted">Cargando…</div>`;
@@ -182,22 +229,37 @@ export function renderFeed(data, filter = "all") {
       bindSocial(tmp, data, reelList, rerender);
       list.append(...tmp.children);
       shown += slice.length;
-      more.textContent = shown >= items.length ? "Has llegado al final. Vuelve mañana: el orden cambia cada día." : "Cargando…";
+      more.textContent = shown >= items.length ? "Has llegado al final." : "Cargando…";
     }
     page();
-    bindStories(root, data);
-    const io = new IntersectionObserver((es) => es.some((e) => e.isIntersecting) && shown < items.length && page(), { rootMargin: "600px" });
+    bindStories(root, data, stories);
+    const seen = observeSeen(list);
+    const io = new IntersectionObserver((es) => {
+      if (es.some((e) => e.isIntersecting) && shown < items.length) {
+        page();
+        seen.watch(list);
+      }
+    }, { rootMargin: "600px" });
     io.observe(more);
-    return () => io.disconnect();
+    return () => {
+      io.disconnect();
+      seen.stop();
+    };
   };
   return { html, bind };
 }
 
-function bindStories(root, data) {
+export function bindStories(root, data, refs, onClose) {
   root.querySelectorAll("[data-story]").forEach((b) =>
-    b.addEventListener("click", () => openStories(data, b.dataset.story, () => {
-      root.querySelectorAll("[data-story]").forEach((x) => x.classList.toggle("seen", !!store.get(x.dataset.story, "seen").all));
-    }))
+    b.addEventListener("click", () =>
+      openStories(data, refs, b.dataset.story, () => {
+        root.querySelectorAll(".story[data-story]").forEach((x) => {
+          const mine = refs.filter((r) => r.cid === x.dataset.story);
+          x.classList.toggle("seen", mine.every((r) => store.getSeen()[pieceKey({ type: "story", ...r })]));
+        });
+        onClose?.();
+      })
+    )
   );
 }
 
@@ -245,7 +307,9 @@ export function renderProfile(data, cid, tab = "posts") {
       bindSocial(root.querySelector("[data-grid]"), data, reelList, rerender);
     };
     bindSocial(root, data, reelList, tab === "reels" ? rerender : () => {});
-    bindStories(root, data);
+    bindStories(root, data, accountStories(data, cid));
+    const seen = observeSeen(root);
+    return () => seen.stop();
   };
   return { html, bind };
 }

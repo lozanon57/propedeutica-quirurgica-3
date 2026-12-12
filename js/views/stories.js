@@ -1,38 +1,50 @@
 // Historias: fila de avatares y visor a pantalla completa con avance automático.
 // Tocar a la derecha avanza, a la izquierda retrocede, mantener pulsado pausa.
+// Trabaja sobre una lista de historias ({cid, i}); cada historia mostrada queda marcada como vista.
 import { esc, rich } from "../util.js";
 import * as store from "../store.js";
 import { colorVars } from "../data.js";
+import { pieceKey } from "../schedule.js";
 
 const STORY_MS = 7000;
 
-const seen = (cid) => !!store.get(cid, "seen").all;
+const keyOf = (s) => pieceKey({ type: "story", ...s });
 
-/** Cuentas con historias: primero las no vistas, en orden de temario. */
-function storyOrder(data) {
-  const withStories = data.classes.filter((c) => data.feed[c.id]?.historias?.length);
-  return [...withStories.filter((c) => !seen(c.id)), ...withStories.filter((c) => seen(c.id))];
+/** Todas las historias de una cuenta, en orden. */
+export const accountStories = (data, cid) => (data.feed[cid]?.historias ?? []).map((_, i) => ({ cid, i }));
+
+/** Agrupa una lista de historias por cuenta, conservando el orden de aparición. */
+function groups(refs) {
+  return refs.reduce((out, r) => {
+    const g = out.at(-1);
+    return g && g.cid === r.cid ? [...out.slice(0, -1), { ...g, items: [...g.items, r] }] : [...out, { cid: r.cid, items: [r] }];
+  }, []);
 }
 
-export function storiesRow(data) {
-  const list = storyOrder(data);
-  if (!list.length) return "";
+const allSeen = (items) => items.every((s) => store.getSeen()[keyOf(s)]);
+
+export function storiesRow(data, refs) {
+  const gs = groups(refs);
+  if (!gs.length) return "";
   return `
     <div class="stories" role="list" aria-label="Historias">
-      ${list
-        .map(
-          (c) => `<button role="listitem" class="story ${seen(c.id) ? "seen" : ""}" data-story="${c.id}" style="${colorVars(c.id)}">
-            <span class="av ring" style="--s:62px"><span>${esc(data.feed[c.id].emoji)}</span></span>
-            <small>${esc(c.handle)}</small></button>`
-        )
+      ${gs
+        .map((g) => {
+          const c = data.byId[g.cid];
+          return `<button role="listitem" class="story ${allSeen(g.items) ? "seen" : ""}" data-story="${g.cid}" style="${colorVars(g.cid)}">
+            <span class="av ring" style="--s:62px"><span>${esc(data.feed[g.cid].emoji)}</span></span>
+            <small>${esc(c.handle)}</small></button>`;
+        })
         .join("")}
     </div>`;
 }
 
-export function openStories(data, startCid, onClose) {
-  const order = storyOrder(data).map((c) => c.id);
-  let ai = Math.max(0, order.indexOf(startCid));
-  let si = 0;
+/** Abre el visor en la primera historia no vista de la cuenta indicada (o en su primera historia). */
+export function openStories(data, refs, startCid, onClose) {
+  const first = refs.findIndex((r) => r.cid === startCid);
+  const unseen = refs.findIndex((r) => r.cid === startCid && !store.getSeen()[keyOf(r)]);
+  let pos = Math.max(0, unseen >= 0 ? unseen : first);
+  let barAt = 0;
   let elapsed = 0;
   let last = performance.now();
   let paused = false;
@@ -46,13 +58,16 @@ export function openStories(data, startCid, onClose) {
   document.body.classList.add("noscroll");
 
   function draw() {
-    const cid = order[ai];
+    const { cid, i } = refs[pos];
     const cls = data.byId[cid];
     const f = data.feed[cid];
-    const h = f.historias[si];
+    const h = f.historias[i];
+    const mine = refs.filter((r) => r.cid === cid);
+    barAt = mine.findIndex((r) => r.i === i);
+    store.markSeen(keyOf(refs[pos]));
     el.style.cssText = colorVars(cid);
     el.innerHTML = `
-      <div class="sv-bars">${f.historias.map((_, k) => `<span><i style="width:${k < si ? 100 : 0}%"></i></span>`).join("")}</div>
+      <div class="sv-bars">${mine.map((_, k) => `<span><i style="width:${k < barAt ? 100 : 0}%"></i></span>`).join("")}</div>
       <header class="sv-head">
         <a href="#/perfil/${cid}" class="row" style="gap:8px;color:#fff" data-close-link>
           <span class="av" style="--s:32px"><span>${esc(f.emoji)}</span></span><b>@${esc(cls.handle)}</b></a>
@@ -73,30 +88,20 @@ export function openStories(data, startCid, onClose) {
   }
 
   function next() {
-    const f = data.feed[order[ai]];
-    if (si < f.historias.length - 1) si += 1;
-    else {
-      store.set(order[ai], "seen", "all", true);
-      if (ai >= order.length - 1) return close();
-      ai += 1;
-      si = 0;
-    }
+    if (pos >= refs.length - 1) return close();
+    pos += 1;
     draw();
   }
 
   function prev() {
-    if (si > 0) si -= 1;
-    else if (ai > 0) {
-      ai -= 1;
-      si = 0;
-    }
+    if (pos > 0) pos -= 1;
     draw();
   }
 
   function tick(now) {
     if (!paused) elapsed += now - last;
     last = now;
-    const bar = el.querySelectorAll(".sv-bars i")[si];
+    const bar = el.querySelectorAll(".sv-bars i")[barAt];
     if (bar) bar.style.width = `${Math.min(100, (elapsed / STORY_MS) * 100)}%`;
     if (elapsed >= STORY_MS) next();
     raf = requestAnimationFrame(tick);
