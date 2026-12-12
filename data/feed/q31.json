@@ -1,0 +1,265 @@
+{
+  "id": "q31",
+  "emoji": "🫀",
+  "bio": "De la transfusión al órgano sólido: ABO y HLA, tipos de rechazo, inmunosupresión, donación y tiempos de isquemia fría.",
+  "historias": [
+    {
+      "titulo": "El trasplante más frecuente",
+      "texto": "La transfusión de sangre es el trasplante más frecuente en medicina. El sistema más importante es el ABO; después, el Rh.",
+      "fuente": { "pagina": 3 }
+    },
+    {
+      "titulo": "1954: gemelos idénticos",
+      "dato": "1954",
+      "texto": "Murray hace en Boston el primer trasplante renal con éxito duradero, entre gemelos idénticos. Al ser genéticamente iguales, no hizo falta inmunosupresión.",
+      "fuente": { "pagina": 16 }
+    },
+    {
+      "titulo": "La ciclosporina cambia la historia",
+      "texto": "La cirugía hizo posible el trasplante; la inmunosupresión eficaz lo convirtió en rutina. Calne inicia en 1978 los ensayos con ciclosporina en receptores de órganos.",
+      "fuente": { "pagina": 15 }
+    },
+    {
+      "titulo": "En urgencias, O negativo",
+      "texto": "Si no hay tiempo para pruebas: O negativo en mujeres en edad fértil. En varones, O positivo si no hay O negativo disponible.",
+      "fuente": { "pagina": 5 }
+    },
+    {
+      "titulo": "El problema del cerdo",
+      "texto": "En el xenotrasplante, el antígeno alfa-Gal del cerdo provoca un rechazo hiperagudo extremo. La solución: cerdos knock-out para alfa-Gal y con genes humanos reguladores del complemento.",
+      "fuente": { "pagina": 17 }
+    },
+    {
+      "titulo": "El reloj del corazón",
+      "dato": "4-6 h",
+      "texto": "Tiempo de isquemia fría orientativo para corazón y pulmón. El hígado aguanta 12-15 horas y el riñón, 24-36.",
+      "fuente": { "pagina": 21 }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "comparacion",
+      "titulo": "Grupos ABO: qué anticuerpos lleva cada uno",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["Grupo", "Anticuerpos en el plasma"],
+            "filas": [
+              ["A", "Anti-B"],
+              ["B", "Anti-A"],
+              ["O", "Anti-A y anti-B"],
+              ["AB", "Ninguno"]
+            ]
+          }
+        },
+        {
+          "titulo": "Y el Rh",
+          "texto": "Los pacientes Rh negativos pueden desarrollar anti-D tras exponerse al antígeno."
+        }
+      ],
+      "pie": "Son anticuerpos naturales contra los antígenos ABO que faltan. Por eso un error de grupo se paga desde la primera gota. #transfusion #abo",
+      "fuente": { "pagina": 3 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Reacciones transfusionales graves",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["", "Mecanismo", "Edema pulmonar"],
+            "filas": [
+              ["Hemolítica aguda", "IgM preformadas, complemento", "No"],
+              ["TACO", "Sobrecarga circulatoria", "Cardiogénico"],
+              ["TRALI", "Anticuerpos antileucocitarios del donante", "No cardiogénico"]
+            ]
+          }
+        },
+        {
+          "titulo": "La hemolítica, en clínica",
+          "texto": "Fiebre, dolor lumbar, hipotensión y hemoglobinuria tras una transfusión ABO incompatible. Se parece al rechazo hiperagudo."
+        }
+      ],
+      "pie": "TRALI es la complicación transfusional grave más importante. TACO, la de ancianos y cardiópatas. #transfusion #trali",
+      "fuente": { "pagina": 4 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Qué producto para qué",
+      "slides": [
+        {
+          "items": [
+            "Hematíes: anemia aguda sintomática, Hb < 7-8 g/dl según contexto",
+            "Plasma fresco congelado: coagulopatía con sangrado",
+            "Plaquetas: < 10.000, o < 50.000 si sangra o va a cirugía",
+            "Crioprecipitado: déficit de fibrinógeno"
+          ]
+        },
+        {
+          "titulo": "Transfusión masiva",
+          "texto": "Protocolo 1:1:1, un concentrado de hematíes por cada plasma y cada plaquetas, para prevenir la coagulopatía por dilución."
+        }
+      ],
+      "pie": "Se activa en politrauma, cirugía hepática y trasplante. #transfusionmasiva",
+      "fuente": { "pagina": 6 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Presentación directa e indirecta",
+      "slides": [
+        {
+          "titulo": "Directa",
+          "texto": "Las células presentadoras del donante muestran sus HLA a los linfocitos T del receptor, CD8 y CD4."
+        },
+        {
+          "titulo": "Indirecta",
+          "texto": "Las células presentadoras del receptor presentan antígenos del donante al linfocito T helper, CD4."
+        },
+        {
+          "titulo": "El reparto",
+          "items": [
+            "Linfocitos T: protagonistas del rechazo",
+            "Linfocitos B y anticuerpos: rechazo humoral",
+            "Complemento: rechazo hiperagudo",
+            "Macrófagos: rechazo diferido"
+          ]
+        }
+      ],
+      "pie": "Los HLA de clase I y II son muy polimórficos: por eso deciden la compatibilidad. #inmunologia #hla",
+      "fuente": { "pagina": 9 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Hiperagudo, agudo y crónico",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["Rechazo", "Cuándo", "Mecanismo"],
+            "filas": [
+              ["Hiperagudo", "Minutos-horas tras reperfusión", "Anticuerpos preformados, complemento"],
+              ["Agudo", "Días-semanas", "Celular T o humoral B, C4d+"],
+              ["Crónico", "Meses-años", "Lesión vascular, fibrosis intersticial"]
+            ]
+          }
+        },
+        {
+          "titulo": "Qué se hace",
+          "texto": "El hiperagudo se previene con crossmatch negativo y compatibilidad ABO. El agudo, bolos de corticoides y ajuste de calcineurínicos. El crónico responde mal: la clave es prevenir."
+        }
+      ],
+      "pie": "En el humoral se añaden plasmaféresis, inmunoglobulinas y rituximab. #rechazo #trasplante",
+      "fuente": { "pagina": 12 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "La triple terapia de mantenimiento",
+      "slides": [
+        {
+          "items": [
+            "Calcineurínicos (tacrolimus, ciclosporina): bloquean la activación del T",
+            "Antimetabolitos (micofenolato, azatioprina): frenan la proliferación",
+            "Corticoides: inhiben la respuesta inflamatoria e inmunitaria"
+          ]
+        },
+        {
+          "titulo": "Inducción y alternativas",
+          "texto": "Inducción con basiliximab (anti-IL-2R) o globulina antitimocítica. Inhibidores de mTOR y belatacept evitan la nefrotoxicidad de los calcineurínicos."
+        }
+      ],
+      "pie": "El objetivo: evitar el rechazo sin producir infecciones ni tumores. #inmunosupresion",
+      "fuente": { "pagina": 10 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Muerte encefálica o asistolia",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["", "Muerte encefálica", "Asistolia"],
+            "filas": [
+              ["Qué es", "Cese irreversible de todo el encéfalo", "Muerte circulatoria"],
+              ["Problema", "Inestabilidad hemodinámica", "Isquemia caliente"],
+              ["Riesgo", "Diabetes insípida, edema pulmonar", "Fracaso primario del injerto"]
+            ]
+          }
+        },
+        {
+          "titulo": "Maastricht",
+          "texto": "I-II: asistolia no controlada. III: controlada tras retirar el soporte vital, muy frecuente. Se minimiza la isquemia caliente con ECMO abdominal in situ."
+        }
+      ],
+      "pie": "El donante en muerte encefálica arranca con una tormenta catecolaminérgica y pierde la ADH: hay que manejarlo para mantener la perfusión. #donacion",
+      "fuente": { "pagina": 20 }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "Un órgano que late fuera del cuerpo",
+      "slides": [
+        {
+          "titulo": "Lo clásico",
+          "texto": "Perfusión fría estática con soluciones de preservación como la de la Universidad de Wisconsin."
+        },
+        {
+          "titulo": "Lo actual",
+          "texto": "La perfusión normotérmica mantiene el metabolismo del órgano y permite evaluar su función antes de implantarlo."
+        }
+      ],
+      "pie": "Tiempos orientativos de isquemia fría: riñón 24-36 h, hígado 12-15 h, corazón y pulmón 4-6 h. #preservacion #trasplante",
+      "fuente": { "pagina": 21 }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "caso",
+      "gancho": "Fiebre y dolor lumbar a los 10 minutos de transfundir.",
+      "escenas": [
+        "Paciente postoperado recibe un concentrado de hematíes.",
+        "Fiebre, dolor lumbar, hipotensión y orina de color oscuro.",
+        "Se descubre un error de identificación de la bolsa."
+      ],
+      "pregunta": "¿Qué mecanismo explica el cuadro?",
+      "opciones": ["Sobrecarga circulatoria", "Anticuerpos IgM preformados y complemento", "Anticuerpos antileucocitarios del donante"],
+      "c": 1,
+      "explicacion": "Reacción hemolítica aguda por incompatibilidad ABO: IgM preformadas activan el complemento y hemolizan dentro del vaso. Se previene con determinación ABO/Rh y pruebas cruzadas.",
+      "fuente": { "pagina": 4 }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "Riñón trasplantado que se pone negro en el quirófano.",
+      "escenas": [
+        "Al desclampar, el injerto se colorea y en minutos se vuelve violáceo y flácido.",
+        "La biopsia muestra trombosis y necrosis hemorrágica."
+      ],
+      "pregunta": "¿Qué falló?",
+      "opciones": ["Dosis baja de tacrolimus", "Anticuerpos preformados: crossmatch", "Infección del injerto"],
+      "c": 1,
+      "explicacion": "Rechazo hiperagudo: anticuerpos preformados anti-HLA o anti-ABO activan masivamente el complemento. No se trata, se previene con crossmatch negativo y compatibilidad ABO.",
+      "fuente": { "pagina": 11 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Seis años después, el riñón trasplantado se apaga despacio.",
+      "escenas": [
+        "La creatinina sube poco a poco a lo largo de meses.",
+        "La biopsia: lesión vascular progresiva y fibrosis intersticial."
+      ],
+      "pregunta": "¿Qué tipo de rechazo es?",
+      "opciones": ["Hiperagudo", "Agudo celular", "Crónico"],
+      "c": 2,
+      "explicacion": "Rechazo crónico: meses o años, lesión vascular, inflamación crónica y fibrosis, con pérdida lenta de función. Responde mal al tratamiento, por eso la clave es la prevención.",
+      "fuente": { "pagina": 13 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Donante en muerte encefálica que orina litros.",
+      "escenas": [
+        "Tras la muerte encefálica, la diuresis se dispara y la tensión es inestable.",
+        "La orina es muy diluida."
+      ],
+      "pregunta": "¿Qué explica la poliuria?",
+      "opciones": ["Diabetes insípida por déficit de ADH", "Necrosis tubular", "Exceso de sueroterapia"],
+      "c": 0,
+      "explicacion": "En la muerte encefálica se pierde la ADH y aparece diabetes insípida, junto a la tormenta catecolaminérgica y la inestabilidad hemodinámica. El manejo del donante busca una perfusión óptima.",
+      "fuente": { "pagina": 20 }
+    }
+  ]
+}

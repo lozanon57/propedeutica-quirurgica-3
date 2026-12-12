@@ -1,0 +1,301 @@
+{
+  "id": "t25",
+  "emoji": "🦵",
+  "bio": "Qué pasa cuando a una pierna no le llega bastante sangre: Poiseuille, la placa, el semáforo de Rutherford y la escalera de Fontaine.",
+  "historias": [
+    {
+      "titulo": "La mitad de radio, un 6 % de flujo",
+      "dato": "1/16",
+      "texto": "Por la ley de Poiseuille, el flujo depende del radio elevado a la cuarta. Si el radio baja a la mitad, el flujo no cae a la mitad: cae a la dieciseisava parte.",
+      "fuente": { "pagina": 4 }
+    },
+    {
+      "titulo": "Silenciosa hasta la mitad",
+      "dato": "50 %",
+      "texto": "Hasta que la estenosis reduce el diámetro un 50 %, las arteriolas distales se dilatan y compensan. A partir de ahí la reserva se agota y el flujo se desploma.",
+      "fuente": { "pagina": 13 }
+    },
+    {
+      "titulo": "El techo de las colaterales",
+      "dato": "40 %",
+      "texto": "Como mucho devuelven un 40 % de lo que daba la arteria original. Dan para el reposo, no para andar: eso es la claudicación.",
+      "fuente": { "pagina": 14 }
+    },
+    {
+      "titulo": "Mira la otra pierna",
+      "texto": "Ante una isquemia aguda, palpa el pulso contralateral. Normal: el árbol está sano y el problema vino de fuera, embolia. Disminuido: aterosclerosis bilateral, trombosis.",
+      "fuente": { "pagina": 15 }
+    },
+    {
+      "titulo": "Lo que separa el rojo del negro",
+      "texto": "En la clasificación de Rutherford, lo único que distingue la pierna inmediatamente amenazada de la irreversible es el Doppler venoso.",
+      "fuente": { "pagina": 17 }
+    },
+    {
+      "titulo": "Un ITB alto no es un ITB normal",
+      "dato": "> 1,40",
+      "texto": "Por encima de 1,40 la arteria está calcificada y no se deja comprimir. Pasa en diabéticos de muchos años, en diálisis y en muy ancianos.",
+      "fuente": { "pagina": 20 }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "numero",
+      "titulo": "El radio manda, y manda a la cuarta",
+      "slides": [
+        {
+          "titulo": "Ley de Poiseuille",
+          "texto": "El flujo es proporcional al gradiente de presión y a la **cuarta potencia del radio**, e inversamente proporcional a la longitud y a la viscosidad."
+        },
+        {
+          "titulo": "Haz la cuenta",
+          "items": [
+            "Radio al 75 %: queda un 32 % del flujo (0,75⁴)",
+            "Radio al 50 %: queda un 6 % del flujo (0,5⁴ = 1/16)"
+          ]
+        },
+        {
+          "titulo": "Y además, turbulencia",
+          "texto": "Poiseuille vale para el flujo laminar. Tras una estenosis el flujo se vuelve turbulento: pierde mucha más energía y se oye como un soplo."
+        }
+      ],
+      "pie": "Por eso una estenosis «pequeña» no lo es. Si te piden el flujo tras reducir el radio, eleva la fracción a la cuarta. #poiseuille #hemodinamica",
+      "fuente": { "pagina": 4 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Laplace: por qué un aneurisma acaba rompiéndose",
+      "slides": [
+        {
+          "titulo": "La ley",
+          "texto": "Tensión de la pared = presión × radio ÷ grosor de la pared."
+        },
+        {
+          "titulo": "El círculo vicioso",
+          "texto": "Al dilatarse sube el radio y se adelgaza la pared. La tensión crece y el aneurisma se dilata todavía más: cuanto más grande, más deprisa crece y más fácil se rompe."
+        },
+        {
+          "titulo": "Cómo se presenta la rotura",
+          "items": [
+            "Dolor abdominal o lumbar súbito",
+            "Hipotensión o shock",
+            "Masa pulsátil abdominal"
+          ]
+        }
+      ],
+      "pie": "Varón mayor, hipertenso y fumador con esa tríada: aneurisma de aorta roto. Si está inestable, al quirófano. #aneurisma #laplace",
+      "fuente": { "pagina": 8 }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "La primera función que pierde el endotelio",
+      "slides": [
+        {
+          "titulo": "Antes que la placa",
+          "texto": "Lo primero que se pierde es el **óxido nítrico**, y ocurre mucho antes de que haya ninguna placa visible."
+        },
+        {
+          "titulo": "Quién hace qué",
+          "items": [
+            "Endotelio: no se contrae, manda señales con óxido nítrico",
+            "Media: músculo liso, es la capa que se contrae",
+            "PDGF: lo sueltan plaquetas y macrófagos y engorda la placa"
+          ]
+        }
+      ],
+      "pie": "El endotelio da las órdenes; la media las ejecuta. Y la aterosclerosis causa el 95 % de la isquemia crónica de las piernas. #endotelio #aterosclerosis",
+      "fuente": { "pagina": 12 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Embolia o trombosis, a pie de cama",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["", "Embolia", "Trombosis"],
+            "filas": [
+              ["Arteria de base", "Sana", "Enferma, con placa"],
+              ["Colaterales", "No ha dado tiempo", "Desarrolladas"],
+              ["Instauración", "Minutos, brusca", "Más lenta"],
+              ["Pulso contralateral", "Normal", "Disminuido"]
+            ]
+          }
+        },
+        {
+          "titulo": "Por qué la embolia es tan dramática",
+          "texto": "Sin colaterales formadas, la arteria sana que se tapa de golpe deja la pierna sin plan B. Sobre una estenosis antigua, la colateral amortigua el golpe."
+        }
+      ],
+      "pie": "La pregunta que lo resuelve en diez segundos: ¿cómo está el pulso de la otra pierna? #isquemiaaguda #embolia",
+      "fuente": { "pagina": 15 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Las seis P de la isquemia aguda",
+      "slides": [
+        {
+          "titulo": "Falta riego",
+          "items": [
+            "Pain: dolor",
+            "Pallor: palidez",
+            "Pulselessness: ausencia de pulso",
+            "Poikilothermia: frialdad"
+          ]
+        },
+        {
+          "titulo": "Se acaba el tiempo",
+          "items": [
+            "Paresthesia: parestesias",
+            "Paralysis: parálisis"
+          ]
+        },
+        {
+          "texto": "Las dos últimas dicen que el nervio, el tejido que peor tolera la isquemia, ya está sufriendo."
+        }
+      ],
+      "pie": "Explora el déficit motor aunque duela: pídele que mueva los dedos. Si no puede, cambia lo que vas a hacer en la próxima hora. #seisp #urgencias",
+      "fuente": { "pagina": 16 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "El semáforo de Rutherford",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["Grado", "Qué hay", "Doppler"],
+            "filas": [
+              ["I, viable", "Sin déficit sensitivo ni motor", "Arterial audible"],
+              ["IIa, marginal", "Déficit sensitivo mínimo, en dedos", "Arterial no, venoso sí"],
+              ["IIb, inmediata", "Más déficit sensitivo y motor leve", "Arterial no, venoso sí"],
+              ["III, irreversible", "Anestesia, parálisis, rigidez", "Tampoco el venoso"]
+            ]
+          }
+        },
+        {
+          "titulo": "Y antes de nada",
+          "texto": "Heparina, analgesia y graduar. Al reabrir, vigila lo que suelta el músculo isquémico: potasio y mioglobina, y el síndrome compartimental."
+        }
+      ],
+      "pie": "En la isquemia aguda decide el semáforo, no el reloj. El grado III no se revasculariza: se amputa. #rutherford #isquemiaaguda",
+      "fuente": { "pagina": 17 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Fontaine: cuándo se opera en cada escalón",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["Estadio", "Qué le pasa", "Cirugía"],
+            "filas": [
+              ["I", "Asintomático", "No"],
+              ["IIa", "Claudica a más de 200 m", "Solo si limita su vida"],
+              ["IIb", "Claudica a menos de 200 m", "Solo si limita su vida"],
+              ["III", "Dolor en reposo", "Sí: revascularizar"],
+              ["IV", "Úlcera o gangrena", "Sí: revascularizar"]
+            ]
+          }
+        },
+        {
+          "texto": "En el estadio II se opera por calidad de vida; en el III y el IV, para salvar la pierna."
+        }
+      ],
+      "pie": "No la confundas con Rutherford: Fontaine es la escalera de la isquemia crónica; el semáforo de Rutherford, la aguda. #fontaine #claudicacion",
+      "fuente": { "pagina": 23 }
+    },
+    {
+      "tipo": "error",
+      "titulo": "Lo que no se hace primero con un claudicante",
+      "slides": [
+        {
+          "titulo": "No empieces por aquí",
+          "items": [
+            "Mandarlo a operar de entrada",
+            "Pensar que la estatina es para la pierna"
+          ]
+        },
+        {
+          "titulo": "Lo primero",
+          "texto": "Andar y dejar de fumar. El ejercicio no abre la arteria: enseña al músculo a aprovechar mejor la sangre que le llega. La estatina es para el corazón."
+        }
+      ],
+      "pie": "Operar es lo último en la claudicación. Si vuelve andando más con el mismo índice tobillo-brazo, es lo esperado. #claudicacion #ejercicio",
+      "fuente": { "pagina": 22 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Después del índice tobillo-brazo, qué imagen",
+      "slides": [
+        {
+          "items": [
+            "1. Eco-Doppler arterial: la primera, sin radiación ni contraste",
+            "2. Angio-TC o angio-RM: mapa en 3D antes de revascularizar",
+            "3. Arteriografía: con catéter, en el propio tratamiento endovascular"
+          ]
+        },
+        {
+          "titulo": "Y para abrir la arteria",
+          "texto": "Bypass, que rodea la oclusión con un injerto, o endovascular, que la abre desde dentro. Las dos sirven: la pregunta es cuál le conviene a este paciente."
+        }
+      ],
+      "pie": "Primero el eco-Doppler; el mapa en 3D solo cuando se va a revascularizar. #imagen #revascularizacion",
+      "fuente": { "pagina": 21 }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "trampa",
+      "gancho": "Un índice tobillo-brazo de 1,45. ¿Todo en orden?",
+      "escenas": [
+        "Diabético de 71 años en hemodiálisis, con una herida en el talón que no cierra.",
+        "No le palpas los pulsos distales.",
+        "El índice tobillo-brazo sale 1,45."
+      ],
+      "pregunta": "¿Cómo interpretas ese índice?",
+      "opciones": ["Normal: descarta isquemia", "Falseado por una arteria no compresible", "Indica isquemia grave"],
+      "c": 1,
+      "explicacion": "Por encima de 1,40 la arteria está calcificada y el manguito no la colapsa. No es normal: es ininterpretable. Hay que medir la presión en el dedo o el oxígeno transcutáneo.",
+      "fuente": { "pagina": 20 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Pierna fría de golpe. La otra, perfecta.",
+      "escenas": [
+        "Mujer de 78 años con fibrilación auricular. Dolor brusco en la pierna izquierda hace dos horas.",
+        "Pierna pálida y fría, sin pulsos. Nunca había claudicado.",
+        "En la pierna derecha los pulsos son normales."
+      ],
+      "pregunta": "¿Qué mecanismo es más probable?",
+      "opciones": ["Trombosis sobre placa", "Embolia sobre arteria sana", "Insuficiencia venosa aguda"],
+      "c": 1,
+      "explicacion": "Pulso contralateral normal y comienzo brusco sin claudicación previa: el árbol arterial está sano y el problema vino de fuera. Embolia, en una paciente con una fuente embolígena.",
+      "fuente": { "pagina": 15 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Pierna paralizada, rígida y sin Doppler venoso.",
+      "escenas": [
+        "Varón de 70 años con isquemia aguda de muchas horas de evolución.",
+        "Pierna anestesiada, sin movilidad y con la musculatura rígida.",
+        "No se oye Doppler arterial ni venoso."
+      ],
+      "pregunta": "¿Qué grado de Rutherford y qué conducta?",
+      "opciones": ["IIa: trombólisis", "IIb: revascularización urgente", "III: amputación primaria"],
+      "c": 2,
+      "explicacion": "Anestesia, parálisis y Doppler venoso inaudible es el grado III, irreversible. Revascularizar expondría al paciente a un síndrome de reperfusión letal; la conducta es amputar.",
+      "fuente": { "pagina": 17 }
+    },
+    {
+      "tipo": "mito",
+      "gancho": "Duerme en el sillón y dice que es la edad.",
+      "escenas": [
+        "Fumador de 68 años. Le duele el pie por la noche.",
+        "Se le calma sacando la pierna de la cama y dejándola colgar."
+      ],
+      "pregunta": "¿En qué estadio de Fontaine está?",
+      "opciones": ["IIa", "IIb", "III"],
+      "c": 2,
+      "explicacion": "Dolor en reposo, típicamente nocturno, que cede con la pierna colgando porque la gravedad suma presión de perfusión: estadio III. Ya no se opera por calidad de vida, sino para salvar la pierna.",
+      "fuente": { "pagina": 19 }
+    }
+  ]
+}

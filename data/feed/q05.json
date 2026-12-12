@@ -1,0 +1,270 @@
+{
+  "id": "q05",
+  "emoji": "🩻",
+  "bio": "Hipertrófica, queloide y retráctil: cómo distinguirlas y tratarlas. Además, heridas crónicas, úlceras por presión y úlcera de Marjolin.",
+  "historias": [
+    {
+      "titulo": "Se queda en su sitio",
+      "texto": "La cicatriz hipertrófica aumenta de volumen pero no sale de la herida original. Es rosada, rugosa, rígida, pica y duele.",
+      "fuente": { "pagina": 7 }
+    },
+    {
+      "titulo": "Se sale de los bordes",
+      "texto": "El queloide crece más allá de la herida original y rara vez involuciona. Es más frecuente en afroamericanos y asiáticos.",
+      "fuente": { "pagina": 12 }
+    },
+    {
+      "titulo": "Dónde aparecen los queloides",
+      "texto": "Clavículas, tronco, extremidades superiores y cara. Hay susceptibilidad genética y posibles factores hormonales.",
+      "fuente": { "pagina": 12 }
+    },
+    {
+      "titulo": "Cuándo es crónica",
+      "dato": "3 meses",
+      "texto": "Herida que no consigue integridad anatómica y funcional en 3 meses: úlceras por presión, diabéticas, venosas o arteriales.",
+      "fuente": { "pagina": 25 }
+    },
+    {
+      "titulo": "Las úlceras por presión se evitan",
+      "dato": "95 %",
+      "texto": "Son evitables en un 95 %. Su incidencia llega al 20 % en pacientes críticos y al 8 % en el medio hospitalario.",
+      "fuente": { "pagina": 26 }
+    },
+    {
+      "titulo": "Una úlcera antigua que cambia",
+      "texto": "Quemaduras, osteomielitis crónica, úlceras por presión o venosas e hidrosadenitis pueden malignizar. Ante la duda, biopsia.",
+      "fuente": { "pagina": 28 }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "comparacion",
+      "titulo": "Hipertrófica o queloide, en una tabla",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["", "Hipertrófica", "Queloide"],
+            "filas": [
+              ["Extensión", "En el mismo lugar", "Más allá de los bordes"],
+              ["Colágeno", "Tipo III organizado", "Tipos I y III desorganizado"],
+              ["Causa", "Quemaduras y tensión", "Genética y hormonas"],
+              ["¿Prevenible?", "Sí", "No"],
+              ["¿Involuciona?", "Sí", "No"]
+            ]
+          }
+        }
+      ],
+      "pie": "La clave clínica es una sola: si sobrepasa la herida original, es un queloide. #queloide #cicatrizhipertrofica",
+      "fuente": { "pagina": 18 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Por qué se hace hipertrófica una cicatriz",
+      "slides": [
+        {
+          "titulo": "La cadena",
+          "texto": "Tensión, más **TGF-β**, activación de fibroblastos, exceso de depósito de colágeno y menos degradación."
+        },
+        {
+          "titulo": "El dolor",
+          "texto": "Los miofibroblastos persisten tras la epitelización y mantienen una contracción que puede doler."
+        },
+        {
+          "titulo": "La histología",
+          "texto": "Colágeno tipo III bien organizado e islas de fibroblastos, pequeños vasos y fibras de colágeno por toda la dermis."
+        }
+      ],
+      "pie": "Es frecuente en quemaduras y en zonas con mucha tensión. #fisiopatologia",
+      "fuente": { "pagina": 8 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Tratamiento de la cicatriz hipertrófica",
+      "slides": [
+        {
+          "titulo": "Prevención",
+          "items": [
+            "Evitar la tensión",
+            "Apósitos compresivos o de silicona durante la maduración",
+            "Si persiste: corticoide intralesional en dermis papilar cada 2-4 semanas"
+          ]
+        },
+        {
+          "titulo": "Cirugía",
+          "items": [
+            "Si es lineal y permanente más de 1 año",
+            "Resección y cierre primario con suturas subcutáneas",
+            "Con o sin plastia en Z"
+          ]
+        }
+      ],
+      "pie": "Los corticoides tienen precio: atrofia, hipopigmentación, telangiectasias e inyecciones muy dolorosas. #tratamiento",
+      "fuente": { "pagina": 9 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Cómo se forma un queloide",
+      "slides": [
+        {
+          "titulo": "La secuencia",
+          "items": [
+            "Respuesta inflamatoria: macrófagos y linfocitos secretan IL-3 e IL-4",
+            "Los queratinocitos liberan TGF-β1",
+            "El fibroblasto se transforma en miofibroblasto",
+            "Persisten miofibroblastos patológicos"
+          ]
+        },
+        {
+          "titulo": "Lo que se ve al microscopio",
+          "texto": "Colágeno I y III desorganizado, haces más gruesos y abundantes, y estructuras acelulares en la dermis profunda."
+        }
+      ],
+      "pie": "Más síntesis y menos degradación de colágeno: por eso no es prevenible ni involuciona. #queloide",
+      "fuente": { "pagina": 14 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Qué se usa contra el queloide",
+      "slides": [
+        {
+          "items": [
+            "Apósitos de silicona",
+            "Corticoides, con peores resultados que en la hipertrófica",
+            "5-fluorouracilo, bleomicina o verapamilo intralesional",
+            "Imiquimod al 5 %, que estimula el interferón gamma"
+          ]
+        },
+        {
+          "titulo": "Si es refractario más de 1 año",
+          "texto": "Escisión quirúrgica más tratamiento complementario: radioterapia o braquiterapia postoperatoria con iridio 192. Con imiquimod más cirugía, la recidiva es del 0-29 %."
+        }
+      ],
+      "pie": "Nunca solo cirugía: el queloide extirpado sin complemento tiende a volver. #queloide",
+      "fuente": { "pagina": 16 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "La cicatriz retráctil",
+      "slides": [
+        {
+          "titulo": "Qué es",
+          "texto": "También llamada hipertrófica extensa o hipertrófica retráctil. Aparece donde la tensión es **crónica**: la fuerza tensil perpetúa la inflamación, el TGF-β1 y los miofibroblastos."
+        },
+        {
+          "titulo": "Dónde",
+          "items": [
+            "Cicatrices que cruzan en longitudinal pliegues de flexión",
+            "Palmas y dedos",
+            "Heridas de segunda intención",
+            "Quemaduras, que dan bridas"
+          ]
+        }
+      ],
+      "pie": "Superficie irregular, fijación a planos profundos, limitación de movimiento y dolor. #cicatrizretractil",
+      "fuente": { "pagina": 21 }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "Una cicatriz puede dar la vuelta a un párpado",
+      "slides": [
+        {
+          "texto": "Labios, cejas y párpados resisten poco la tracción. En el párpado, la retracción puede evertirlo y causar un **ectropión**."
+        },
+        {
+          "titulo": "Cómo se trata",
+          "texto": "La retráctil necesita cirugía con más frecuencia que las otras: plastia en Z o en W y colgajos cutáneos."
+        }
+      ],
+      "pie": "La prevención es la misma que en la hipertrófica: evitar la tensión. #ectropion",
+      "fuente": { "pagina": 22 }
+    },
+    {
+      "tipo": "numero",
+      "titulo": "30 mmHg durante una hora",
+      "slides": [
+        {
+          "titulo": "Presión",
+          "texto": "Una presión perpendicular a la piel de más de **30 mmHg** mantenida **una hora** ocluye los capilares y produce isquemia."
+        },
+        {
+          "titulo": "Fricción",
+          "texto": "Fuerzas tangenciales a la piel: el roce con las sábanas o el deslizamiento del paciente."
+        }
+      ],
+      "pie": "La úlcera por presión es una lesión isquémica en zonas de apoyo. Por eso se previene cambiando de postura. #ulceraporpresion",
+      "fuente": { "pagina": 26 }
+    },
+    {
+      "tipo": "error",
+      "titulo": "Por qué una herida crónica no cierra",
+      "slides": [
+        {
+          "titulo": "El círculo",
+          "texto": "Colonización bacteriana, tejido necrótico, cuerpos extraños e hipoxia activan los neutrófilos y las proteasas. Se crea un estado prooxidante que se amplifica."
+        },
+        {
+          "titulo": "El edema",
+          "texto": "Separa los capilares entre sí y reduce la difusión de oxígeno."
+        }
+      ],
+      "pie": "El error es pensar que solo falta tiempo: la herida crónica está atrapada en la inflamación. #heridacronica",
+      "fuente": { "pagina": 28 }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "caso",
+      "gancho": "Un pendiente y una masa que no para de crecer.",
+      "escenas": [
+        "Mujer de 24 años. Se perforó el lóbulo de la oreja hace un año.",
+        "Tiene una masa firme que ya sobrepasa con mucho el orificio original.",
+        "No ha disminuido con el tiempo."
+      ],
+      "pregunta": "¿Qué tipo de cicatriz es?",
+      "opciones": ["Cicatriz hipertrófica", "Queloide", "Cicatriz retráctil", "Úlcera de Marjolin"],
+      "c": 1,
+      "explicacion": "El queloide crece más allá de los bordes de la herida original y rara vez involuciona. La hipertrófica se queda en el mismo lugar y puede regresar.",
+      "fuente": { "pagina": 12 }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "Cicatriz gruesa tras una quemadura en el antebrazo.",
+      "escenas": [
+        "Seis meses después de una quemadura.",
+        "La cicatriz es rosada, abultada y pica, pero no sale de la zona quemada."
+      ],
+      "pregunta": "¿Qué es lo primero?",
+      "opciones": ["Escisión y radioterapia", "Apósitos compresivos o de silicona", "Braquiterapia con iridio 192"],
+      "c": 1,
+      "explicacion": "Es una cicatriz hipertrófica. Se previene y trata evitando la tensión, con apósitos compresivos o de silicona. La cirugía se reserva para las que persisten más de un año.",
+      "fuente": { "pagina": 9 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "No puede estirar el dedo tras una quemadura en la palma.",
+      "escenas": [
+        "Quemadura en la palma que cerró por segunda intención.",
+        "Meses después, una banda dura cruza el pliegue de flexión.",
+        "El dedo no se extiende del todo."
+      ],
+      "pregunta": "¿Qué tratamiento es el más probable?",
+      "opciones": ["Solo corticoide intralesional", "Plastia en Z o colgajo", "Esperar a que involucione"],
+      "c": 1,
+      "explicacion": "Es una cicatriz retráctil con brida sobre un pliegue de flexión. Es la que con más frecuencia necesita cirugía: plastia en Z o en W y colgajos cutáneos.",
+      "fuente": { "pagina": 23 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Una úlcera de 20 años que ahora sangra.",
+      "escenas": [
+        "Varón con una cicatriz de quemadura antigua en la pierna.",
+        "Desde hace meses tiene una úlcera que no cierra, con bordes elevados."
+      ],
+      "pregunta": "¿Qué hay que hacer?",
+      "opciones": ["Curas y esperar", "Biopsia", "Corticoide tópico"],
+      "c": 1,
+      "explicacion": "Las heridas crónicas sobre quemaduras, osteomielitis, úlceras por presión o venosas e hidrosadenitis pueden malignizar: es la úlcera de Marjolin. Hay que biopsiar.",
+      "fuente": { "pagina": 28 }
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+{
+  "id": "q18",
+  "lite": true,
+  "n": 18,
+  "tema": "Tema 18",
+  "titulo": "Epidemiología del trauma y biomecánica",
+  "subtitulo": "Carga epidemiológica del trauma, sistemas de trauma, mecanismos lesivos y biomecánica",
+  "bloque": "trauma",
+  "bloquesTemario": [
+    "Traumatismos"
+  ],
+  "fuente": "epidemiología del trauma y principios biomecánicos.pdf",
+  "glosario": [],
+  "test": [
+    {
+      "q": "Según los datos de la clase sobre epidemiología de la enfermedad traumática, ¿en qué franja de edad constituyen los traumatismos, a escala mundial, la principal causa de muerte e incapacidad?",
+      "o": [
+        "Entre los 65 y los 80 años",
+        "Entre los 5 y los 29 años",
+        "Entre los 45 y los 64 años",
+        "Por encima de los 80 años"
+      ],
+      "c": 1,
+      "e": [
+        "No es la franja señalada; en esas edades predominan las enfermedades cardiovasculares y oncológicas, aunque las caídas ganan peso como causa de trauma.",
+        "La diapositiva afirma que los traumatismos son la principal causa de muerte e incapacidad global entre los 5 y los 29 años, y el mensaje final lo amplía a la población de 40 años o menos. El trauma es la principal causa de muerte e incapacidad entre los 5 y los 29 años (y en menores de 40), lo que explica su enorme impacto social.",
+        "En la edad media de la vida el peso relativo del trauma disminuye frente a la patología crónica; no es la franja que destaca la clase.",
+        "En los muy ancianos el trauma (sobre todo caídas) es relevante, pero no es la primera causa global de muerte en ese grupo."
+      ],
+      "p": 9
+    },
+    {
+      "q": "En la clase se define la lesión traumática desde un punto de vista físico, como punto de partida de la biomecánica. ¿Cuál de las siguientes definiciones corresponde a la que se propone?",
+      "o": [
+        "Suceso dañino causado por una forma concreta de energía física o por barreras a su flujo",
+        "Pérdida de continuidad de la piel producida por un agente mecánico externo",
+        "Alteración tisular causada únicamente por la energía cinética de un proyectil",
+        "Conjunto de lesiones en dos o más regiones corporales con riesgo vital"
+      ],
+      "c": 0,
+      "e": [
+        "La clase define la lesión como un suceso dañino producido por alguna forma concreta de energía física o por barreras al flujo normal de la misma. Lesión es un suceso dañino producido por una forma concreta de energía física o por barreras a su flujo normal: la clave es la energía.",
+        "Describe una herida, que es solo un tipo de lesión; muchas lesiones graves (contusiones, desaceleraciones) se producen con la piel íntegra.",
+        "Restringe la lesión a los proyectiles; la definición incluye cualquier forma de energía física, también la térmica, eléctrica o química.",
+        "Corresponde al concepto de paciente politraumatizado, que se estudia en otra clase, no a la definición de lesión."
+      ],
+      "p": 5
+    },
+    {
+      "q": "La clase compara el impacto de la enfermedad traumática entre países con distinto nivel de renta y su capacidad de tratamiento y rehabilitación. Sobre estas diferencias, ¿qué afirmación recoge la clase?",
+      "o": [
+        "La mayoría de las muertes por traumatismo se concentra en los países de renta alta",
+        "En el África subsahariana los atropellos suponen menos muertes que en Europa occidental",
+        "En los países de renta baja la capacidad de rehabilitación crece al ritmo de la incidencia",
+        "El 90 % de las muertes por traumatismo se produce en países de renta baja y media"
+      ],
+      "c": 3,
+      "e": [
+        "Es lo contrario de lo que muestra la clase; los países de renta alta acumulan una fracción pequeña de las muertes.",
+        "Invierte los datos; en el África subsahariana los atropellos son el 55 % de las muertes por tráfico frente al 15 % en Norteamérica y Europa occidental.",
+        "La clase subraya precisamente el desajuste entre incidencia y capacidad de tratamiento y rehabilitación, con ejemplos como la fractura de tibia en Kenia.",
+        "La diapositiva señala que el 90 % de las muertes por traumatismos se produce en países de renta baja y media. El 90 % de las muertes por trauma ocurre en países de renta baja y media, donde la incidencia supera con creces la capacidad de tratamiento."
+      ],
+      "p": 12
+    },
+    {
+      "q": "Una consejería de sanidad quiere implantar un «sistema de trauma» en su comunidad. Según la definición clásica que recoge la clase (Optimal hospital resources for the care of the seriously injured, 1976), ¿qué lo caracteriza?",
+      "o": [
+        "Un único hospital de nivel I que centraliza toda la atención al traumatizado grave",
+        "Un esfuerzo coordinado en un área geográfica definida, integrado en el sistema de salud",
+        "Un protocolo prehospitalario limitado al transporte rápido al hospital más cercano",
+        "Un registro de traumatismos graves destinado solo a la investigación epidemiológica"
+      ],
+      "c": 1,
+      "e": [
+        "Confunde el sistema con uno de sus elementos; un centro de trauma forma parte del sistema, pero no lo define.",
+        "La definición habla de un esfuerzo organizado y coordinado en un área geográfica definida que ofrece el mejor rango de cuidados a todos los traumatizados y está integrado en los sistemas locales de salud. Un sistema de trauma integra prevención, atención prehospitalaria, hospitalaria, rehabilitación y registro en un área geográfica definida; se estima que salvaría dos millones de vidas al año en países de renta baja y media.",
+        "La atención prehospitalaria y el transporte son solo un eslabón; además, el destino adecuado no es siempre el hospital más cercano.",
+        "El registro y análisis de datos es un componente del sistema, pero no su definición ni su único fin."
+      ],
+      "p": 14
+    },
+    {
+      "q": "Según los datos del registro de trauma grave del Hospital Gregorio Marañón presentados en la clase, ¿cuál es la primera causa de lesiones y de mortalidad por traumatismo en las personas mayores de 40 años?",
+      "o": [
+        "Los atropellos de peatones",
+        "Las agresiones con arma blanca",
+        "Los accidentes de patinete eléctrico",
+        "Las caídas y precipitaciones"
+      ],
+      "c": 3,
+      "e": [
+        "Los atropellos son importantes en el tráfico urbano y en los países de renta baja, pero no son la primera causa por encima de los 40 años según el registro.",
+        "La violencia interpersonal es una causa relevante de trauma penetrante, pero no la primera causa en este grupo de edad.",
+        "Los patinetes son una causa emergente que afecta sobre todo a varones de 30 a 50 años, con baja mortalidad; no encabezan la estadística.",
+        "La diapositiva señala las caídas y precipitaciones como primera causa de lesiones y mortalidad por trauma en mayores de 40 años. En mayores de 40 años la primera causa de lesiones y muerte por trauma son las caídas y precipitaciones (autolesiones, accidentes laborales y caídas geriátricas)."
+      ],
+      "p": 20
+    },
+    {
+      "q": "En el análisis toxicológico de las víctimas mortales por accidentes de tráfico que se presenta en la clase, ¿qué dato es correcto respecto a los fallecidos con alcohol positivo?",
+      "o": [
+        "Más del 70 % tenía una alcoholemia igual o superior a 1,2 g/L",
+        "Más del 70 % tenía una alcoholemia inferior a 0,5 g/L",
+        "La mayoría tenía cifras entre 0,5 y 0,8 g/L",
+        "Menos del 10 % superaba la tasa máxima permitida"
+      ],
+      "c": 0,
+      "e": [
+        "Más del 70 % de los positivos en alcohol tenía una tasa de 1,2 g/L o superior (0,60 mg/L en aire espirado), una intoxicación muy grave, frente a un máximo legal de 0,5 g/L. En los fallecidos por tráfico con alcohol positivo, más del 70 % tenía 1,2 g/L o más: intoxicaciones muy graves, no alcoholemias límite.",
+        "Es lo contrario; los positivos estaban muy por encima del límite legal, no por debajo.",
+        "Subestima las cifras; la clase destaca alcoholemias de 1,2 g/L o más en la gran mayoría.",
+        "Contradice el dato; la mayoría superaba con creces la tasa permitida."
+      ],
+      "p": 16
+    },
+    {
+      "q": "Varón de 36 años que conducía un patinete eléctrico sin casco a las tres de la madrugada, tras una cena con consumo de alcohol, y cae al suelo a gran velocidad. Según los datos de la clase sobre los nuevos vehículos urbanos, ¿qué patrón de lesión es el más frecuente en este tipo de accidente?",
+      "o": [
+        "Lesiones torácicas en más del 30 % de los casos",
+        "Fracturas de miembros inferiores en más de la mitad",
+        "Traumatismo craneoencefálico y facial en más del 30 %",
+        "Lesión de víscera hueca abdominal por el manillar"
+      ],
+      "c": 2,
+      "e": [
+        "Es el patrón de la bicicleta, en la que más del 30 % de las lesiones son torácicas; no el del patinete.",
+        "La clase no da esa cifra; en el patinete destacan las fracturas de miembros superiores (17 %), no las de miembros inferiores.",
+        "En el patinete eléctrico más del 30 % de los lesionados sufre traumatismo craneoencefálico y facial, de ahí el llamamiento al casco obligatorio. En los accidentes de patinete eléctrico predominan el TCE y el traumatismo facial (>30 %); en la bicicleta, las lesiones torácicas.",
+        "La clase no describe lesiones abdominales como patrón característico del patinete; destaca la cabeza, la cara y los miembros superiores."
+      ],
+      "p": 19
+    },
+    {
+      "q": "De los 4,4 millones de muertes anuales por traumatismos en el mundo, una parte importante se debe a la violencia. Respecto a la violencia interpersonal como causa de muerte traumática, ¿qué afirmación se recoge en la clase?",
+      "o": [
+        "La mayoría de las muertes violentas se produce en conflictos armados",
+        "Los homicidios causan más muertes que los suicidios",
+        "Las tasas de homicidio más altas se registran en Europa occidental",
+        "El 90 % de las muertes violentas ocurre fuera de situaciones de conflicto"
+      ],
+      "c": 3,
+      "e": [
+        "Es el error que corrige la clase; la Declaración de Ginebra (2006) señala que la gran mayoría de las muertes violentas se produce fuera de los conflictos.",
+        "Invierte la proporción; la clase indica 1 de cada 3 por suicidio frente a 1 de cada 10 por homicidio.",
+        "Las tasas más altas de homicidio intencional que muestra la clase corresponden a Centroamérica y Venezuela (Honduras, Venezuela, Belice, El Salvador, Guatemala).",
+        "Según la Declaración de Ginebra (2006), el 90 % de las muertes violentas ocurre fuera de situaciones de conflicto. La violencia interpersonal causa 1,25 millones de muertes anuales y el 90 % ocurre fuera de los conflictos armados; el suicidio supera al homicidio."
+      ],
+      "p": 22
+    },
+    {
+      "q": "Según la clasificación del trauma por el mecanismo lesivo y la integridad cutánea que se expone en la clase, ¿en qué grupo se incluye una lesión producida por desaceleración brusca en un accidente de tráfico?",
+      "o": [
+        "Traumatismo abierto o penetrante",
+        "Traumatismo cerrado o contuso",
+        "Lesión primaria por explosión",
+        "Traumatismo penetrante de alta energía"
+      ],
+      "c": 1,
+      "e": [
+        "Los traumatismos abiertos o penetrantes son los producidos por arma blanca o de fuego, con rotura de la integridad cutánea.",
+        "La desaceleración y la compresión son los dos mecanismos del traumatismo cerrado o contuso. Trauma cerrado = desaceleración y compresión; trauma abierto o penetrante = arma blanca y arma de fuego.",
+        "La lesión primaria por explosión se debe al cambio brusco de presión de la onda expansiva, no a una desaceleración vehicular.",
+        "Corresponde a las heridas por arma de fuego de rifles o escopetas, no a una desaceleración."
+      ],
+      "p": 28
+    },
+    {
+      "q": "En el trauma cerrado, la clase distingue las lesiones por compresión de vísceras de las lesiones por desaceleración, que producen avulsión de estructuras fijas. ¿Cuál de las siguientes es una lesión típica por desaceleración?",
+      "o": [
+        "Contusión miocárdica",
+        "Rotura diafragmática",
+        "Rotura aórtica",
+        "Rotura intestinal"
+      ],
+      "c": 2,
+      "e": [
+        "Aparece en la clase como ejemplo de lesión por compresión del corazón entre esternón y columna.",
+        "Es un ejemplo de lesión por compresión, por aumento brusco de la presión abdominal.",
+        "La rotura aórtica es el ejemplo clásico de avulsión de una estructura fija por desaceleración, junto con la laceración hepática central, los hematomas intracraneales y los desgarros mesentéricos. Desaceleración = avulsión de estructuras fijas (rotura aórtica, laceración hepática central, desgarro mesentérico); compresión = contusión miocárdica, rotura diafragmática, estallido hepático, rotura intestinal, neumotórax.",
+        "La clase la incluye entre las lesiones por compresión; lo típico de la desaceleración en el abdomen son los desgarros mesentéricos y la avulsión de órganos."
+      ],
+      "p": 30
+    },
+    {
+      "q": "Varón de 28 años que se precipita desde un cuarto piso y cae de pie sobre el asfalto. Está consciente y refiere dolor intenso en ambos talones. Según el patrón de lesiones descrito en clase para este tipo de caída, ¿qué otra lesión debe buscarse activamente?",
+      "o": [
+        "Fractura de columna lumbar o dorsal",
+        "Fractura de Colles bilateral",
+        "Fractura de la columna cervical alta",
+        "Fractura bilateral de clavícula"
+      ],
+      "c": 0,
+      "e": [
+        "La caída de pie transmite la energía en sentido axial y produce fracturas bilaterales de calcáneo, tobillo, tibia y peroné, fracturas de columna lumbar o dorsal y lesiones por desaceleración. Caída de pie (síndrome de Don Juan): fracturas bilaterales de calcáneo y de miembros inferiores más fractura de columna lumbar o dorsal; hay que buscarlas siempre.",
+        "Es el patrón de la caída sobre las manos, no sobre los pies.",
+        "La lesión cervical y el traumatismo craneofacial son típicos de la caída sobre la cabeza.",
+        "La fractura de clavícula es típica del impacto lateral en un accidente de tráfico, no de la caída de pie."
+      ],
+      "p": 34
+    },
+    {
+      "q": "Trabajador de 45 años en una fábrica donde se produce una explosión. El viento de la explosión lo proyecta contra una pared y sufre una fractura diafisaria de fémur, sin heridas por fragmentos ni lesiones timpánicas. Según la clasificación de las lesiones por explosión de la clase, ¿cómo se clasifica esta fractura?",
+      "o": [
+        "Lesión primaria, por el cambio brusco de presión",
+        "Lesión secundaria, por el impacto de metralla",
+        "Lesión primaria magnificada por ondas reflejadas",
+        "Lesión terciaria, por el desplazamiento corporal"
+      ],
+      "c": 3,
+      "e": [
+        "La lesión primaria afecta sobre todo a las cavidades con aire (oído, pulmón, intestino) por la onda de sobrepresión; no explica una fractura por choque contra una pared.",
+        "La lesión secundaria la producen los fragmentos y la metralla proyectados; el caso descarta heridas por fragmentos.",
+        "Las ondas reflejadas aumentan la gravedad de las lesiones primarias en espacios cerrados, pero el mecanismo de esta fractura no es la presión.",
+        "El desplazamiento del cuerpo por el viento de explosión, con impacto contra una superficie, define la lesión terciaria, igual que las causadas por el derrumbe de edificios. Explosión: primaria = sobrepresión sobre cavidades con aire; secundaria = metralla; terciaria = proyección del cuerpo o derrumbe."
+      ],
+      "p": 39
+    },
+    {
+      "q": "Al comparar la biomecánica de las heridas por arma blanca con la de las heridas por arma de fuego, ¿qué afirmación es correcta según la clase?",
+      "o": [
+        "Las heridas por arma blanca son de alta energía y trayectoria impredecible",
+        "La gravedad de las heridas por arma de fuego no depende del calibre",
+        "En las heridas por arma de fuego la trayectoria puede modificarse en los tejidos",
+        "Las heridas por arma blanca son únicas y no se asocian a contusiones"
+      ],
+      "c": 2,
+      "e": [
+        "Describe lo contrario; las heridas por arma blanca son de baja energía y de trayectoria lineal y habitualmente única.",
+        "La clase indica que las heridas por arma de fuego dependen del calibre del proyectil y del tipo de arma.",
+        "En las heridas por arma de fuego la energía se disipa por la resistencia de los tejidos y la trayectoria puede modificarse, de modo que no siempre es una línea recta entre orificios. Arma blanca: baja energía, trayectoria lineal, a menudo heridas múltiples con contusiones; arma de fuego: depende del calibre y del arma, y la trayectoria puede desviarse.",
+        "La clase advierte de que las heridas por arma blanca suelen ser múltiples y pueden acompañarse de traumatismos contusos."
+      ],
+      "p": 37
+    },
+    {
+      "q": "En los atentados con explosivos, los heridos en espacios cerrados, como autobuses o trenes, tienen lesiones mucho más graves que los heridos en espacios abiertos (49 % frente a 7,8 % en la serie citada en clase). ¿Qué mecanismo explica este hecho?",
+      "o": [
+        "La mayor carga explosiva empleada en los espacios cerrados",
+        "Las ondas reflejadas, que se magnifican hasta 8-9 veces",
+        "La ausencia de lesiones terciarias en los espacios abiertos",
+        "La mayor distancia media de las víctimas al epicentro"
+      ],
+      "c": 1,
+      "e": [
+        "La carga influye en la gravedad, pero la clase atribuye la diferencia entre espacios cerrados y abiertos a la reflexión de la onda, no a la cantidad de explosivo.",
+        "En recintos cerrados las ondas se reflejan en las paredes y se magnifican hasta 8-9 veces, lo que aumenta mucho las lesiones. En espacios cerrados las ondas reflejadas se magnifican hasta 8-9 veces y multiplican la gravedad de las lesiones por explosión.",
+        "Las lesiones terciarias por desplazamiento corporal también ocurren en espacios abiertos; no explican la diferencia.",
+        "En un autobús las víctimas suelen estar más cerca del artefacto, no más lejos; la distancia mayor protegería."
+      ],
+      "p": 40
+    },
+    {
+      "q": "Mujer de 34 años, copiloto con cinturón de seguridad, en una colisión frontal con gran deformidad del vehículo. A su llegada presenta una equimosis lineal en el abdomen inferior. Según los patrones de trauma cerrado de la clase, ¿qué mecanismos lesivos deben sospecharse en el impacto frontal?",
+      "o": [
+        "Hiperextensión e hiperflexión cervical como mecanismo principal",
+        "Fracturas de clavícula, costillas y acetábulo por intrusión lateral",
+        "Lesiones por compresión, desaceleración y sujeción",
+        "Lesiones por eyección del vehículo, con mortalidad del 70 %"
+      ],
+      "c": 2,
+      "e": [
+        "La hiperextensión seguida de hiperflexión cervical es el patrón del impacto posterior (latigazo), no del frontal.",
+        "Las fracturas de clavícula, costillas y pelvis o acetábulo por intrusión son el patrón del impacto lateral.",
+        "La clase describe en el impacto frontal la colisión entre los órganos y la estructura externa del cuerpo, con lesiones por compresión, desaceleración y sujeción; la equimosis lineal orienta a lesión por el cinturón. Impacto frontal: compresión, desaceleración y lesiones por el sistema de sujeción; la cinemática orienta las lesiones que hay que buscar.",
+        "La eyección del vehículo, con mortalidad del 70 %, se describe en la vuelta de campana y no aplica a una copiloto con cinturón."
+      ],
+      "p": 31
+    }
+  ],
+  "cortas": [
+    {
+      "q": "La clase define la biomecánica como el estudio de la respuesta del cuerpo humano frente a las fuerzas que actúan sobre él en un impacto. Enumere, en un máximo de veinte palabras, los cinco mecanismos lesivos elementales que recoge.",
+      "r": "Flexión, extensión, torsión, tracción y compresión.",
+      "k": [
+        [
+          "flexion"
+        ],
+        [
+          "extension"
+        ],
+        [
+          "torsion"
+        ],
+        [
+          "traccion"
+        ],
+        [
+          "compresion"
+        ]
+      ],
+      "e": "La biomecánica del traumatismo parte de una idea sencilla: la lesión es el resultado de una transferencia de energía física que el tejido no es capaz de absorber. Esa energía actúa sobre el cuerpo mediante un número limitado de mecanismos elementales, que la clase resume en cinco: flexión, extensión, torsión, tracción y compresión. Cualquier patrón lesivo complejo, como el de un impacto frontal o el de una precipitación, puede descomponerse en combinaciones de estos mecanismos actuando sobre huesos, vísceras y estructuras de fijación. Conocerlos permite razonar qué estructuras han soportado la carga y qué lesiones cabe esperar antes de disponer de pruebas de imagen. Se considera acertada la respuesta que recoja los cinco mecanismos: flexión, extensión, torsión, tracción y compresión, en cualquier orden.",
+      "max": 24,
+      "p": 26
+    },
+    {
+      "q": "En las colisiones de motocicleta, según la clase, ¿qué lesión es responsable de la mayoría de las muertes, en qué proporción, y qué medida reduce su riesgo y gravedad? Responda en un máximo de veinte palabras.",
+      "r": "El TCE grave, responsable del 85 % de las muertes; el casco reduce notablemente su riesgo y gravedad.",
+      "k": [
+        [
+          "tce"
+        ],
+        [
+          "85"
+        ],
+        [
+          "casco"
+        ]
+      ],
+      "e": "En las colisiones de motocicleta el motorista carece de la protección que ofrece la carrocería de un turismo, y en la caída la cabeza es una de las primeras partes del cuerpo que golpea contra el suelo o contra otros obstáculos. Por eso, según la clase, el traumatismo craneoencefálico grave es responsable del 85 % de las muertes relacionadas con estos accidentes. El casco reduce notablemente tanto el riesgo como la gravedad de esa lesión, y es el ejemplo más claro de cómo una medida de prevención sencilla modifica la mortalidad del trauma. El mismo razonamiento lleva a la clase a reclamar el casco obligatorio en los nuevos vehículos urbanos. Se considera acertada la respuesta que recoja el TCE grave como causa, la cifra del 85 % y el casco como medida protectora.",
+      "max": 24,
+      "p": 33
+    },
+    {
+      "q": "En las caídas y precipitaciones al vacío, ¿de qué tres factores dependen, según la clase, la gravedad y el patrón de las lesiones? Responda en un máximo de veinte palabras.",
+      "r": "De la altura, de la superficie sobre la que aterriza y de la parte del cuerpo que impacta primero.",
+      "k": [
+        [
+          "altur"
+        ],
+        [
+          "superfici"
+        ],
+        [
+          "primer"
+        ]
+      ],
+      "e": "En las precipitaciones la energía transferida depende de la altura de la caída, porque a mayor altura mayor velocidad en el momento del impacto. La superficie sobre la que aterriza la víctima condiciona cuánto se prolonga la desaceleración: una superficie blanda la alarga y reduce la energía absorbida por el cuerpo, mientras que una superficie dura la concentra. Por último, la parte del cuerpo que impacta primero define el patrón de lesiones: las caídas sobre los pies producen fracturas de calcáneo, tobillo, tibia y columna; las caídas sobre las manos, fracturas de Colles; y las caídas sobre la cabeza, traumatismo craneofacial y fractura cervical. Se considera acertada la respuesta que recoja la altura, la superficie de aterrizaje y la parte del cuerpo que impacta primero.",
+      "max": 24,
+      "p": 34
+    },
+    {
+      "q": "Un sistema de trauma integra varios eslabones de atención, desde antes de la lesión hasta después del alta. Enumere, en un máximo de veinte palabras, los componentes de un sistema de trauma que muestra el esquema de la clase.",
+      "r": "Prevención, atención prehospitalaria y transporte, atención hospitalaria inicial y secundaria, rehabilitación, y registro y análisis de datos.",
+      "k": [
+        [
+          "prevencion"
+        ],
+        [
+          "prehospitalari"
+        ],
+        [
+          "hospitalari"
+        ],
+        [
+          "rehabilitacion"
+        ],
+        [
+          "registr"
+        ]
+      ],
+      "e": "Un sistema de trauma no es un hospital, sino un esfuerzo coordinado en un área geográfica que abarca toda la historia natural de la enfermedad traumática. Empieza por la prevención, que evita la lesión; sigue con la atención prehospitalaria y el transporte al centro adecuado; continúa con la atención hospitalaria inicial y la secundaria; y termina en la rehabilitación, que determina cuánta función recupera el paciente. Atraviesa todos los eslabones el registro y análisis de datos, que permite medir resultados y corregir fallos del sistema. La clase subraya su impacto: se calcula que una política sistemática de prevención y tratamiento salvaría unos dos millones de vidas al año en países de renta baja y media. Se considera acertada la respuesta que recoja prevención, atención prehospitalaria, atención hospitalaria, rehabilitación y registro de datos.",
+      "max": 24,
+      "p": 14
+    }
+  ],
+  "largas": [
+    {
+      "q": "Copiloto en un choque frontal, con el coche muy deformado y el acompañante fallecido. Conversa con frases entrecortadas; SatO2 83 %, FR 32 rpm, TA 80/40 mmHg y FC 120 lpm. Exponga, en un máximo de 350 palabras, qué lesiones cabe sospechar atendiendo a la cinemática del traumatismo: clasificación del trauma por su mecanismo, indicadores de alta energía, mecanismos del impacto frontal, lesiones por compresión y por desaceleración, y relación entre las lesiones sospechadas y los datos clínicos.",
+      "guia": "Escribe primero tu respuesta (máximo 350 palabras) y después compárala con la respuesta modelo y la rúbrica.",
+      "modelo": "La biomecánica estudia la respuesta del cuerpo humano a las fuerzas que actúan sobre él en un impacto, y conocerla permite orientar la sospecha de lesiones antes de disponer de pruebas. Según el mecanismo lesivo y la integridad cutánea, se trata de un traumatismo cerrado o contuso, en el que actúan la desaceleración y la compresión, a diferencia de los traumatismos abiertos o penetrantes por arma blanca o de fuego. Varios datos indican un impacto de alta energía: la gran deformidad del vehículo y, sobre todo, la muerte del acompañante, que obliga a suponer que la paciente ha recibido una transferencia de energía similar. En el impacto frontal los órganos colisionan con la estructura externa del cuerpo y se producen lesiones por compresión, por desaceleración y por sujeción, causadas por el propio sistema de retención. Las lesiones por compresión se deben al aplastamiento de las vísceras entre estructuras externas o del propio organismo: contusión miocárdica, neumotórax, rotura diafragmática, estallido hepático y rotura intestinal. Las lesiones por desaceleración consisten en la avulsión de estructuras fijas del organismo: rotura aórtica, laceración hepática central, hematomas intracraneales y desgarros mesentéricos con avulsión de órganos. Los datos clínicos encajan con este patrón. La frecuencia respiratoria de 32 rpm, la saturación del 83 % y el habla entrecortada indican compromiso ventilatorio, compatible con una lesión torácica por compresión, como un neumotórax. La hipotensión de 80/40 mmHg con taquicardia de 120 lpm sugiere hemorragia, que puede proceder de un estallido o una laceración hepática, de un desgarro mesentérico o de una rotura aórtica. Que la paciente converse tampoco excluye un hematoma intracraneal por desaceleración, que habrá que vigilar. En suma, la cinemática permite anticipar las lesiones probables y buscarlas activamente: como resume la clase, conocer la biomecánica y los patrones de lesión orienta el diagnóstico y el tratamiento del politraumatizado.",
+      "rubrica": [
+        {
+          "c": "Clasifica el caso como traumatismo cerrado o contuso por desaceleración y compresión, frente al abierto o penetrante",
+          "p": 0.8
+        },
+        {
+          "c": "Identifica los indicadores de alta energía: deformidad del vehículo y acompañante fallecido",
+          "p": 1.7
+        },
+        {
+          "c": "Describe los mecanismos del impacto frontal: compresión, desaceleración y sujeción",
+          "p": 1.7
+        },
+        {
+          "c": "Enumera lesiones por compresión de vísceras",
+          "p": 1.7
+        },
+        {
+          "c": "Enumera lesiones por desaceleración, con avulsión de estructuras fijas",
+          "p": 1.7
+        },
+        {
+          "c": "Relaciona los datos clínicos con las lesiones: compromiso ventilatorio de origen torácico y hemorragia como causa de la hipotensión",
+          "p": 1.7
+        },
+        {
+          "c": "Concluye que la biomecánica orienta el diagnóstico y el tratamiento",
+          "p": 0.7
+        }
+      ],
+      "p": 27
+    }
+  ]
+}

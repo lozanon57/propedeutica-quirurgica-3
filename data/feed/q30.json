@@ -1,0 +1,260 @@
+{
+  "id": "q30",
+  "emoji": "🎯",
+  "bio": "Un bulto indoloro que crece: criterios de riesgo, biopsia con aguja gruesa, márgenes, radioterapia y sarcomas retroperitoneales.",
+  "historias": [
+    {
+      "titulo": "Raros en adultos, no en niños",
+      "dato": "1 %",
+      "texto": "Los sarcomas son el 1 % de los tumores del adulto y el 15 % en pediatría, donde destaca el rabdomiosarcoma.",
+      "fuente": { "pagina": 3 }
+    },
+    {
+      "titulo": "Más de 140 histologías",
+      "dato": "> 140",
+      "texto": "Derivan del mesodermo (tejido conectivo, vasos, grasa, músculo) y de los nervios periféricos, de origen ectodérmico.",
+      "fuente": { "pagina": 2 }
+    },
+    {
+      "titulo": "Los sarcomas no van al ganglio",
+      "texto": "Casi nunca dan metástasis ganglionares. Las excepciones: sarcoma epitelioide, de células claras y sinovial. Metastatizan por vía hematógena, sobre todo al pulmón.",
+      "fuente": { "pagina": 7 }
+    },
+    {
+      "titulo": "Retroperitoneo: grandes y callados",
+      "dato": "15 cm",
+      "texto": "Tamaño medio al diagnóstico del sarcoma retroperitoneal. Son asintomáticos hasta que alcanzan gran tamaño.",
+      "fuente": { "pagina": 10 }
+    },
+    {
+      "titulo": "En el retroperitoneo mata la recidiva",
+      "texto": "La recurrencia local es más frecuente que en los miembros, hasta el 50 %, y es la causa principal de muerte.",
+      "fuente": { "pagina": 10 }
+    },
+    {
+      "titulo": "Joven con masa retroperitoneal",
+      "texto": "Antes de pensar en sarcoma, descarta un tumor de células germinales: explora el testículo y pide AFP y beta-HCG.",
+      "fuente": { "pagina": 16 }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "lista",
+      "titulo": "Tres criterios que convierten un bulto en sospechoso",
+      "slides": [
+        {
+          "titulo": "La presentación habitual",
+          "texto": "Una tumoración indolora en una extremidad o en cualquier otra parte del cuerpo. Que no duela no tranquiliza."
+        },
+        {
+          "titulo": "Criterios de riesgo",
+          "items": [
+            "Tamaño superior a 5 cm",
+            "Crecimiento rápido",
+            "Localización profunda"
+          ]
+        }
+      ],
+      "pie": "Un bulto con cualquiera de estos criterios se estudia con imagen y biopsia antes de tocarlo. #sarcoma #partesblandas",
+      "fuente": { "pagina": 4 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "El orden del manejo, en seis pasos",
+      "slides": [
+        {
+          "items": [
+            "1. Historia clínica y exploración",
+            "2. Antecedentes personales y familiares",
+            "3. Imagen: RM, TAC",
+            "4. Biopsia: mejor con aguja gruesa (BAG)",
+            "5. Estadificación"
+          ]
+        },
+        {
+          "titulo": "Y el sexto",
+          "texto": "Comité multidisciplinar. La decisión de cómo operar un sarcoma no la toma una sola persona."
+        }
+      ],
+      "pie": "La imagen va antes que la biopsia: primero se sabe qué es y dónde está, luego se pincha. #sarcoma #biopsia",
+      "fuente": { "pagina": 5 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Factores predisponentes: los síndromes",
+      "slides": [
+        {
+          "texto": "La mayoría son esporádicos. Pero hay que preguntar por radioterapia previa y por síndromes con mutación en línea germinal."
+        },
+        {
+          "titulo": "Síndromes",
+          "items": [
+            "Neurofibromatosis tipo I: gen NF1",
+            "Li-Fraumeni: gen p53",
+            "Poliposis adenomatosa familiar: gen APC",
+            "Carney-Stratakis: GIST y paragangliomas, genes SDH",
+            "Retinoblastoma hereditario"
+          ]
+        }
+      ],
+      "pie": "Por eso el paso 2 del manejo son los antecedentes personales y familiares. #sarcoma #cancerhereditario",
+      "fuente": { "pagina": 3 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Alto grado y bajo grado no fallan igual",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["", "Alto grado", "Bajo grado"],
+            "filas": [
+              ["Crecimiento", "Rápido", "Lento"],
+              ["Tiende a", "Metástasis hematógenas", "Recidiva local"]
+            ]
+          }
+        }
+      ],
+      "pie": "El grado histológico predice por dónde va a fallar el tumor: a distancia o en el mismo sitio. #sarcoma #gradohistologico",
+      "fuente": { "pagina": 7 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Tratamiento: márgenes libres y radioterapia",
+      "slides": [
+        {
+          "titulo": "Elección",
+          "texto": "Resección del tumor con **márgenes libres**. La cercanía a vasos, nervios o articulación complica la decisión."
+        },
+        {
+          "titulo": "Radioterapia preoperatoria",
+          "texto": "Con o sin quimioterapia, reduce el tamaño, permite márgenes libres y evita amputaciones o pérdida de función. En extremidades, RT preoperatoria más resección evita amputar."
+        },
+        {
+          "titulo": "Radioterapia postoperatoria",
+          "texto": "Si los márgenes quedan a menos de 1 cm o son microscópicamente positivos sobre hueso, vasos o nervios."
+        }
+      ],
+      "pie": "Hoy la amputación ya no es la respuesta por defecto en un sarcoma de extremidad. #sarcoma #radioterapia",
+      "fuente": { "pagina": 9 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Liposarcoma o leiomiosarcoma retroperitoneal",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["", "Liposarcoma", "Leiomiosarcoma"],
+            "filas": [
+              ["Frecuencia en RTP", "75 %", "15 %"],
+              ["Metástasis a distancia", "Menos frecuentes", "Frecuentes, 50 %"],
+              ["Recidiva local", "Más del 50 %", "10 %"],
+              ["Cirugía", "Resección compartimental", "No precisa compartimental"]
+            ]
+          }
+        },
+        {
+          "texto": "El leiomiosarcoma retroperitoneal puede nacer de un gran vaso: cava, vena renal o gonadal."
+        }
+      ],
+      "pie": "El liposarcoma recidiva en el sitio; el leiomiosarcoma se va lejos. Por eso uno pide resección compartimental y el otro no. #retroperitoneo",
+      "fuente": { "pagina": 14 }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "Qué cabe en el retroperitoneo",
+      "slides": [
+        {
+          "titulo": "Sus límites",
+          "items": [
+            "Arriba, el diafragma; abajo, los elevadores del ano",
+            "Lateral, el músculo transverso",
+            "Detrás, cuadrado lumbar, psoas e ilíaco",
+            "Delante, el peritoneo parietal posterior"
+          ]
+        },
+        {
+          "titulo": "Su contenido",
+          "texto": "Aorta, cava, linfáticos, raíces nerviosas y plexos, suprarrenales, riñones y uréteres, y tejido conjuntivo-adiposo. Mucho espacio para crecer sin dar la cara."
+        }
+      ],
+      "pie": "Por eso los síntomas son vagos: dolor abdominal, pérdida de peso, saciedad precoz, náuseas o vómitos. #retroperitoneo #anatomia",
+      "fuente": { "pagina": 11 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Masa retroperitoneal: no todo es sarcoma",
+      "slides": [
+        {
+          "titulo": "Diagnóstico diferencial",
+          "items": [
+            "Tumor de células germinales: joven, testículo, AFP y beta-HCG",
+            "Linfoma",
+            "Angiomiolipoma",
+            "Mielolipoma suprarrenal",
+            "Metástasis"
+          ]
+        },
+        {
+          "titulo": "Cómo se estudia",
+          "texto": "TAC y/o RM para la lesión y su relación con vasos y órganos. PET para el grado y la extensión. Diagnóstico histológico con biopsia con aguja gruesa."
+        }
+      ],
+      "pie": "El linfoma o el germinal no se operan de entrada: por eso hace falta histología antes de planear la cirugía. #retroperitoneo #diagnostico",
+      "fuente": { "pagina": 16 }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "caso",
+      "gancho": "Un bulto en el muslo que no duele. ¿Lo quitamos ya?",
+      "escenas": [
+        "Mujer de 48 años con una masa de 8 cm en la cara posterior del muslo.",
+        "Indolora, profunda, ha crecido en los últimos meses."
+      ],
+      "pregunta": "¿Qué es lo siguiente?",
+      "opciones": ["Extirparla en consulta", "RM y biopsia con aguja gruesa", "Repetir ecografía en un año"],
+      "c": 1,
+      "explicacion": "Más de 5 cm, profunda y con crecimiento: criterios de riesgo de sarcoma. Primero imagen (RM) y después biopsia, preferiblemente con aguja gruesa, y comité multidisciplinar.",
+      "fuente": { "pagina": 5 }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "Sarcoma de alto grado: ¿dónde buscas metástasis?",
+      "escenas": [
+        "Varón con un sarcoma pleomórfico de alto grado en el brazo.",
+        "Toca hacer el estudio de extensión."
+      ],
+      "pregunta": "¿Cuál es el destino más típico de sus metástasis?",
+      "opciones": ["Ganglios axilares", "Pulmón", "Cerebro"],
+      "c": 1,
+      "explicacion": "Los sarcomas metastatizan por vía hematógena, sobre todo al pulmón. A ganglios casi nunca, salvo el epitelioide, el de células claras y el sinovial.",
+      "fuente": { "pagina": 7 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Saciedad precoz y una masa de 20 cm.",
+      "escenas": [
+        "Varón de 58 años que come poco y ha perdido peso.",
+        "El TAC muestra una gran masa retroperitoneal grasa que desplaza el riñón."
+      ],
+      "pregunta": "¿Qué tipo es más probable?",
+      "opciones": ["Leiomiosarcoma", "Liposarcoma", "Rabdomiosarcoma"],
+      "c": 1,
+      "explicacion": "El liposarcoma es el sarcoma retroperitoneal más frecuente (75 %). Recidiva localmente en más de la mitad y requiere resección compartimental.",
+      "fuente": { "pagina": 14 }
+    },
+    {
+      "tipo": "mito",
+      "gancho": "Sarcoma de pierna pegado al nervio: hay que amputar.",
+      "escenas": [
+        "Sarcoma de 10 cm en el muslo, junto al paquete vasculonervioso.",
+        "Alguien propone amputar para asegurar márgenes."
+      ],
+      "pregunta": "¿Qué alternativa ofrece la clase?",
+      "opciones": ["Radioterapia preoperatoria y resección", "Solo quimioterapia", "Observar"],
+      "c": 0,
+      "explicacion": "La radioterapia preoperatoria, con o sin quimioterapia, reduce el tumor y permite una resección con márgenes libres que evita la amputación o la pérdida de función.",
+      "fuente": { "pagina": 9 }
+    }
+  ]
+}

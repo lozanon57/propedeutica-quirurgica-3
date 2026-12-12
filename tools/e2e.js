@@ -97,5 +97,43 @@
   ok($$(".class-card").length === 4, "índice de audio");
   await go("#/");
   ok($$(".class-card").length === 4, "inicio");
-  return { errors, checked: ids.length };
+
+  // Feed social: 37 cuentas, historias, posts, reels y temas ligeros.
+  const temas = (await (await fetch("data/temas.json", { cache: "no-store" })).json()).temas;
+  ok(temas.length === 37, `temario: ${temas.length} temas`);
+  for (const t of temas) {
+    ok(await head(`data/${t.id}.json`), `falta data/${t.id}.json`);
+    ok(await head(`data/feed/${t.id}.json`), `falta data/feed/${t.id}.json`);
+  }
+  await go("#/feed");
+  await wait(400);
+  ok($$(".story").length === 37, `historias en el feed: ${$$(".story").length}`);
+  ok($$(".post").length >= 5, "el feed no muestra posts");
+  $(".story").click();
+  await wait(300);
+  ok($(".story-view .sv-body h2"), "no se abre la historia");
+  document.dispatchEvent(new KeyboardEvent("keydown", { key: "Escape" }));
+  await wait(150);
+  ok(!$(".story-view"), "la historia no se cierra");
+  await go("#/perfil/q15/reels");
+  $("[data-reel]").click();
+  await wait(300);
+  const reel = $(".reel");
+  const correct = (await (await fetch("data/feed/q15.json")).json()).reels[0].c;
+  reel.querySelector(`.reel-opt[data-k="${(correct + 1) % 3}"]`).click();
+  ok(!reel.querySelector(".reel-why").hidden, "el reel no explica la respuesta");
+  document.dispatchEvent(new KeyboardEvent("keydown", { key: "Escape" }));
+  const rv = await import("./js/views/review.js");
+  const dm = await import("./js/data.js");
+  ok(rv.allCards(await dm.loadAll()).some((c) => c.id === "q15:r:0"), "el reel fallado no entra en el repaso");
+  await go("#/clase/q15/test");
+  ok($$(".seg a").length === 3, "tema ligero: pestañas test/cortas/desarrollo");
+  ok($(".opt"), "tema ligero sin test");
+  await go("#/clase/q15/cortas");
+  const sf = $("[data-form]");
+  sf.a.value = "Escaras secas de color blanco céreo";
+  sf.requestSubmit();
+  await wait(100);
+  ok(/Correcto/.test($("[data-fb]").textContent), "corta del banco no se corrige bien");
+  return { errors, checked: ids.length + temas.length };
 })();

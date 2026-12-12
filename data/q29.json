@@ -1,0 +1,395 @@
+{
+  "id": "q29",
+  "lite": true,
+  "n": 29,
+  "tema": "Tema 29",
+  "titulo": "Tumores de la piel",
+  "subtitulo": "Carcinoma basocelular y epidermoide, melanoma: Breslow, estadificación, márgenes y tratamiento",
+  "bloque": "oncologia",
+  "bloquesTemario": [
+    "Oncología quirúrgica"
+  ],
+  "fuente": "32.A. Tumores de la piel.pdf",
+  "glosario": [],
+  "test": [
+    {
+      "q": "El cáncer de piel es el cáncer más frecuente de todos. Según la distribución presentada en clase, ¿cuál es el tipo histológico más frecuente de cáncer cutáneo?",
+      "o": [
+        "Melanoma",
+        "Carcinoma epidermoide",
+        "Linfoma cutáneo",
+        "Carcinoma basocelular"
+      ],
+      "c": 3,
+      "e": [
+        "El melanoma supone alrededor del 1 % de los cánceres de piel, aunque sea el más agresivo.",
+        "El carcinoma epidermoide es el segundo, con alrededor del 19 %.",
+        "Los linfomas cutáneos no figuran en la distribución de la clase.",
+        "El carcinoma basocelular supone alrededor del 80 % de los cánceres de piel. Cáncer de piel: basocelular 80 %, epidermoide 19 %, melanoma 1 %. Es el cáncer más frecuente y la mayoría no metastatiza."
+      ],
+      "p": 6
+    },
+    {
+      "q": "Según la tabla de lesiones neoplásicas de la piel de la clase, que relaciona célula de origen, lesión precursora o in situ y tumor, ¿qué correspondencia es correcta?",
+      "o": [
+        "Células basales no melanocíticas; queratosis actínica; carcinoma basocelular",
+        "Melanocitos; enfermedad de Bowen; melanoma",
+        "Queratinocitos; queratosis actínica y enfermedad de Bowen; carcinoma epidermoide",
+        "Queratinocitos; nevus displásico; carcinoma epidermoide"
+      ],
+      "c": 2,
+      "e": [
+        "El carcinoma basocelular procede de células basales no melanocíticas, pero según la clase no tiene lesión precursora.",
+        "La enfermedad de Bowen es un carcinoma epidermoide in situ de los queratinocitos, no una lesión melanocítica.",
+        "De los queratinocitos de la epidermis derivan la queratosis actínica y la enfermedad de Bowen (in situ), precursoras del carcinoma epidermoide. Basocelular: células basales, sin precursora. Epidermoide: queratinocitos, precursoras queratosis actínica y Bowen. Melanoma: melanocitos, a veces sobre nevus, muchos de novo.",
+        "El nevus displásico es una lesión melanocítica relacionada con el melanoma, no con el epidermoide."
+      ],
+      "p": 5
+    },
+    {
+      "q": "Varón de 64 años con una cicatriz de quemadura en la pierna desde la infancia, que desde hace meses presenta una úlcera de bordes sobreelevados que no cicatriza a pesar de las curas. ¿Qué diagnóstico debe sospecharse?",
+      "o": [
+        "Úlcera de Marjolin, generalmente un carcinoma epidermoide",
+        "Úlcera venosa sobre perforantes insuficientes",
+        "Melanoma acral sobre cicatriz",
+        "Carcinoma basocelular nodular sobre piel fotoexpuesta"
+      ],
+      "c": 0,
+      "e": [
+        "La úlcera de Marjolin es la transformación maligna de una herida o cicatriz crónica, generalmente hacia carcinoma epidermoide, y obliga a biopsiar. Úlcera que no cicatriza sobre una cicatriz o herida crónica: úlcera de Marjolin, generalmente carcinoma epidermoide; hay que biopsiar.",
+        "La úlcera venosa aparece encima del maléolo interno en relación con hipertensión venosa, no sobre una cicatriz de quemadura antigua.",
+        "El melanoma acral aparece en palmas, plantas y aparato ungueal, no es la transformación típica de una cicatriz.",
+        "El basocelular se presenta como nódulo perlado en piel fotoexpuesta; la clase asocia la cicatriz crónica al epidermoide."
+      ],
+      "p": 4
+    },
+    {
+      "q": "Mujer de 72 años con una lesión nodular de 8 mm en el ala nasal, elevada, lisa, brillante y perlada, de crecimiento lento. La biopsia confirma un carcinoma basocelular. No hay adenopatías. ¿Qué indica la clase respecto al estudio de extensión?",
+      "o": [
+        "TC y RM de cabeza y cuello para valorar la extensión local",
+        "Ecografía de las cadenas ganglionares cervicales y parotídeas",
+        "Ninguna prueba de extensión de rutina: no disemina",
+        "Biopsia selectiva del ganglio centinela"
+      ],
+      "c": 2,
+      "e": [
+        "La TC y la RM se reservan en la clase para el carcinoma epidermoide, no para el basocelular habitual.",
+        "La ecografía ganglionar es una prueba del estudio del epidermoide; el basocelular no disemina por vía linfática de forma habitual.",
+        "La clase indica que el basocelular no disemina y que no suelen hacerse pruebas complementarias. Basocelular (nódulo perlado): no disemina y no suelen hacerse pruebas de extensión. Epidermoide: TC, RM, PET-TC y ecografía ganglionar.",
+        "El ganglio centinela se plantea en el melanoma, no en el basocelular."
+      ],
+      "p": 9
+    },
+    {
+      "q": "Mujer de 66 años con un carcinoma basocelular de 1,5 cm en el pabellón auricular, de bordes mal definidos. Se busca asegurar márgenes libres y conservar el máximo tejido sano. ¿Qué técnica es la preferida según la clase?",
+      "o": [
+        "Legrado y electrodesecación",
+        "Cirugía micrográfica de Mohs",
+        "Crioterapia con nitrógeno líquido",
+        "Radioterapia exclusiva como primera opción"
+      ],
+      "c": 1,
+      "e": [
+        "El legrado y la electrodesecación son útiles en lesiones pequeñas y de bajo riesgo, no en una oreja con bordes mal definidos.",
+        "La cirugía de Mohs se prefiere en zonas complejas (cara, orejas, manos) o tumores de alto riesgo, porque analiza el tejido capa por capa durante la intervención. Mohs: de elección en zonas complejas (cara, orejas, manos) o tumores de alto riesgo, porque controla los márgenes capa a capa durante la cirugía.",
+        "La crioterapia figura en la clase como tratamiento de la queratosis actínica y la enfermedad de Bowen, no de un basocelular de alto riesgo.",
+        "La radioterapia se reserva para pacientes que no pueden operarse o como complemento en casos de alto riesgo."
+      ],
+      "p": 11
+    },
+    {
+      "q": "En la biopsia excisional de un melanoma, el patólogo observa que la lesión está ulcerada. Según la clase, ¿desde dónde se mide en ese caso el espesor de Breslow?",
+      "o": [
+        "Desde la superficie de la capa córnea",
+        "Desde la base de la ulceración",
+        "Desde la unión dermoepidérmica",
+        "Desde la capa basal de la epidermis"
+      ],
+      "c": 1,
+      "e": [
+        "La medida estándar no parte de la capa córnea sino de la granulosa.",
+        "Si existe ulceración, el Breslow se mide desde la base de la úlcera hasta la célula tumoral más profunda. Breslow: profundidad vertical en mm desde la capa granulosa hasta la célula tumoral más profunda; si hay úlcera, desde su base.",
+        "La unión dermoepidérmica no es el punto de referencia del Breslow.",
+        "Tampoco es la capa basal; sin úlcera se mide desde la capa granulosa."
+      ],
+      "p": 14
+    },
+    {
+      "q": "Varón de 49 años con un melanoma de la espalda extirpado con margen estrecho. El informe indica un espesor de Breslow de 1,5 mm. ¿Qué margen periférico clínico orientativo debe tener la ampliación según la tabla de la clase?",
+      "o": [
+        "0,5 cm",
+        "1 cm exacto",
+        "3 cm",
+        "Entre 1 y 2 cm"
+      ],
+      "c": 3,
+      "e": [
+        "0,5-1 cm es el margen del melanoma in situ.",
+        "1 cm corresponde al melanoma invasivo de hasta 1 mm.",
+        "La tabla de la clase no recoge márgenes de 3 cm; el máximo es 2 cm.",
+        "Para un melanoma de más de 1 y hasta 2 mm el margen orientativo es de 1 a 2 cm. Márgenes en melanoma: in situ 0,5-1 cm; hasta 1 mm, 1 cm; más de 1 y hasta 2 mm, 1-2 cm; más de 2 mm, 2 cm."
+      ],
+      "p": 17
+    },
+    {
+      "q": "Una médica de atención primaria revisa los lunares de un paciente aplicando la regla ABCDE para reconocer lesiones pigmentadas sospechosas de melanoma. ¿A qué corresponde la letra E según la clase?",
+      "o": [
+        "Elevación de la lesión",
+        "Extensión en superficie",
+        "Exudado o sangrado",
+        "Evolución de la lesión"
+      ],
+      "c": 3,
+      "e": [
+        "La elevación no forma parte de la regla tal como se presenta en la clase.",
+        "La extensión no es el criterio de la E; el tamaño se valora en la D (diámetro).",
+        "El sangrado puede aparecer en lesiones malignas, pero no es la E de la regla.",
+        "La E es la evolución, los cambios recientes de la lesión. ABCDE: Asimetría, Bordes irregulares, Color heterogéneo, Diámetro y Evolución (cambios recientes)."
+      ],
+      "p": 13
+    },
+    {
+      "q": "Mujer de 37 años, de piel clara, preocupada porque tiene unos 30 lunares de aspecto normal y cree que tendrá un melanoma sobre alguno de ellos. Según la clase, ¿qué afirmación es correcta?",
+      "o": [
+        "La mayoría de los melanomas se originan sobre un lunar previo",
+        "Tener cualquier número de lunares duplica el riesgo",
+        "El 75 % de los melanomas aparecen de novo, sin lunar previo",
+        "Los lunares normales deben extirparse de forma preventiva"
+      ],
+      "c": 2,
+      "e": [
+        "Es la idea errónea que la clase corrige; la mayoría aparecen de novo.",
+        "La clase indica que menos de 50 lunares normales no aumentan el riesgo; el factor es tener más de 50.",
+        "Alrededor del 75 % de los melanomas aparecen de novo, sin un lunar previo reconocible. El 75 % de los melanomas aparecen de novo; menos de 50 lunares normales no aumentan el riesgo, más de 50 y los nevus atípicos sí.",
+        "La clase no recomienda extirpar lunares normales; se vigilan los criterios ABCDE."
+      ],
+      "p": 13
+    },
+    {
+      "q": "Varón de 52 años con un melanoma del brazo de 0,9 mm de espesor de Breslow, sin ulceración. Según la categoría T de la AJCC 8.ª edición mostrada en clase, ¿qué T le corresponde?",
+      "o": [
+        "T1b",
+        "T1a",
+        "T2a",
+        "T2b"
+      ],
+      "c": 0,
+      "e": [
+        "Un melanoma de 0,8 a 1,0 mm es T1b con o sin ulceración. AJCC 8: T1a < 0,8 mm sin úlcera; T1b < 0,8 mm con úlcera o 0,8-1,0 mm con o sin úlcera; T2 > 1-2 mm; T3 > 2-4 mm; T4 > 4 mm.",
+        "T1a exige menos de 0,8 mm y sin ulceración; este tiene 0,9 mm.",
+        "T2a corresponde a más de 1,0 y hasta 2,0 mm sin ulceración.",
+        "T2b corresponde a más de 1,0 y hasta 2,0 mm con ulceración."
+      ],
+      "p": 15
+    },
+    {
+      "q": "Mujer de 58 años con un melanoma de la pierna de 2,4 mm de espesor de Breslow, extirpado con margen estrecho. No se palpan adenopatías y no hay signos de enfermedad a distancia. ¿Qué tratamiento quirúrgico propone la clase?",
+      "o": [
+        "Ampliación con margen de 1 cm sin estudio ganglionar",
+        "Linfadenectomía inguinal completa sin ampliar márgenes",
+        "Margen de 2 cm y biopsia del ganglio centinela",
+        "Ampliación con margen de 0,5 cm y vigilancia"
+      ],
+      "c": 2,
+      "e": [
+        "1 cm es el margen para melanomas de hasta 1 mm, y además en este espesor está indicado el ganglio centinela.",
+        "La linfadenectomía completa no es el primer paso con ganglios no palpables; se estudia antes el ganglio centinela.",
+        "Un melanoma de más de 2 mm requiere margen de 2 cm y, al ser mayor de 1 mm, biopsia del ganglio centinela. Melanoma > 2 mm: ampliación con margen de 2 cm y ganglio centinela (indicado habitualmente en melanomas de más de 1 mm).",
+        "0,5 cm es un margen propio del melanoma in situ, insuficiente aquí."
+      ],
+      "p": 17
+    },
+    {
+      "q": "Varón de 81 años con un carcinoma epidermoide cutáneo localmente avanzado del cuero cabelludo, irresecable, con adenopatías cervicales. ¿Cuál es hoy la primera elección sistémica según la clase?",
+      "o": [
+        "Inhibidores de puntos de control (cemiplimab)",
+        "Imatinib como inhibidor de la tirosina cinasa KIT",
+        "5-fluorouracilo tópico sobre la lesión",
+        "Dabrafenib y trametinib (inhibidores BRAF/MEK)"
+      ],
+      "c": 0,
+      "e": [
+        "Inhibidores del punto de control inmunitario como cemiplimab, pembrolizumab o cosibelimab son hoy la primera elección sistémica en casos avanzados o inoperables. Carcinoma epidermoide cutáneo avanzado o inoperable: primera elección sistémica la inmunoterapia (cemiplimab, pembrolizumab, cosibelimab); alternativa platinos + cetuximab.",
+        "Imatinib es el tratamiento del GIST; no tiene papel en el carcinoma epidermoide cutáneo.",
+        "El tratamiento tópico se reserva para lesiones superficiales; no es un tratamiento sistémico.",
+        "La combinación BRAF/MEK se usa en melanoma con mutación BRAF V600, no en el epidermoide."
+      ],
+      "p": 12
+    },
+    {
+      "q": "Para entender de qué célula nace cada tumor cutáneo, la clase repasa la anatomía e histología de la piel. ¿Cuál de las siguientes afirmaciones sobre la epidermis es correcta?",
+      "o": [
+        "Contiene abundantes vasos sanguíneos en su capa basal y espinosa",
+        "Tiene tres estratos: basal, espinoso y córneo, sin capa granulosa",
+        "Los melanocitos se sitúan en el estrato córneo",
+        "No tiene vasos y sus melanocitos están entre las células basales"
+      ],
+      "c": 3,
+      "e": [
+        "La epidermis es un epitelio sin vasos sanguíneos; los vasos están en la dermis.",
+        "La clase describe cinco estratos: basal, espinoso, granuloso, lúcido y córneo.",
+        "Los melanocitos están entre las células basales y transfieren la melanina a los queratinocitos.",
+        "La epidermis es un epitelio plano estratificado queratinizado sin vasos, con melanocitos entre las células de la capa basal. Epidermis: epitelio plano estratificado queratinizado, sin vasos, de queratinocitos; melanocitos en la capa basal; cinco estratos."
+      ],
+      "p": 2
+    },
+    {
+      "q": "Varón de 60 años, de piel oscura y con escasa exposición solar, preocupado por el melanoma. La clase menciona el melanoma acral. ¿En qué localizaciones aparece característicamente esta forma?",
+      "o": [
+        "Cara y cuero cabelludo fotoexpuestos",
+        "Palmas, plantas y aparato ungueal",
+        "Mucosa oral y genital",
+        "Úvea y coroides"
+      ],
+      "c": 1,
+      "e": [
+        "La cara y el cuero cabelludo son localizaciones de piel fotoexpuesta, no acrales.",
+        "El melanoma acral aparece en palmas, plantas y aparato ungueal. Melanoma acral: palmas, plantas y aparato ungueal.",
+        "Las mucosas dan lugar al melanoma mucoso, que no es el acral.",
+        "La úvea y la coroides son localizaciones del melanoma ocular."
+      ],
+      "p": 4
+    },
+    {
+      "q": "Varón de 77 años con un carcinoma epidermoide cutáneo de la mejilla de 3 cm de diámetro máximo, con invasión perineural en la pieza y sin afectación ósea. Según la tabla de estadificación T de la clase, ¿qué categoría le corresponde?",
+      "o": [
+        "T1",
+        "T2",
+        "T4a",
+        "T3"
+      ],
+      "c": 3,
+      "e": [
+        "T1 corresponde a tumores de 2 cm o menos.",
+        "Por tamaño (más de 2 y hasta 4 cm) sería T2, pero la invasión perineural lo sube de categoría.",
+        "T4a exige invasión macroscópica de cortical o médula ósea, que no existe.",
+        "La invasión perineural, igual que el tamaño mayor de 4 cm, la erosión ósea menor o la invasión profunda, define T3. Epidermoide cutáneo: T1 ≤ 2 cm; T2 > 2-4 cm; T3 > 4 cm o invasión perineural, profunda o erosión ósea menor; T4 invasión ósea macroscópica o de base de cráneo."
+      ],
+      "p": 10
+    }
+  ],
+  "cortas": [
+    {
+      "q": "Una mujer de 35 años, preocupada por sus lunares, pregunta qué factores aumentan su riesgo de melanoma. Enumere, en un máximo de veinte palabras, los factores de riesgo de melanoma que recoge la clase.",
+      "r": "Piel clara, quemaduras solares, más de 50 lunares, lunares atípicos y antecedentes personales o familiares.",
+      "k": [
+        [
+          "piel clar"
+        ],
+        [
+          "quemadura"
+        ],
+        [
+          "lunare"
+        ],
+        [
+          "antecedente"
+        ]
+      ],
+      "e": "La clase recoge como factores de riesgo de melanoma la piel clara, las quemaduras solares por exposición ultravioleta intensa, tener más de 50 lunares, los lunares atípicos o nevus displásicos y los antecedentes personales y familiares de nevus atípicos y nevus congénitos. Conviene matizar dos ideas que la clase subraya. Tener menos de 50 lunares normales no aumenta el riesgo, y la mayoría de los melanomas, alrededor del 75 %, aparecen de novo, sin un lunar previo reconocible, de modo que extirpar lunares normales no previene el melanoma. Lo útil es vigilar la piel con la regla ABCDE y explorar también las áreas de drenaje linfático. Se considera acertada la respuesta que recoja la piel clara, las quemaduras solares, el número elevado de lunares o los lunares atípicos y los antecedentes personales o familiares.",
+      "max": 24,
+      "p": 13
+    },
+    {
+      "q": "En la piel con daño solar pueden aparecer queratosis actínicas y enfermedad de Bowen. Defina, en un máximo de veinte palabras, qué es la enfermedad de Bowen según la clase.",
+      "r": "Un carcinoma epidermoide in situ: las células neoplásicas permanecen confinadas a la epidermis.",
+      "k": [
+        [
+          "carcinom"
+        ],
+        [
+          "in situ"
+        ],
+        [
+          "epidermi"
+        ]
+      ],
+      "e": "La tabla de lesiones neoplásicas de la clase relaciona cada célula de origen con su lesión precursora o in situ y con su tumor. En los queratinocitos de la epidermis, las lesiones precursoras del carcinoma epidermoide son la queratosis actínica y la enfermedad de Bowen. La queratosis actínica suele presentarse como una pequeña lesión áspera y descamativa sobre piel con daño solar. La enfermedad de Bowen va un paso más allá: ya es un carcinoma epidermoide in situ, en el que las células neoplásicas permanecen confinadas a la epidermis, sin atravesar la membrana basal. Ambas se tratan con crioterapia, curetaje, láser de CO2, tratamiento tópico o terapia fotodinámica. En cambio, el carcinoma basocelular no tiene una lesión precursora conocida. Se considera acertada la respuesta que defina la enfermedad de Bowen como un carcinoma epidermoide, o escamoso, in situ, limitado a la epidermis.",
+      "max": 24,
+      "p": 7
+    },
+    {
+      "q": "Un varón de 70 años presenta varias queratosis actínicas en la frente, lesiones ásperas y descamativas sobre piel con daño solar. Enumere, en un máximo de veinte palabras, las opciones de tratamiento que recoge la clase.",
+      "r": "Crioterapia, curetaje, láser de CO2, tratamiento tópico (5-fluorouracilo o diclofenaco) y terapia fotodinámica.",
+      "k": [
+        [
+          "crioterapi"
+        ],
+        [
+          "curetaj"
+        ],
+        [
+          "laser"
+        ],
+        [
+          "topic"
+        ],
+        [
+          "fotodinamic"
+        ]
+      ],
+      "e": "La queratosis actínica es una lesión precursora del carcinoma epidermoide que aparece sobre piel con daño solar, y su tratamiento busca eliminar los queratinocitos displásicos antes de que progresen. La clase enumera cinco opciones, aplicables también a la enfermedad de Bowen: la crioterapia, el curetaje o raspado, el láser de CO2, que vaporiza la lesión, el tratamiento tópico con 5-fluorouracilo o diclofenaco y el tratamiento fotodinámico. Conviene distinguir estas lesiones precursoras del carcinoma epidermoide ya invasivo, cuyo tratamiento principal es la resección con márgenes de seguridad o, en zonas complejas como la cara, la cirugía micrográfica de Mohs, que analiza el tejido capa por capa. Se considera acertada la respuesta que recoja la mayoría de estas opciones, en particular la crioterapia, el curetaje, el láser, los tópicos y la terapia fotodinámica.",
+      "max": 24,
+      "p": 7
+    },
+    {
+      "q": "Un paciente con un melanoma resecado de alto riesgo va a recibir inmunoterapia adyuvante. Explique, en un máximo de veinte palabras, sobre qué actúan estos fármacos y qué consiguen.",
+      "r": "Bloquean PD-1 y CTLA-4, receptores inhibidores de los linfocitos T, y recuperan su respuesta citotóxica antitumoral.",
+      "k": [
+        [
+          "pd 1"
+        ],
+        [
+          "ctla 4"
+        ],
+        [
+          "linfocito"
+        ],
+        [
+          "citotoxic"
+        ]
+      ],
+      "e": "Los linfocitos T pueden reconocer y destruir las células del melanoma, pero esa respuesta está sometida a frenos fisiológicos que el tumor aprovecha para escapar del sistema inmunitario. Según la clase, la inmunoterapia actúa precisamente sobre esos mecanismos que frenan la respuesta de los linfocitos T: PD-1 y CTLA-4 son receptores inhibidores del linfocito, y los fármacos que los bloquean pueden recuperar su respuesta citotóxica frente al tumor. En el melanoma se emplean como tratamiento adyuvante tras la cirugía, para reducir la recurrencia, y en la enfermedad avanzada. La misma lógica explica que estos fármacos sean hoy la primera elección sistémica en el carcinoma epidermoide cutáneo avanzado o inoperable. El error habitual es pensar que actúan directamente sobre la célula tumoral, como la quimioterapia. Se considera acertada la respuesta que mencione el bloqueo de PD-1 y CTLA-4 en los linfocitos T y la recuperación de su acción citotóxica.",
+      "max": 24,
+      "p": 18
+    }
+  ],
+  "largas": [
+    {
+      "q": "Mujer de 45 años, de piel clara, con una lesión pigmentada en la espalda, asimétrica, de bordes irregulares y color heterogéneo, que ha crecido en los últimos meses. Exponga, en un máximo de 350 palabras, el manejo del melanoma cutáneo: factores de riesgo, reconocimiento clínico, biopsia y medida del espesor de Breslow, ampliación de márgenes según el espesor, ganglio centinela y papel de la inmunoterapia.",
+      "guia": "Escribe primero tu respuesta (máximo 350 palabras) y después compárala con la respuesta modelo y la rúbrica.",
+      "modelo": "El melanoma nace de los melanocitos de la capa basal de la epidermis. Sus factores de riesgo son la piel clara, las quemaduras solares por exposición ultravioleta intensa, tener más de 50 lunares, los lunares atípicos o nevus displásicos y los antecedentes personales y familiares. Aun así, alrededor del 75 % de los melanomas aparece de novo, sin un lunar previo reconocible. El diagnóstico parte de la historia clínica y de la exploración de toda la piel y de las áreas de drenaje linfático. Una lesión pigmentada es sospechosa según la regla ABCDE: asimetría, bordes irregulares, color heterogéneo, diámetro y evolución o cambios recientes. Esta paciente cumple varios criterios, por lo que hay que biopsiarla. Se realiza una biopsia excisional completa con margen estrecho de 1-3 mm y profundidad suficiente; solo en lesiones grandes o de localización comprometida se planifica una biopsia parcial. La biopsia establece el diagnóstico y permite medir el espesor de Breslow, que es la profundidad vertical del melanoma en milímetros desde la capa granulosa de la epidermis hasta la célula tumoral más profunda. Si existe ulceración, se mide desde la base de la ulceración. El espesor decide la categoría T y el tratamiento quirúrgico. Una vez confirmado el diagnóstico se amplían los márgenes según el espesor: en el melanoma in situ, un margen clínico de 0,5-1 cm; en el invasivo de hasta 1 mm, 1 cm; entre 1 y 2 mm, 1-2 cm; y por encima de 2 mm, 2 cm. Además, habitualmente en melanomas de más de 1 mm se realiza la biopsia del ganglio centinela, que es el primer ganglio que recibe el drenaje linfático del territorio del tumor; su estudio detecta enfermedad regional microscópica y aporta información de estadificación y pronóstico. Por último, la inmunoterapia ha cambiado el tratamiento: los fármacos que bloquean PD-1 y CTLA-4, receptores inhibidores de los linfocitos T, recuperan su respuesta citotóxica y se emplean como adyuvancia para reducir la recurrencia en los melanomas de alto riesgo.",
+      "rubrica": [
+        {
+          "c": "Enumera los factores de riesgo y señala que el 75 % de los melanomas aparece de novo",
+          "p": 1.7
+        },
+        {
+          "c": "Aplica la regla ABCDE para reconocer la lesión sospechosa",
+          "p": 1.7
+        },
+        {
+          "c": "Indica la biopsia excisional completa con margen estrecho de 1-3 mm",
+          "p": 1.7
+        },
+        {
+          "c": "Define el espesor de Breslow y cómo se mide si hay ulceración",
+          "p": 1.7
+        },
+        {
+          "c": "Expone la ampliación de márgenes según el espesor",
+          "p": 1.7
+        },
+        {
+          "c": "Explica el ganglio centinela y su indicación habitual en melanomas de más de 1 mm",
+          "p": 0.8
+        },
+        {
+          "c": "Sitúa la inmunoterapia (bloqueo de PD-1 y CTLA-4) en la adyuvancia",
+          "p": 0.7
+        }
+      ],
+      "p": 17
+    }
+  ]
+}

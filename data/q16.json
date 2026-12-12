@@ -1,0 +1,377 @@
+{
+  "id": "q16",
+  "lite": true,
+  "n": 16,
+  "tema": "Tema 16",
+  "titulo": "Lesiones por frío e hipotermia",
+  "subtitulo": "Congelación, pie de trinchera, hipotermia, embolismo aéreo y embolia grasa",
+  "bloque": "agentes_fisicos",
+  "bloquesTemario": [
+    "Lesiones por agentes físicos"
+  ],
+  "fuente": "Congelaciones.pdf",
+  "glosario": [],
+  "test": [
+    {
+      "q": "En un paciente sin lesión traumática asociada, ¿a partir de qué temperatura corporal central se considera que existe hipotermia y qué intervalo corresponde a la hipotermia moderada según la clase?",
+      "o": [
+        "Menos de 36 °C; moderada entre 36 y 32 °C",
+        "Menos de 34 °C; moderada entre 32 y 28 °C",
+        "Menos de 35 °C; moderada entre 32 y 30 °C",
+        "Menos de 35 °C; moderada entre 35 y 32 °C"
+      ],
+      "c": 2,
+      "e": [
+        "Corresponde a los umbrales del paciente traumatizado, en el que la hipotermia empieza por debajo de 36 °C.",
+        "El umbral de 34 °C y el intervalo de 32-28 °C no son los de la clase.",
+        "Sin traumatismo: hipotermia por debajo de 35 °C; leve 35-32 °C, moderada 32-30 °C y grave por debajo de 30 °C.",
+        "El intervalo de 35-32 °C corresponde a la hipotermia leve, no a la moderada."
+      ],
+      "p": 16
+    },
+    {
+      "q": "Un montañero sufre una exposición prolongada a temperaturas muy por debajo de 0 °C y desarrolla congelación de los dedos. Según la clase, ¿cuál es el mecanismo fundamental del daño tisular en las lesiones por frío con congelación (frostbite)?",
+      "o": [
+        "Alternancia entre vasoespasmo arterial y vasodilatación posterior",
+        "Cristales de hielo intracelulares con oclusión microvascular",
+        "Necrosis por licuefacción secundaria a la humedad mantenida",
+        "Desnaturalización proteica por el recalentamiento brusco"
+      ],
+      "c": 1,
+      "e": [
+        "La alternancia entre vasoespasmo y vasodilatación es el mecanismo de la lesión sin congelación, como el pie de trinchera.",
+        "Congelación: cristales de hielo intracelulares, oclusión microvascular y anoxia tisular.",
+        "La necrosis por licuefacción es propia de las quemaduras por álcalis, no del frío.",
+        "El recalentamiento es el tratamiento; puede ser doloroso, pero no es el mecanismo de la lesión."
+      ],
+      "p": 6
+    },
+    {
+      "q": "El embolismo aéreo se produce cuando burbujas de aire entran en el torrente sanguíneo, arterial o venoso, y obstruyen el flujo. ¿Cuál de las siguientes situaciones recoge la clase como causa de embolismo aéreo?",
+      "o": [
+        "Ascenso rápido durante una inmersión de buceo",
+        "Fractura cerrada de la diáfisis femoral en un motorista",
+        "Liposucción de gran volumen",
+        "Quemadura extensa de espesor total"
+      ],
+      "c": 0,
+      "e": [
+        "Embolismo aéreo: catéteres venosos centrales, cirugía y buceo con ascenso rápido; embolia grasa: fracturas de huesos largos.",
+        "La fractura de huesos largos es la causa típica de embolia grasa, no aérea.",
+        "La liposucción se cita como causa menos frecuente de embolia grasa.",
+        "Las quemaduras también se mencionan como causa poco frecuente de embolia grasa, no de embolia aérea."
+      ],
+      "p": 27
+    },
+    {
+      "q": "Varón de 60 años rescatado de un río helado, con temperatura central de 26 °C, pupilas midriáticas, bradicardia extrema y respiración apenas perceptible. Un compañero propone certificar la muerte. Según la clase, ¿qué principio debe guiar la actuación?",
+      "o": [
+        "La midriasis bilateral confirma la muerte encefálica",
+        "Debe certificarse la muerte si no hay pulso palpable al llegar",
+        "Basta con recalentar de forma pasiva durante el traslado",
+        "Un hipotérmico no está muerto hasta que está caliente y muerto"
+      ],
+      "c": 3,
+      "e": [
+        "La midriasis forma parte de la clínica de la hipotermia grave y no permite diagnosticar la muerte.",
+        "La ausencia aparente de pulso puede deberse a la bradicardia extrema.",
+        "La hipotermia grave puede requerir recalentamiento central activo, no solo pasivo.",
+        "Un paciente hipotérmico no está muerto hasta que está caliente y muerto: no certificar la muerte antes de recalentarlo."
+      ],
+      "p": 19
+    },
+    {
+      "q": "Alpinista de 34 años rescatado tras una noche a la intemperie. Los dedos de ambos pies están duros, fríos, pálidos y entumecidos. Ya en el hospital, tras retirar las botas y los calcetines húmedos, ¿cuál es la medida de recalentamiento indicada?",
+      "o": [
+        "Frotar enérgicamente los dedos con nieve",
+        "Aplicar una manta eléctrica a máxima potencia sobre los pies",
+        "Agua circulante a 40 °C hasta recuperar el color rosado",
+        "Exponer los pies a una estufa de calor seco"
+      ],
+      "c": 2,
+      "e": [
+        "No se debe frotar ni masajear la zona, y la nieve prolonga la congelación.",
+        "Una manta eléctrica a máxima potencia es calor no controlado sobre una zona insensible.",
+        "Congelación: recalentar en agua circulante a 40 °C hasta color rosado y perfusión, con analgesia y sin frotar.",
+        "El calor seco en exceso puede quemar porque la extremidad está insensible."
+      ],
+      "p": 11
+    },
+    {
+      "q": "Varón de 50 años con congelación de las manos tras quedarse atrapado en su coche durante una nevada. Un familiar le acercó las manos a una estufa de leña durante media hora antes de llegar a urgencias. ¿Qué complicación añadida es más probable según la clase?",
+      "o": [
+        "Quemadura térmica de la zona insensible",
+        "Embolia grasa por la vasodilatación brusca",
+        "Pie de trinchera por la alternancia frío-calor",
+        "Hipotermia grave por redistribución del calor"
+      ],
+      "c": 0,
+      "e": [
+        "La anestesia por el frío impide percibir el calor excesivo. No recalentar una congelación con calor seco: la zona insensible se quema; usar agua circulante a 40 °C.",
+        "La embolia grasa se produce tras fracturas de huesos largos, no por recalentamiento.",
+        "El pie de trinchera es una lesión sin congelación por frío húmedo mantenido.",
+        "El calentamiento local no causa hipotermia grave."
+      ],
+      "p": 12
+    },
+    {
+      "q": "Excursionista de 45 años con congelación de los dedos de la mano. Tras el recalentamiento aparecen vesículas hemorrágicas y se aprecia necrosis cutánea de espesor completo que alcanza el tejido subcutáneo, sin afectación de músculo ni hueso. ¿Qué grado de congelación presenta?",
+      "o": [
+        "Primer grado",
+        "Segundo grado",
+        "Cuarto grado",
+        "Tercer grado"
+      ],
+      "c": 3,
+      "e": [
+        "En el primer grado no hay necrosis.",
+        "En el segundo grado la necrosis es de espesor parcial y las vesículas no son hemorrágicas.",
+        "El cuarto grado exige afectación de músculo y hueso.",
+        "Las vesículas hemorrágicas y la necrosis de espesor completo con subcutáneo definen el tercer grado. Congelación de tercer grado: necrosis de espesor completo con subcutáneo y vesículas hemorrágicas; el cuarto grado alcanza músculo y hueso."
+      ],
+      "p": 7
+    },
+    {
+      "q": "Varón de 52 años sin hogar que ha pasado varios días con los pies mojados a temperaturas de 3-8 °C. Inicialmente los notó fríos y entumecidos; a las 36 horas presenta hiperemia con dolor urente intenso, disestesias, edema y ampollas. ¿Cuál es el mecanismo de esta lesión?",
+      "o": [
+        "Formación de cristales de hielo intracelulares",
+        "Embolismo aéreo en la microcirculación",
+        "Trombosis venosa profunda por inmovilización",
+        "Vasoespasmo arterial seguido de vasodilatación"
+      ],
+      "c": 3,
+      "e": [
+        "Los cristales de hielo son el mecanismo de la congelación, que requiere temperaturas bajo cero.",
+        "El embolismo aéreo no guarda relación.",
+        "La trombosis venosa no explica el cuadro.",
+        "Pie de trinchera: frío húmedo entre 1 y 10 °C; vasoespasmo seguido de vasodilatación con hiperemia dolorosa a las 24-48 horas."
+      ],
+      "p": 10
+    },
+    {
+      "q": "Mujer de 80 años sin traumatismos, encontrada en su domicilio sin calefacción. Temperatura central de 31 °C, tiritona, piel fría, confusión y apatía, con constantes estables. Según la clase, ¿qué tratamiento corresponde?",
+      "o": [
+        "Lavado peritoneal con suero caliente por catéter de diálisis",
+        "Calentamiento externo no invasivo y sueros intravenosos calientes",
+        "Circulación extracorpórea urgente en un centro de referencia",
+        "Retirar la ropa húmeda y observar sin otras medidas"
+      ],
+      "c": 1,
+      "e": [
+        "El lavado peritoneal es un recalentamiento central activo reservado para la hipotermia grave.",
+        "Hipotermia moderada: calentamiento externo no invasivo (mantas, flujo laminar caliente, sueros calientes); el recalentamiento central se reserva para la grave.",
+        "La circulación extracorpórea se reserva para algunos casos graves.",
+        "Retirar la ropa húmeda es necesario, pero insuficiente."
+      ],
+      "p": 22
+    },
+    {
+      "q": "Varón de 40 años sin traumatismos, hallado inconsciente a la intemperie, con temperatura central de 27 °C, bradicardia, hipotensión y crepitantes por edema pulmonar. Además de oxígeno y medidas de soporte, ¿qué modalidad de recalentamiento puede requerir?",
+      "o": [
+        "Solo mantas calientes en una habitación caliente y observación",
+        "Inmersión completa del cuerpo en agua circulante a 40 °C",
+        "Recalentamiento central activo con lavados de suero caliente",
+        "Líquidos calientes por vía oral y mantas térmicas"
+      ],
+      "c": 2,
+      "e": [
+        "El calentamiento externo no invasivo es el de la hipotermia leve y moderada.",
+        "La inmersión en agua a 40 °C es el tratamiento local de la congelación de una extremidad.",
+        "Hipotermia grave: recalentamiento central activo (lavados calientes vesical, pleural o peritoneal) y, a veces, circulación extracorpórea.",
+        "Un paciente inconsciente no puede beber."
+      ],
+      "p": 23
+    },
+    {
+      "q": "Varón de 66 años al que, durante la retirada de un catéter venoso central yugular, se le desconecta la vía. De inmediato presenta disnea, taquipnea, dolor torácico, taquicardia, hipoxia e hipotensión. Mientras se inicia oxígeno al 100 %, ¿en qué posición debe colocarse?",
+      "o": [
+        "Decúbito lateral izquierdo y Trendelenburg",
+        "Sedestación a 90 grados con las piernas colgando",
+        "Decúbito lateral derecho con la cabeza elevada",
+        "Decúbito supino con el cabecero a 45 grados"
+      ],
+      "c": 0,
+      "e": [
+        "Sospecha de embolia gaseosa venosa: oxígeno al 100 % y maniobra de Durant (decúbito lateral izquierdo con Trendelenburg).",
+        "La sedestación favorece el ascenso del aire hacia la circulación pulmonar y cerebral.",
+        "El lado y la inclinación son los opuestos.",
+        "El cabecero elevado no atrapa el aire en la aurícula derecha."
+      ],
+      "p": 34
+    },
+    {
+      "q": "Varón de 21 años con fractura cerrada de tibia y peroné tras un accidente de moto, inicialmente estable y con Glasgow 15. A las 36 horas presenta disnea, confusión mental y un exantema petequial. ¿Cuál es el diagnóstico más probable?",
+      "o": [
+        "Embolismo aéreo arterial",
+        "Tromboembolismo pulmonar masivo",
+        "Contusión cerebral diferida",
+        "Síndrome de embolia grasa"
+      ],
+      "c": 3,
+      "e": [
+        "El embolismo aéreo arterial aparece en segundos o minutos, en relación con catéteres, cirugía o buceo.",
+        "El tromboembolismo no produce exantema petequial.",
+        "La contusión no explica la disnea ni las petequias.",
+        "La tríada respiratoria, neurológica y cutánea a las 36 horas de una fractura es típica. Embolia grasa: tras fractura de huesos largos, a las 24-48 horas, tríada respiratoria, neurológica y petequial."
+      ],
+      "p": 56
+    },
+    {
+      "q": "Mujer de 72 años encontrada en invierno tumbada sobre el césped, con el miembro inferior derecho acortado y en rotación externa y los dedos blancos y fríos. Su temperatura central es de 34,5 °C. Según el caso clínico de la clase, ¿qué grado de hipotermia presenta?",
+      "o": [
+        "Hipotermia leve",
+        "Hipotermia moderada",
+        "Hipotermia grave",
+        "No cumple criterios de hipotermia"
+      ],
+      "c": 1,
+      "e": [
+        "Aplica la clasificación del paciente sin traumatismo.",
+        "En el traumatizado, 34,5 °C es hipotermia moderada y se trata con calentamiento externo no invasivo y sueros calientes. En el paciente traumatizado los umbrales suben: hipotermia por debajo de 36 °C; moderada entre 36 y 32 °C; grave por debajo de 32 °C.",
+        "La grave en el traumatizado exige menos de 32 °C.",
+        "Está por debajo del umbral de 36 °C."
+      ],
+      "p": 47
+    },
+    {
+      "q": "Buceador de 38 años que, tras un ascenso rápido, presenta en minutos confusión, hemiparesia y una convulsión, compatibles con embolia gaseosa arterial cerebral. Ya con oxígeno al 100 %, ¿qué tratamiento definitivo indica la clase y con qué ventana?",
+      "o": [
+        "Trombólisis intravenosa en las primeras 4,5 horas",
+        "Aspiración por catéter venoso central en las primeras 24 horas",
+        "Oxigenoterapia hiperbárica en las primeras 6 horas",
+        "Craniectomía descompresiva en las primeras 48 horas"
+      ],
+      "c": 2,
+      "e": [
+        "La trombólisis es propia del ictus isquémico, no de la embolia gaseosa.",
+        "La aspiración por un catéter con la punta en la aurícula derecha es una medida urgente de la embolia venosa masiva, no el tratamiento definitivo de la arterial.",
+        "Embolia gaseosa arterial moderada o grave: oxígeno al 100 % y oxigenoterapia hiperbárica, idealmente en las primeras 6 horas.",
+        "La cirugía no forma parte del tratamiento."
+      ],
+      "p": 37
+    },
+    {
+      "q": "Varón de 25 años politraumatizado con fractura diafisaria de fémur. Se discute cómo reducir el riesgo de síndrome de embolia grasa, para el que la clase señala que no existe tratamiento específico. ¿Qué medida preventiva se respalda en la clase?",
+      "o": [
+        "Corticoides intravenosos profilácticos a dosis altas",
+        "Fijación de la fractura en las primeras 24 horas",
+        "Diferir la fijación hasta la segunda semana",
+        "Oxigenoterapia hiperbárica profiláctica"
+      ],
+      "c": 1,
+      "e": [
+        "Los corticoides no se recogen.",
+        "Embolia grasa: sin tratamiento específico; se previene con inmovilización precoz y fijación de las fracturas de huesos largos en 24 horas.",
+        "Diferir la fijación va en contra de la evidencia citada.",
+        "El oxígeno hiperbárico se indica en la embolia gaseosa, no en la grasa."
+      ],
+      "p": 59
+    }
+  ],
+  "cortas": [
+    {
+      "q": "Una anciana con fractura de cadera pasa la noche tendida en el jardín en invierno. Enumere, en un máximo de veinte palabras, los factores que según la clase influyen en la aparición de lesiones por frío.",
+      "r": "Temperatura, inmovilización, exposición prolongada, humedad, enfermedad vascular periférica y heridas abiertas",
+      "k": [
+        [
+          "inmovil"
+        ],
+        [
+          "humedad"
+        ],
+        [
+          "exposicion"
+        ]
+      ],
+      "e": "La clase recoge seis factores que influyen en las lesiones por frío: la temperatura, la inmovilización, la exposición prolongada, la humedad, la presencia de enfermedad vascular periférica y las heridas abiertas. El caso de la paciente con fractura de cadera que la propia clase analiza los reúne casi todos: la fractura la inmoviliza, pasa muchas horas expuesta, el césped húmedo acelera la pérdida de calor por conducción y la edad avanzada se asocia a vasculopatía. Por eso ancianos y niños son pacientes de mayor riesgo. La severidad final depende además de las condiciones ambientales, de la cantidad de ropa protectora y del estado general de salud. Reconocer estos factores permite anticipar tanto la hipotermia como las lesiones locales por congelación. Se considera acertada la respuesta que recoja al menos la inmovilización, la humedad y la exposición prolongada junto a la temperatura.",
+      "max": 24,
+      "p": 4
+    },
+    {
+      "q": "Se sospecha una embolia gaseosa durante la retirada de un catéter venoso central. Indique, en un máximo de veinte palabras, cuál es según la clase el método principal de diagnóstico y su limitación.",
+      "r": "La ecocardiografía transesofágica, aunque su sensibilidad es limitada para las microburbujas y depende del operador",
+      "k": [
+        [
+          "transesofagic"
+        ],
+        [
+          "microburbuja"
+        ]
+      ],
+      "e": "La clase señala la ecocardiografía transesofágica como el método principal para diagnosticar la embolia gaseosa. Puede detectar volúmenes pequeños de aire, pero su sensibilidad es limitada para las microburbujas y depende de la comodidad y la capacidad del operador. Las demás pruebas tienen un papel secundario: la tomografía computarizada no es suficientemente sensible para émbolos pequeños o transitorios, aunque puede mostrar de forma incidental grandes volúmenes de aire en el corazón, la arteria pulmonar o la circulación sistémica; la resonancia es aún menos sensible y no se recomienda en urgencias; y no existe ningún biomarcador de laboratorio específico. Ambas técnicas de imagen sirven para identificar complicaciones o descartar diagnósticos alternativos. Por eso la sospecha clínica en el contexto adecuado es lo que pone en marcha el tratamiento. Se considera acertada la respuesta que nombre la ecocardiografía transesofágica.",
+      "max": 24,
+      "p": 31
+    },
+    {
+      "q": "En una embolia gaseosa venosa masiva con shock obstructivo, la clase contempla extraer el aire directamente de las cavidades cardiacas. Indique, en un máximo de veinte palabras, cuándo puede intentarse esa aspiración y qué requisitos exige.",
+      "r": "En embolia potencialmente mortal con catéter venoso central permeable y bien posicionado en la aurícula derecha, y médico experto",
+      "k": [
+        [
+          "cateter"
+        ],
+        [
+          "auricula derech"
+        ]
+      ],
+      "e": "La aspiración del aire intravascular se reserva para la embolia gaseosa potencialmente mortal, especialmente cuando ya hay colocado un catéter venoso central con la punta en la aurícula derecha o cerca de ella. Su objetivo es extraer el émbolo gaseoso antes de que se desplace a los vasos pulmonares o, de forma paradójica, a la circulación sistémica. La clase recoge que la aspiración de unos 50 a 100 ml de aire de las cavidades derechas mejora los signos de shock obstructivo. Es una técnica urgente que requiere un catéter bien posicionado y permeable y la experiencia del médico. Se combina con las demás medidas: la maniobra de Durant como soporte, el oxígeno al 100 %, el soporte circulatorio y, en los casos moderados o graves, la oxigenoterapia hiperbárica. Se considera acertada la respuesta que recoja la existencia de un catéter con la punta en la aurícula derecha en una embolia potencialmente mortal.",
+      "max": 24,
+      "p": 38
+    },
+    {
+      "q": "Una embolia gaseosa de gran volumen produce colapso cardiovascular con shock cardiogénico y disfunción del ventrículo derecho. Resuma, en un máximo de veinte palabras, el soporte circulatorio que propone la clase.",
+      "r": "Cristaloides isotónicos intravenosos, noradrenalina como vasopresor de primera línea y dobutamina si hay disfunción ventricular derecha",
+      "k": [
+        [
+          "cristaloide"
+        ],
+        [
+          "noradrenalin"
+        ],
+        [
+          "dobutamin"
+        ]
+      ],
+      "e": "Una embolia gaseosa de gran volumen puede producir un colapso cardiovascular significativo, porque el aire atrapado en las cavidades derechas y en la arteria pulmonar obstruye la salida del ventrículo derecho. La clase indica restaurar el volumen de inmediato con líquidos intravenosos, principalmente cristaloides isotónicos. Si además aparece shock cardiogénico, están indicados vasopresores e inotrópicos: la noradrenalina es la primera línea para mantener la presión arterial media y la resistencia vascular sistémica, y la dobutamina se añade cuando existe disfunción ventricular derecha, porque mejora la contractilidad y el gasto cardiaco. Este soporte acompaña al oxígeno al 100 %, que debe iniciarse lo antes posible, y a la posición de Durant como medida transitoria hasta el tratamiento definitivo. Se considera acertada la respuesta que recoja los cristaloides, la noradrenalina y la dobutamina.",
+      "max": 24,
+      "p": 36
+    }
+  ],
+  "largas": [
+    {
+      "q": "Varón de 70 años sin traumatismos, hallado por la mañana a la intemperie tras una noche de helada. Está estuporoso, con pupilas midriáticas, bradicardia e hipotensión, y su temperatura central es de 29 °C. Exponga, en un máximo de 350 palabras, la definición y la clasificación de la hipotermia con y sin traumatismo, la clínica de cada grado, el principio que debe guiar la valoración del paciente aparentemente muerto y el tratamiento según la gravedad.",
+      "guia": "Escribe primero tu respuesta (máximo 350 palabras) y después compárala con la respuesta modelo y la rúbrica.",
+      "modelo": "La hipotermia es el descenso de la temperatura corporal central cuando la exposición al frío sobrepasa la termorregulación. En ausencia de lesión traumática se define por una temperatura central inferior a 35 °C y se clasifica en leve, entre 35 °C y 32 °C; moderada, entre 32 °C y 30 °C; y grave, por debajo de 30 °C. Este paciente, con 29 °C, tiene una hipotermia grave. Si existe lesión traumática los umbrales son más exigentes, porque la hipotermia empeora el pronóstico del traumatizado: se considera hipotermia por debajo de 36 °C, moderada entre 36 °C y 32 °C, y grave por debajo de 32 °C. Ancianos y niños son los pacientes de mayor riesgo y se necesitan termómetros que detecten temperaturas bajas. En la hipotermia moderada aparecen escalofríos y piel fría por la vasoconstricción, con confusión mental, amnesia, apatía, trastornos del habla y pérdida de la motricidad fina. En la grave hay pupilas midriáticas, bradicardia, hipotensión, edema pulmonar y, finalmente, parada cardiaca. La depresión intensa de la frecuencia respiratoria y cardiaca puede hacer pensar que el paciente ha fallecido, pero el principio que guía la actuación es que un paciente hipotérmico no está muerto hasta que está caliente y muerto: no se certifica la muerte antes de recalentarlo. El manejo general consiste en evitar la pérdida de calor retirando al paciente del ambiente frío, sustituir la ropa húmeda y fría por mantas calientes y administrar oxígeno con mascarilla con reservorio. El recalentamiento se adapta a la gravedad. La hipotermia leve se trata con calentamiento externo no invasivo. La moderada se trata también con calentamiento externo no invasivo en una habitación caliente, con mantas calientes, calentadores del ambiente, mantas de flujo laminar caliente y sueros intravenosos calientes. La grave, como la de este paciente, puede requerir recalentamiento central activo mediante lavados con sueros calientes a través de una sonda vesical, un tubo de tórax o un catéter de diálisis peritoneal, y a veces técnicas de circulación extracorpórea.",
+      "rubrica": [
+        {
+          "c": "Define la hipotermia sin traumatismo por debajo de 35 °C y la gradúa en leve, moderada y grave con sus umbrales",
+          "p": 1.7
+        },
+        {
+          "c": "Recoge la clasificación distinta en el paciente traumatizado, con umbral de 36 °C y grave por debajo de 32 °C",
+          "p": 1.7
+        },
+        {
+          "c": "Describe la clínica de la hipotermia moderada y de la grave",
+          "p": 1.7
+        },
+        {
+          "c": "Aplica el principio de que el hipotérmico no está muerto hasta que está caliente y muerto",
+          "p": 1.7
+        },
+        {
+          "c": "Expone las medidas generales: retirar del frío, cambiar la ropa húmeda por mantas calientes y oxígeno con reservorio",
+          "p": 0.8
+        },
+        {
+          "c": "Indica el calentamiento externo no invasivo en la leve y la moderada, con sueros intravenosos calientes en esta",
+          "p": 0.8
+        },
+        {
+          "c": "Indica el recalentamiento central activo en la grave (lavados por sonda vesical, tubo de tórax o diálisis peritoneal) y la circulación extracorpórea",
+          "p": 1.6
+        }
+      ],
+      "p": 23
+    }
+  ]
+}

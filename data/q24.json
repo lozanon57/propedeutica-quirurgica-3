@@ -1,0 +1,382 @@
+{
+  "id": "q24",
+  "lite": true,
+  "n": 24,
+  "tema": "Tema 24",
+  "titulo": "Lesiones del nervio periférico",
+  "subtitulo": "Anatomía del nervio, clasificaciones de Seddon y Sunderland, reparación y síndromes compresivos",
+  "bloque": "trauma",
+  "bloquesTemario": [
+    "Traumatismos"
+  ],
+  "fuente": "2023 Nervio periferico.pdf",
+  "glosario": [],
+  "test": [
+    {
+      "q": "El sistema nervioso periférico comprende toda la parte del sistema nervioso situada más allá del sistema nervioso central. ¿Cuántos pares de nervios lo forman según la anatomía presentada en clase?",
+      "o": [
+        "10 pares craneales y 33 pares espinales",
+        "12 pares craneales y 33 pares espinales",
+        "12 pares craneales y 24 pares espinales",
+        "12 pares craneales y 31 pares espinales"
+      ],
+      "c": 3,
+      "e": [
+        "Ambas cifras son incorrectas; los pares craneales son 12 y los espinales 31.",
+        "Acierta los craneales, pero 33 es el número de vértebras aproximado, no de pares espinales.",
+        "24 es el número de vértebras presacras, no de nervios espinales.",
+        "La clase indica 12 pares de nervios craneales y 31 pares de nervios espinales. El sistema nervioso periférico tiene 12 pares craneales y 31 pares espinales."
+      ],
+      "p": 5
+    },
+    {
+      "q": "En la histología del nervio periférico se describen tres envolturas de tejido conectivo. ¿Cuál de ellas rodea cada fascículo de fibras nerviosas dentro del nervio?",
+      "o": [
+        "El epineuro",
+        "El perineuro",
+        "El endoneuro",
+        "La vaina de mielina"
+      ],
+      "c": 1,
+      "e": [
+        "Agrupa y protege los grupos fasciculares con tejido areolar laxo; envuelve el tronco nervioso, no cada fascículo.",
+        "La clase lo define como la envoltura que rodea el fascículo de fibras nerviosas dentro de cada nervio. Epineuro: tronco y grupos fasciculares; perineuro: cada fascículo; endoneuro: cada fibra.",
+        "Es el tejido conjuntivo laxo que rodea cada fibra nerviosa, mielínica o amielínica, dentro del fascículo.",
+        "La forman las células de Schwann alrededor del axón; no es una envoltura conectiva del fascículo."
+      ],
+      "p": 18
+    },
+    {
+      "q": "Según la clasificación de Seddon, ¿qué tipo de lesión nerviosa consiste en una interrupción funcional de la conducción por lesión de las vainas de mielina, sin daño del axón, con recuperación rápida en semanas?",
+      "o": [
+        "Axonotmesis",
+        "Neurotmesis",
+        "Degeneración walleriana",
+        "Neuroapraxia"
+      ],
+      "c": 3,
+      "e": [
+        "Lesiona el axón y su mielina, con degeneración walleriana, aunque conserva el tejido conectivo.",
+        "Es la interrupción anatómica completa del nervio, que no se recupera sin cirugía.",
+        "Es el fenómeno de destrucción del axón distal, no un tipo de lesión de la clasificación.",
+        "La clase la define como lesión de la mielina sin daño axonal, con interrupción funcional y recuperación en semanas. Neuroapraxia: solo mielina, axón intacto, recuperación rápida en semanas."
+      ],
+      "p": 23
+    },
+    {
+      "q": "Tras una axonotmesis, el axón regenera desde el punto de lesión hacia el órgano diana. ¿A qué velocidad aproximada se produce esta regeneración según la clase?",
+      "o": [
+        "1 mm al día",
+        "1 cm al día",
+        "1 mm a la semana",
+        "10 mm al mes"
+      ],
+      "c": 0,
+      "e": [
+        "La clase indica que el nervio regenera a 1 mm/día, de ahí que el pronóstico dependa de la longitud de regeneración necesaria. El axón regenera a 1 mm/día: cuanto más proximal la lesión, más tarda la recuperación.",
+        "Sobrestima diez veces la velocidad de regeneración axonal.",
+        "Infravalora la velocidad; la clase habla de milímetro por día.",
+        "Es mucho más lento que lo que se explica en la clase."
+      ],
+      "p": 24
+    },
+    {
+      "q": "Varón de 34 años con fractura diafisaria de húmero y parálisis completa del nervio radial. En la exploración quirúrgica el nervio está en continuidad, pero el estudio neurofisiológico demuestra degeneración walleriana distal. ¿Qué tipo de lesión de Seddon presenta?",
+      "o": [
+        "Neuroapraxia",
+        "Neurotmesis",
+        "Axonotmesis",
+        "Neuroma terminal"
+      ],
+      "c": 2,
+      "e": [
+        "No lesiona el axón, por lo que no hay degeneración walleriana distal.",
+        "Implica interrupción anatómica completa; aquí el nervio está en continuidad.",
+        "El nervio conserva su continuidad y su tejido conectivo, pero degeneran axones y mielina, con degeneración walleriana y regeneración a 1 mm/día sin cirugía. Nervio en continuidad con degeneración walleriana = axonotmesis: recuperación sin cirugía.",
+        "Se forma en el muñón proximal de un nervio seccionado por completo."
+      ],
+      "p": 24
+    },
+    {
+      "q": "Mujer de 25 años con una herida incisa por cristal en la cara anterior del antebrazo y sección completa del nervio mediano. ¿Cuál de las siguientes afirmaciones sobre su lesión es correcta según la clase?",
+      "o": [
+        "Se recuperará sin cirugía, regenerando a 1 mm al día",
+        "Precisa cirugía antes de que pasen 12-18 meses",
+        "Se recuperará en semanas al no haber daño axonal",
+        "Debe observarse un mínimo de tres años antes de operar"
+      ],
+      "c": 1,
+      "e": [
+        "Describe la axonotmesis; en la neurotmesis no hay continuidad por la que regenerar.",
+        "Sin cirugía no se recupera la función, y debe intervenirse antes de 12-18 meses porque desaparecen los receptores de la placa neuromuscular. Neurotmesis: sin cirugía no hay recuperación; operar antes de 12-18 meses, antes de perder la placa motora.",
+        "Es la evolución de la neuroapraxia, que no secciona el nervio.",
+        "Pasados 12-18 meses la placa motora ya no es recuperable."
+      ],
+      "p": 26
+    },
+    {
+      "q": "Tras una lesión axonal en la axonotmesis o la neurotmesis se produce degeneración walleriana. ¿Cuál de las siguientes definiciones corresponde a este fenómeno según la clase?",
+      "o": [
+        "Regeneración descontrolada del tejido nervioso en la zona lesionada",
+        "Fibrosis interfascicular que impide la regeneración completa",
+        "Destrucción del axón y de su mielina tras lesionar el axón o el soma",
+        "Desmielinización focal del nervio con conservación del axón"
+      ],
+      "c": 2,
+      "e": [
+        "Es la definición de neuroma.",
+        "Es lo que limita la recuperación en los grados III y IV de Sunderland.",
+        "La clase la define así. Degeneración walleriana: destrucción del axón y de su mielina tras lesionar el axón o el soma.",
+        "Describe la neuroapraxia, en la que no hay degeneración walleriana."
+      ],
+      "p": 25
+    },
+    {
+      "q": "Sunderland dividió la axonotmesis de Seddon en tres grados. ¿Qué grado de Sunderland supone la interrupción del endoneuro y puede tener una recuperación incompleta por fibrosis interfascicular y degeneración retrógrada?",
+      "o": [
+        "Grado III",
+        "Grado I",
+        "Grado II",
+        "Grado IV"
+      ],
+      "c": 0,
+      "e": [
+        "La clase lo define como la interrupción del endoneuro, con posible recuperación incompleta por fibrosis interfascicular y degeneración retrógrada. Sunderland: II axón, III endoneuro, IV perineuro, V epineuro (neurotmesis).",
+        "Equivale a la neuroapraxia de Seddon, sin daño axonal.",
+        "Lesiona axón y mielina con endoneuro íntegro; es favorable y depende de la longitud de regeneración.",
+        "Añade la interrupción del perineuro, con mayor fibrosis y recuperación muy pobre."
+      ],
+      "p": 29
+    },
+    {
+      "q": "Varón de 45 años con dolor intenso y un nódulo doloroso en el muñón de una amputación digital, donde se seccionó por completo el nervio colateral. ¿Qué complicación presenta y dónde se forma?",
+      "o": [
+        "Neuroma en continuidad, en el trayecto del nervio",
+        "Neuroapraxia por compresión del muñón",
+        "Degeneración walleriana del muñón proximal",
+        "Neuroma en el muñón proximal del nervio seccionado"
+      ],
+      "c": 3,
+      "e": [
+        "Se forma cuando la sección es parcial, no completa como en este caso.",
+        "No explica un nódulo doloroso ni se produce tras una sección.",
+        "La degeneración walleriana afecta al segmento distal, no forma un nódulo.",
+        "La regeneración descontrolada tras una sección completa forma el neuroma en el muñón proximal. Neuroma: sección parcial, neuroma en continuidad; sección completa, neuroma en el muñón proximal."
+      ],
+      "p": 33
+    },
+    {
+      "q": "Mujer de 52 años con parestesias nocturnas en los tres primeros dedos desde hace dos años, que no mejoran con férula ni con una infiltración de corticoides. Presenta atrofia de la eminencia tenar. ¿Cuál es la actitud indicada?",
+      "o": [
+        "Repetir infiltraciones de corticoides cada mes",
+        "Mantener la férula nocturna de forma indefinida",
+        "Liberación quirúrgica del mediano en el túnel",
+        "Injerto nervioso del mediano en la muñeca"
+      ],
+      "c": 2,
+      "e": [
+        "Es una opción de casos leves; con atrofia tenar y fracaso del tratamiento conservador no basta.",
+        "La inmovilización es útil en casos leves, pero no en un caso avanzado.",
+        "En casos avanzados la solución es quirúrgica, liberando el nervio atrapado, con mejoría satisfactoria en casi todos los pacientes. Túnel carpiano leve: férula o corticoides; avanzado: liberación quirúrgica del mediano.",
+        "No hay sección nerviosa que reparar; el problema es un atrapamiento."
+      ],
+      "p": 44
+    },
+    {
+      "q": "Varón de 72 años con desviación de la comisura bucal hacia la derecha de inicio brusco. Puede cerrar el ojo izquierdo y elevar la ceja izquierda con normalidad. ¿Qué tipo de parálisis facial presenta?",
+      "o": [
+        "Parálisis periférica izquierda, probablemente de Bell",
+        "Neuroapraxia del nervio facial izquierdo",
+        "Parálisis facial central izquierda",
+        "Parálisis periférica derecha por neurotmesis"
+      ],
+      "c": 2,
+      "e": [
+        "La periférica afecta a toda la hemicara, incluido el cierre del ojo y la elevación de la ceja.",
+        "Sería una lesión periférica que afectaría también a la frente y al ojo.",
+        "En la parálisis central por lesión cerebral solo se afecta la mitad inferior de la cara, sin dificultad para cerrar el ojo ni elevar la ceja. Parálisis facial central: solo la mitad inferior de la cara; la periférica afecta también a ojo y frente.",
+        "La comisura se desvía hacia el lado sano; el lado afectado es el izquierdo y la frente está respetada."
+      ],
+      "p": 48
+    },
+    {
+      "q": "Varón de 30 años con sección del nervio cubital por una sierra. Tras desbridar los extremos queda un defecto de 4 cm que impide aproximarlos sin tensión. ¿Qué técnica de las presentadas en clase está indicada?",
+      "o": [
+        "Sutura epineural directa a tensión",
+        "Neurolisis externa del cubital",
+        "Injerto nervioso interpuesto entre ambos cabos",
+        "Esperar la regeneración espontánea a 1 mm/día"
+      ],
+      "c": 2,
+      "e": [
+        "Una sutura a tensión compromete la regeneración; la sutura directa se reserva para cabos que se aproximan sin tensión.",
+        "Libera un nervio en continuidad atrapado por fibrosis; no repara una sección con defecto.",
+        "Cuando hay un defecto que impide la coaptación directa, el injerto nervioso puentea el hueco con dos zonas de sutura. Cabos que se aproximan sin tensión: sutura epineural o fascicular; defecto entre los cabos: injerto nervioso.",
+        "Sin continuidad no hay regeneración útil; una sección completa no se recupera sin cirugía."
+      ],
+      "p": 39
+    },
+    {
+      "q": "En una lesión nerviosa por tracción, el estudio histológico muestra axón, mielina, endoneuro y perineuro interrumpidos, con epineuro íntegro. ¿Qué grado de Sunderland es y qué pronóstico le atribuye la clase?",
+      "o": [
+        "Grado III, con recuperación incompleta",
+        "Grado V, sin recuperación sin cirugía",
+        "Grado II, con pronóstico favorable",
+        "Grado IV, con recuperación muy pobre"
+      ],
+      "c": 3,
+      "e": [
+        "En el grado III el perineuro está íntegro; la lesión se limita al endoneuro.",
+        "El grado V incluye también la sección del epineuro, que aquí está íntegro.",
+        "En el grado II el endoneuro está íntegro y la recuperación depende solo de la distancia.",
+        "La clase atribuye al grado IV degeneración retrógrada y mayor fibrosis interfascicular, con recuperación muy pobre. Sunderland IV: solo queda el epineuro; degeneración retrógrada, más fibrosis y recuperación muy pobre."
+      ],
+      "p": 30
+    },
+    {
+      "q": "En la tabla de tipos de fibras nerviosas de la clase, ¿qué fibra es mielinizada, tiene 12-20 µm de diámetro, conduce a 70-120 m/s y transmite propiocepción y cinestesia?",
+      "o": [
+        "Fibra A beta",
+        "Fibra A delta",
+        "Fibra C",
+        "Fibra A alfa"
+      ],
+      "c": 3,
+      "e": [
+        "Tiene 5-12 µm y conduce a 30-70 m/s; transmite tacto y presión.",
+        "Tiene 2-5 µm y conduce a 12-30 m/s; transmite dolor, frío y tacto.",
+        "Es no mielinizada, de 0,4-1,2 µm, y conduce a solo 0,5-2,3 m/s.",
+        "Es la fibra mielinizada de mayor calibre y velocidad, encargada de la propiocepción y la cinestesia. A alfa: la más gruesa y rápida (70-120 m/s), propiocepción; C: amielínica y lenta, dolor y temperatura extremos."
+      ],
+      "p": 13
+    },
+    {
+      "q": "Varón de 40 años con parálisis aislada e irreparable del nervio radial, sin extensión de muñeca ni de dedos. Se plantea la cirugía paliativa mostrada en clase. ¿Qué transferencia restaura la extensión de la muñeca?",
+      "o": [
+        "Cubital anterior al extensor largo del pulgar",
+        "Pronador redondo al segundo radial",
+        "Palmar menor al extensor común de los dedos",
+        "Pronador cuadrado al primer radial"
+      ],
+      "c": 1,
+      "e": [
+        "La clase transfiere el palmar menor, no el cubital anterior, al extensor largo del pulgar.",
+        "La diapositiva muestra el pronador redondo transpuesto y suturado al segundo radial para la extensión de la muñeca. Parálisis radial irreparable: pronador redondo al segundo radial (muñeca), cubital anterior al extensor común y palmar menor al extensor largo del pulgar.",
+        "En la clase el palmar menor se transfiere al extensor largo del pulgar, no al extensor común.",
+        "No es la transferencia mostrada; la clase usa el pronador redondo."
+      ],
+      "p": 41
+    }
+  ],
+  "cortas": [
+    {
+      "q": "Antes de estudiar sus lesiones conviene saber qué es el sistema nervioso periférico. Defínalo, con sus componentes y sus dos divisiones funcionales, en un máximo de veinte palabras.",
+      "r": "Parte del sistema nervioso más allá del central, formada por nervios y ganglios; se divide en somático y autónomo.",
+      "k": [
+        [
+          "nervio"
+        ],
+        [
+          "ganglio"
+        ],
+        [
+          "somatic"
+        ],
+        [
+          "autonom"
+        ]
+      ],
+      "e": "La clase abre el tema definiendo el sistema nervioso periférico como toda la parte del sistema nervioso que queda más allá del sistema nervioso central. Está compuesto por nervios y ganglios, y su función es comunicar el sistema nervioso central con los órganos diana. Funcionalmente se divide en sistema nervioso somático, que gobierna la musculatura voluntaria y la sensibilidad, y sistema nervioso autónomo, que regula las vísceras. Anatómicamente lo forman doce pares de nervios craneales y treinta y un pares de nervios espinales, que se organizan en plexos como el braquial y el lumbosacro. Esta definición es la base para entender por qué una lesión periférica afecta a la vez a fibras motoras, sensitivas y simpáticas. Se considera acertada la respuesta que recoja los nervios y los ganglios y las divisiones somática y autónoma.",
+      "max": 24,
+      "p": 3
+    },
+    {
+      "q": "Las lesiones del nervio periférico se gradúan clásicamente con la clasificación de Seddon. Cite, en un máximo de veinte palabras, sus tres tipos ordenados de menor a mayor gravedad.",
+      "r": "Neuroapraxia, axonotmesis y neurotmesis.",
+      "k": [
+        [
+          "neuroapraxi"
+        ],
+        [
+          "axonotmesi"
+        ],
+        [
+          "neurotmesi"
+        ]
+      ],
+      "e": "Seddon clasificó las lesiones nerviosas en tres tipos según la estructura dañada. En la neuroapraxia se lesionan las vainas de mielina sin daño del axón, y la recuperación es rápida, en semanas. En la axonotmesis degeneran los axones y la mielina, pero las estructuras conjuntivas del nervio permanecen intactas, de modo que el nervio regenera sin cirugía a 1 mm al día. En la neurotmesis hay una interrupción anatómica completa, y sin cirugía no se recupera la función. Ordenarlas de menor a mayor gravedad permite anticipar el pronóstico y la necesidad de reparación quirúrgica. Sunderland subdividió después la axonotmesis en tres grados, del II al IV, y equiparó la neurotmesis a su grado V. Se considera acertada la respuesta que recoja los tres tipos, neuroapraxia, axonotmesis y neurotmesis, en ese orden.",
+      "max": 24,
+      "p": 22
+    },
+    {
+      "q": "La tabla de Sunderland que muestra la clase incluye el signo de Tinel. Explique, en un máximo de veinte palabras, cómo se comporta ese signo en los grados I a V.",
+      "r": "Ausente en el grado I; presente y progresa distalmente en II-III; presente pero no progresa en IV-V.",
+      "k": [
+        [
+          "ausent"
+        ],
+        [
+          "progresa distalment"
+        ],
+        [
+          "no progres"
+        ]
+      ],
+      "e": "La tabla de Sunderland de la clase relaciona los cambios histopatológicos de cada grado con el signo de Tinel, que es la sensación de hormigueo al percutir sobre el trayecto del nervio en regeneración. En el grado I, la neuroapraxia, no hay daño axonal y el signo está ausente. En los grados II y III el signo está presente y progresa distalmente, porque los axones regeneran por un endoneuro o un perineuro que todavía guían su crecimiento. En los grados IV y V, con interrupción del perineuro o de todo el nervio, el signo está presente pero no progresa, porque la regeneración queda bloqueada por la fibrosis o por la sección. Por eso un Tinel que avanza es un signo favorable. Se considera acertada la respuesta que recoja la ausencia en el grado I, la progresión distal en los grados intermedios y la falta de progresión en IV y V.",
+      "max": 24,
+      "p": 27
+    },
+    {
+      "q": "En la parálisis facial periférica el fallo del nervio facial afecta a toda una hemicara. Cite, en un máximo de veinte palabras, tres manifestaciones clínicas que la clase atribuye a esta parálisis.",
+      "r": "Imposibilidad para levantar la ceja, cerrar el ojo y sonreír, con alteraciones del habla.",
+      "k": [
+        [
+          "ceja"
+        ],
+        [
+          "cerrar el oj"
+        ],
+        [
+          "sonreir"
+        ]
+      ],
+      "e": "La clase define la parálisis facial como la pérdida total o parcial del movimiento muscular voluntario en un lado de la cara por un fallo del nervio facial. En la parálisis periférica la lesión asienta en el propio nervio y afecta a toda la hemicara, de modo que el paciente no puede levantar la ceja, cerrar el ojo ni sonreír, y presenta alteraciones del habla. La distinción clave es con la parálisis central, producida por una lesión cerebral, que solo afecta a la mitad inferior de la cara y respeta el cierre del ojo y la elevación de la ceja. La parálisis periférica es relativamente frecuente y suele tener buen pronóstico con tratamiento conservador, aunque puede dejar una paresia o una parálisis completa. Se considera acertada la respuesta que recoja la imposibilidad de levantar la ceja, cerrar el ojo y sonreír.",
+      "max": 24,
+      "p": 48
+    }
+  ],
+  "largas": [
+    {
+      "q": "Varón de 28 años con una herida por cristal en el antebrazo y pérdida de fuerza y sensibilidad en el territorio de un nervio periférico. Exponga, en un máximo de 350 palabras, cómo se clasifican y evolucionan las lesiones nerviosas: envolturas conectivas del nervio, clasificación de Seddon y su relación con la de Sunderland, degeneración walleriana y regeneración, pronóstico de cada tipo, plazo para operar una sección completa y técnicas de reparación.",
+      "guia": "Escribe primero tu respuesta (máximo 350 palabras) y después compárala con la respuesta modelo y la rúbrica.",
+      "modelo": "Todo nervio periférico está formado por fibras motoras, sensitivas y simpáticas agrupadas en fascículos. El epineuro, de tejido areolar laxo, agrupa y protege los grupos fasciculares; el perineuro rodea cada fascículo, y el endoneuro, tejido conjuntivo laxo, rodea cada fibra mielínica o amielínica. El grado de lesión depende de cuántas de estas capas se interrumpen. Seddon distinguió tres tipos. En la neuroapraxia se lesionan las vainas de mielina sin daño del axón: hay una interrupción funcional de la conducción que se recupera en semanas. En la axonotmesis degeneran la mielina y los axones, pero las estructuras conjuntivas permanecen intactas y el nervio conserva su continuidad, de modo que regenera de forma espontánea. En la neurotmesis hay una interrupción anatómica completa y sin cirugía no se recupera la función. Sunderland describió seis grados y dividió la axonotmesis de Seddon en tres. El grado II, con lesión del axón, tiene pronóstico favorable y su recuperación depende de la longitud que haya que regenerar. El grado III interrumpe además el endoneuro y puede recuperarse de forma incompleta por fibrosis interfascicular y degeneración retrógrada. El grado IV afecta también al perineuro, con mayor fibrosis interfascicular, y su recuperación es muy pobre. El grado V corresponde a la neurotmesis. Cuando se lesiona el axón se produce la degeneración walleriana, que es la destrucción del axón y de su mielina tras una lesión en el axón o en el soma. Después, el axón regenera desde el punto de lesión hacia el órgano diana a 1 mm al día, lo que permite estimar el tiempo de recuperación. Si la regeneración es descontrolada se forma un neuroma, en continuidad si la sección fue parcial o en el muñón proximal si fue completa. Una sección completa, como la que cabe esperar por una herida de cristal, debe operarse antes de 12-18 meses, porque después desaparecen los receptores de la placa neuromuscular. La reparación se hace con sutura epineural o fascicular sin tensión; si hay defecto entre los cabos, con injerto nervioso; y, si la lesión es irreparable, con transposiciones tendinosas paliativas.",
+      "rubrica": [
+        {
+          "c": "Describe las envolturas del nervio: epineuro, perineuro alrededor del fascículo y endoneuro alrededor de cada fibra",
+          "p": 1.7
+        },
+        {
+          "c": "Expone los tres tipos de Seddon con la estructura dañada en cada uno",
+          "p": 1.7
+        },
+        {
+          "c": "Relaciona Seddon con Sunderland: la axonotmesis se divide en los grados II a IV, con su pronóstico",
+          "p": 1.7
+        },
+        {
+          "c": "Explica la degeneración walleriana y la regeneración a 1 mm al día",
+          "p": 1.7
+        },
+        {
+          "c": "Fija el plazo para reparar la neurotmesis, antes de 12-18 meses, por la pérdida de los receptores de la placa neuromuscular",
+          "p": 1.7
+        },
+        {
+          "c": "Enumera las técnicas de reparación: sutura epineural o fascicular, injertos y, si es irreparable, transposiciones",
+          "p": 1.5
+        }
+      ],
+      "p": 24
+    }
+  ]
+}

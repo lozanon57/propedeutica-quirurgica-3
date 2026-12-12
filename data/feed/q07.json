@@ -1,0 +1,275 @@
+{
+  "id": "q07",
+  "emoji": "🪡",
+  "bio": "Hilos, agujas, puntos y drenajes. Qué sutura elegir, cuándo quitarla y por qué la sutura ideal no existe.",
+  "historias": [
+    {
+      "titulo": "La sutura ideal no existe",
+      "texto": "Estéril, no alergénica, fácil de manejar, con mínima reacción tisular y que aguante lo necesario. Como ningún hilo lo reúne todo, hay una gran variedad de productos.",
+      "fuente": { "pagina": 7 }
+    },
+    {
+      "titulo": "El calibre se cuenta en ceros",
+      "texto": "El sistema USP es el más usado y expresa el diámetro del hilo en número de ceros. El calibre métrico europeo lo da en décimas de milímetro.",
+      "fuente": { "pagina": 12 }
+    },
+    {
+      "titulo": "Menos memoria, mejor manejo",
+      "texto": "La memoria es la tendencia del hilo a volver a la forma que tenía en el envase. A mayor memoria, peor se maneja.",
+      "fuente": { "pagina": 14 }
+    },
+    {
+      "titulo": "La aguja que casi no se enhebra",
+      "texto": "Las agujas ensambladas, o atraumáticas, llevan el hilo fusionado. Son las más usadas: menos preparación, menos trauma y una aguja nueva con cada hilo.",
+      "fuente": { "pagina": 29 }
+    },
+    {
+      "titulo": "Plazo para quitar los puntos",
+      "dato": "7-10 días",
+      "texto": "Puntos y grapas se retiran a los 7-10 días; las suturas de retención, a los 14-21. Dejarlos más tiempo aumenta la infección y la cicatriz.",
+      "fuente": { "pagina": 42 }
+    },
+    {
+      "titulo": "Un drenaje para vigilar",
+      "texto": "Los drenajes profilácticos se dejan tras grandes despegamientos, como la pared abdominal o la mama, o para vigilar cuello, páncreas, vía biliar y anastomosis.",
+      "fuente": { "pagina": 81 }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "comparacion",
+      "titulo": "Monofilamento o multifilamento",
+      "slides": [
+        {
+          "titulo": "Una hebra o varias",
+          "tabla": {
+            "cols": ["", "Monofilamento", "Multifilamento"],
+            "filas": [
+              ["Hebras", "Una sola", "Dos o más (torcido, trenzado)"],
+              ["Capilaridad", "Menor", "Mayor"],
+              ["Precio", "Más caro", "Más barato"],
+              ["Uso típico", "Cara, mano, vasos, contaminadas", "Todo lo demás"]
+            ]
+          }
+        },
+        {
+          "titulo": "Por qué importa la capilaridad",
+          "texto": "El líquido que viaja por el hilo puede arrastrar bacterias. Por eso en el tejido potencialmente contaminado se prefiere el monofilamento."
+        }
+      ],
+      "pie": "Orden de capilaridad que hay que saberse: multifilamento > monofilamento > acero. #suturas #capilaridad",
+      "fuente": { "pagina": 40 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Absorbible no quiere decir que se absorba igual",
+      "slides": [
+        {
+          "titulo": "Dos mecanismos",
+          "texto": "Las absorbibles **naturales** se degradan por vía enzimática, más agresiva con el tejido vecino. Las **sintéticas**, por hidrólisis."
+        },
+        {
+          "titulo": "Dos tiempos distintos",
+          "items": [
+            "Periodo de resistencia útil: lo que mantiene unidos los bordes",
+            "Periodo de absorción: lo que tarda en desaparecer del todo"
+          ]
+        },
+        {
+          "texto": "El primero es el que cuenta para la herida. Un hilo puede seguir presente cuando ya no sujeta nada."
+        }
+      ],
+      "pie": "Confundir el periodo de resistencia útil con el de absorción es un error típico al elegir la sutura. #suturas #absorbibles",
+      "fuente": { "pagina": 25 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Triangular, cónica o tapercut",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["Punta", "Qué hace", "Dónde"],
+            "filas": [
+              ["Triangular", "Corta con sus bordes", "Tejidos resistentes, piel"],
+              ["Cónica", "Separa fibras sin cortar", "Intestino, vía biliar, vasos"],
+              ["Tapercut", "Combina punta triangular y cónica", "Tejidos de alta resistencia"]
+            ]
+          }
+        },
+        {
+          "titulo": "El matiz de la triangular",
+          "texto": "La de corte **reverso** lleva el tercer borde en la convexidad: es más resistente y tiene menos riesgo de cortar el tejido que la convencional."
+        }
+      ],
+      "pie": "Regla rápida: tejido que se desgarra fácil, aguja que separa; tejido duro como la piel, aguja que corta. #agujas",
+      "fuente": { "pagina": 33 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Cuatro principios antes de dar el primer punto",
+      "slides": [
+        {
+          "items": [
+            "Evitar la tensión: cicatriza mejor y se infecta menos",
+            "Evertir los bordes de la herida",
+            "Cerrar por planos",
+            "Elegir bien el tipo de sutura y cuánto tiempo se deja"
+          ]
+        },
+        {
+          "titulo": "Y el calibre",
+          "texto": "La fuerza de tensión de la sutura no debe superar la del tejido. Se elige el calibre más pequeño que mantenga la reparación."
+        }
+      ],
+      "pie": "Un hilo más grueso de lo necesario no sujeta mejor: añade cuerpo extraño y reacción tisular. #tecnicaquirurgica",
+      "fuente": { "pagina": 38 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Qué hilo según el tejido",
+      "slides": [
+        {
+          "titulo": "Cicatriza rápido",
+          "texto": "Estómago, colon y vejiga: sutura absorbible. En mucosa, de absorción rápida."
+        },
+        {
+          "titulo": "Cicatriza lento",
+          "texto": "Fascia y tendones: irreabsorbible o absorbible lenta, porque tienen que aguantar tensión mucho tiempo."
+        },
+        {
+          "titulo": "Casos especiales",
+          "items": [
+            "Orina o bilis: absorción rápida",
+            "Tejido contaminado: monofilamento",
+            "Zona donde se puede retirar: irreabsorbible"
+          ]
+        }
+      ],
+      "pie": "En vía urinaria y biliar, un hilo que tarda en desaparecer puede servir de núcleo para cálculos; por eso se prefiere el de absorción rápida. #suturas",
+      "fuente": { "pagina": 41 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Puntos sueltos o sutura continua",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["", "Discontinua", "Continua"],
+            "filas": [
+              ["Isquemia de bordes", "Poca", "Mayor si es entrelazada"],
+              ["Rapidez", "Más lenta", "Rápida"],
+              ["Retirada", "Puntos sueltos, por sesiones", "Toda de una vez"],
+              ["Si hay infección", "Se quitan los necesarios", "Contraindicada"]
+            ]
+          }
+        },
+        {
+          "titulo": "La ventaja de la continua",
+          "texto": "Impermeabiliza mejor y, en su variante intradérmica, deja el mejor resultado estético."
+        }
+      ],
+      "pie": "Si sospechas infección, puntos sueltos: puedes abrir solo los necesarios para drenar sin perder toda la sutura. #suturas",
+      "fuente": { "pagina": 59 }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "Por qué se entierra el nudo",
+      "slides": [
+        {
+          "texto": "En el punto simple con nudo invertido se empieza por el borde de salida, de abajo arriba. Así los dos cabos quedan del mismo lado y el nudo acaba en profundidad."
+        },
+        {
+          "titulo": "Para qué sirve",
+          "items": [
+            "Aproximar planos profundos y subcutáneo",
+            "Cerrar espacios muertos",
+            "Quitar tensión a la piel"
+          ]
+        }
+      ],
+      "pie": "Se hace con material reabsorbible y cortando el nudo a ras: nadie va a ir a buscarlo después. #puntos",
+      "fuente": { "pagina": 48 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Drenajes: tipos y lo que puede salir mal",
+      "slides": [
+        {
+          "titulo": "Abiertos y cerrados",
+          "items": [
+            "Abiertos: no se ocluyen, más riesgo de infección, no cuantifican",
+            "Cerrados: mínimo riesgo de infección, a succión",
+            "Aspirativos: abdomen séptico y pleura",
+            "Percutáneos: colecciones guiadas por eco o TC"
+          ]
+        },
+        {
+          "titulo": "Complicaciones",
+          "items": [
+            "Mal funcionamiento o pérdida",
+            "Infección y hemorragia",
+            "Decúbito",
+            "Eventración, evisceración o imposibilidad de extraerlo"
+          ]
+        }
+      ],
+      "pie": "El drenaje cerrado es una ventana al interior: lo que sale por él cuenta lo que pasa dentro. #drenajes",
+      "fuente": { "pagina": 82 }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "caso",
+      "gancho": "Una herida en la cara de una chica de 20 años.",
+      "escenas": [
+        "Corte limpio en la mejilla tras una caída en bici.",
+        "Le preocupa mucho la cicatriz.",
+        "Tienes delante varios hilos y te toca elegir."
+      ],
+      "pregunta": "¿Qué opción da mejor resultado estético?",
+      "opciones": ["Multifilamento grueso con puntos sueltos", "Monofilamento fino, intradérmico si se puede", "Grapas de piel"],
+      "c": 1,
+      "explicacion": "Para la estética: monofilamento del menor calibre y técnica intradérmica siempre que sea posible, que evita atravesar la epidermis. Puede ayudar una cinta estéril para la piel.",
+      "fuente": { "pagina": 41 }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "Más tiempo con los puntos, mejor cicatriz. ¿Seguro?",
+      "escenas": [
+        "Herida suturada en el antebrazo hace 10 días.",
+        "El paciente pide dejarse los puntos otra semana por si acaso."
+      ],
+      "pregunta": "¿Qué pasa si se dejan más de lo debido?",
+      "opciones": ["Cicatriz más fina", "Más riesgo de infección y peor cicatriz", "No cambia nada"],
+      "c": 1,
+      "explicacion": "Los puntos y grapas se retiran a los 7-10 días. Mantenerlos en exceso aumenta el riesgo de infección y la cicatriz, sobre todo pasados los 14 días.",
+      "fuente": { "pagina": 42 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Toca suturar una anastomosis intestinal.",
+      "escenas": [
+        "El residente coge una aguja triangular, como la de piel.",
+        "El adjunto le para la mano."
+      ],
+      "pregunta": "¿Qué punta de aguja es la adecuada?",
+      "opciones": ["Triangular convencional", "Cónica o ahusada", "Espátula"],
+      "c": 1,
+      "explicacion": "El tracto gastrointestinal es un tejido poco resistente cuyas fibras se separan con facilidad. La aguja cónica las separa en vez de cortarlas. La triangular queda para la piel y la espátula, para oftalmología.",
+      "fuente": { "pagina": 34 }
+    },
+    {
+      "tipo": "mito",
+      "gancho": "La sutura continua vale para cualquier herida.",
+      "escenas": [
+        "Herida sucia en la pierna, con riesgo claro de infección.",
+        "Alguien propone una continua porque es más rápida."
+      ],
+      "pregunta": "¿Es buena idea?",
+      "opciones": ["Sí, impermeabiliza mejor", "No, está contraindicada si se sospecha infección", "Sí, si es entrelazada"],
+      "c": 1,
+      "explicacion": "La continua dificulta el drenaje de la herida y no permite retirar puntos por partes: está contraindicada ante sospecha de infección. Los puntos sueltos permiten abrir solo los necesarios.",
+      "fuente": { "pagina": 59 }
+    }
+  ]
+}

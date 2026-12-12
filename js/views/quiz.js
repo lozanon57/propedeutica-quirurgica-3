@@ -113,10 +113,10 @@ export function renderTest(items, { persist = true, color = "var(--accent)", onR
 
 /* ---------------- Respuesta corta ---------------- */
 
-export function checkShort(answer, groups) {
+export function checkShort(answer, groups, maxWords = 12) {
   const a = norm(answer);
   const n = words(answer);
-  if (!a || n > 12) return false;
+  if (!a || n > maxWords) return false;
   const padded = ` ${a} `;
   const hit = (kw) => {
     const k = norm(kw);
@@ -128,14 +128,14 @@ export function checkShort(answer, groups) {
 export function renderShort(cls) {
   const saved = store.get(cls.id, "cortas");
   const html = `
-    <p class="muted">Responde con <b>3 a 7 palabras</b>. La corrección busca los conceptos clave, no la frase exacta; si crees que tu respuesta es válida, puedes darla por buena.</p>
+    <p class="muted">Responde con <b>${cls.lite ? "un máximo de 20 palabras" : "3 a 7 palabras"}</b>, como en el examen. La corrección busca los conceptos clave, no la frase exacta; si crees que tu respuesta es válida, puedes darla por buena.</p>
     ${cls.cortas
       .map(
         (q, i) => `
       <div class="card short-item" data-i="${i}">
         <div class="short-q"><span class="mono muted">${String(i + 1).padStart(2, "0")} · </span>${rich(q.q)}</div>
         <form class="row" data-form>
-          <input class="field" style="flex:1;min-width:200px" name="a" autocomplete="off" placeholder="Tu respuesta (3-7 palabras)" value="${esc(saved[i]?.ans ?? "")}">
+          <input class="field" style="flex:1;min-width:200px" name="a" autocomplete="off" placeholder="Tu respuesta (${cls.lite ? "máx. 20" : "3-7"} palabras)" value="${esc(saved[i]?.ans ?? "")}">
           <button class="btn primary">Comprobar</button>
         </form>
         <div data-fb>${saved[i] ? feedback(q, saved[i]) : ""}</div>
@@ -152,8 +152,8 @@ export function renderShort(cls) {
         const ans = e.target.a.value.trim();
         const n = words(ans);
         if (n < 1) return toast("Escribe una respuesta");
-        if (n > 7) toast("Más de 7 palabras: intenta concretar");
-        const rec = { ans, ok: checkShort(ans, q.k), manual: false };
+        if (n > (q.max ? q.max - 4 : 7)) toast(`Más de ${q.max ? q.max - 4 : 7} palabras: intenta concretar`);
+        const rec = { ans, ok: checkShort(ans, q.k, q.max), manual: false };
         store.set(cls.id, "cortas", i, rec);
         card.querySelector("[data-fb]").innerHTML = feedback(q, rec);
       });

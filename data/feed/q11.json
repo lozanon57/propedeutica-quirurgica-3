@@ -1,0 +1,273 @@
+{
+  "id": "q11",
+  "emoji": "📉",
+  "bio": "Hipotensión más afectación celular. Qué pasa en la microcirculación, por qué la acidosis empeora todo y cuándo el shock ya no responde.",
+  "historias": [
+    {
+      "titulo": "De dónde viene la palabra",
+      "texto": "Le Dran describió la sacudida que acompañaba a las heridas de guerra. Su traductor inglés la interpretó como shock, y así se quedó.",
+      "fuente": { "pagina": 15 }
+    },
+    {
+      "titulo": "La definición que hay que saber",
+      "texto": "Fracaso circulatorio periférico agudo por una discrepancia entre continente y contenido vascular, con hipotensión y déficit de irrigación tisular.",
+      "fuente": { "pagina": 18 }
+    },
+    {
+      "titulo": "Hipotensión, en cifras",
+      "dato": "< 90 mmHg",
+      "texto": "Presión sistólica menor de 90 mmHg en un normotenso, o una caída de más de 40 mmHg en un hipertenso.",
+      "fuente": { "pagina": 20 }
+    },
+    {
+      "titulo": "Casi todos los capilares descansan",
+      "dato": "10-15 %",
+      "texto": "En condiciones normales solo un 10-15 % de los capilares está perfundido a la vez. Se van turnando en rotación continua.",
+      "fuente": { "pagina": 28 }
+    },
+    {
+      "titulo": "Las venas guardan la sangre",
+      "dato": "70 %",
+      "texto": "Las venas de capacidad contienen casi el 70 % de la sangre periférica. El área esplácnica funciona como un reservorio dinámico.",
+      "fuente": { "pagina": 27 }
+    },
+    {
+      "titulo": "Sangrar dentro de tus vasos",
+      "texto": "En la fase paralítica el lecho capilar puede pasar de unos 5 a 30 litros de capacidad. Mall lo resumió: el enfermo muere desangrado en sus propios vasos.",
+      "fuente": { "pagina": 46 }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "error",
+      "titulo": "Confundir hipotensión con shock",
+      "slides": [
+        {
+          "titulo": "La fórmula",
+          "texto": "**Shock = hipotensión + afectación celular.** La hipotensión sola solo indica insuficiencia cardiovascular."
+        },
+        {
+          "titulo": "Hipotensión sin shock",
+          "items": [
+            "Falla la bomba un momento: síncope vagal",
+            "Falla la distribución: lesión medular o anafilaxis"
+          ]
+        },
+        {
+          "titulo": "Cuándo ya es shock",
+          "texto": "Cuando aparece insuficiencia funcional de algún órgano o sistema, como oliguria o acidosis láctica."
+        }
+      ],
+      "pie": "En el examen, busca el signo de sufrimiento celular. Si no lo hay, es hipotensión, no shock. #shock #definicion",
+      "fuente": { "pagina": 21 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Bomba, tubos y fluido",
+      "slides": [
+        {
+          "texto": "El sistema cardiovascular tiene tres componentes interdependientes: corazón, vasos y sangre. Si uno falla, los otros dos compensan para recuperar la presión."
+        },
+        {
+          "titulo": "Ejemplo",
+          "texto": "Si el paciente sangra, baja el fluido. Los vasos se contraen y el corazón se acelera."
+        },
+        {
+          "titulo": "El gasto normal",
+          "texto": "Volumen sistólico de 70-80 ml por una frecuencia de 65-75 lpm: unos 5 l/min en un adulto de 70 kg en reposo."
+        }
+      ],
+      "pie": "Los tipos de shock salen de aquí: falla la bomba, falla el contenido o se agranda el continente. #hemodinamica",
+      "fuente": { "pagina": 19 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Lo que hace la descarga simpática",
+      "slides": [
+        {
+          "items": [
+            "Vasoconstricción en piel, intestino y riñones",
+            "Vasodilatación en músculo esquelético y coronarias",
+            "Más frecuencia y contractilidad cardiacas",
+            "Respiración más rápida y profunda",
+            "Dilatación pupilar"
+          ]
+        },
+        {
+          "titulo": "Quién la dispara",
+          "texto": "Los barorreceptores del cayado aórtico y la carótida común, cuando cae la presión arterial."
+        }
+      ],
+      "pie": "Desvía la sangre de órganos que pueden esperar hacia los que no pueden. #shock #simpatico",
+      "fuente": { "pagina": 36 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "La respuesta hormonal retiene volumen",
+      "slides": [
+        {
+          "items": [
+            "ACTH y cortisol: sensibilizan la arteriola a las catecolaminas",
+            "ADH: vasoconstricción renal y retención de agua",
+            "Renina-angiotensina-aldosterona: retiene sodio y agua, elimina potasio"
+          ]
+        },
+        {
+          "titulo": "Cómo se nota",
+          "texto": "Menos orina y más concentrada. El volumen circulante aumenta."
+        }
+      ],
+      "pie": "Una orina escasa y concentrada en un paciente hipotenso es la firma de la respuesta hormonal al shock. #shock #diuresis",
+      "fuente": { "pagina": 37 }
+    },
+    {
+      "tipo": "numero",
+      "titulo": "2 frente a 36 moles de ATP",
+      "slides": [
+        {
+          "texto": "Sin oxígeno, cada mol de glucosa da solo 2 moles de ATP en lugar de 36, y se genera ácido láctico. La célula no puede mantener sus funciones ATP-dependientes."
+        },
+        {
+          "titulo": "Lo que sigue",
+          "items": [
+            "Acidosis metabólica hiperlactacidémica",
+            "Taquipnea y alcalosis respiratoria compensadora",
+            "Hipoxemia y alcalosis afectan a la conciencia"
+          ]
+        }
+      ],
+      "pie": "El lactato es el marcador de que la perfusión ya no alcanza a la célula. #acidosis #lactato",
+      "fuente": { "pagina": 38 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "La acidosis lo empeora todo",
+      "slides": [
+        {
+          "titulo": "Corazón y vasos",
+          "items": [
+            "Peor contractilidad",
+            "Menos respuesta a las catecolaminas",
+            "Hipotensión y arritmias ventriculares más fáciles"
+          ]
+        },
+        {
+          "titulo": "Metabolismo y cerebro",
+          "items": [
+            "Resistencia a la insulina y menos ATP",
+            "Hiperpotasemia: sube 0,6 mEq/L por cada 0,10 que baja el pH",
+            "Obnubilación y coma"
+          ]
+        }
+      ],
+      "pie": "Por eso el shock se retroalimenta: la hipoperfusión produce acidosis y la acidosis empeora la perfusión. #acidosis #shock",
+      "fuente": { "pagina": 39 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Microcirculación: de la autotransfusión a la parálisis",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["", "Fase de vasoconstricción", "Fase paralítica"],
+            "filas": [
+              ["Esfínteres precapilares", "Cerrados", "Abiertos, no responden"],
+              ["Presión capilar", "Cae a 0", "Estasis en el capilar"],
+              ["Líquido", "Del intersticio al vaso", "Del vaso al intersticio"],
+              ["Linfa", "Menos", "Más, cargada de tóxicos"]
+            ]
+          }
+        },
+        {
+          "titulo": "Por qué falla el esfínter",
+          "items": [
+            "Acidosis local por ácido láctico",
+            "Falta de ATP en el propio esfínter",
+            "Endorfinas que bloquean las catecolaminas",
+            "Alteración de las prostaglandinas"
+          ]
+        }
+      ],
+      "pie": "En la fase paralítica reponer volumen deja de funcionar: el lecho esplácnico se lo traga. Detrás vienen la CID y el fallo de órganos lejanos. #microcirculacion",
+      "fuente": { "pagina": 44 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Tres tipos de shock, tres fallos",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["Tipo", "Qué falla", "Clave"],
+            "filas": [
+              ["Cardiogénico", "La bomba", "Índice cardiaco < 1,8, PCP > 18"],
+              ["Hipovolémico", "La precarga", "Hemodilución en 3-6 h si sangra"],
+              ["Séptico", "La distribución", "Mal uso del oxígeno en la mitocondria"]
+            ]
+          }
+        },
+        {
+          "titulo": "El círculo del cardiogénico",
+          "texto": "Las resistencias suben para compensar, aumenta la poscarga, cae aún más el gasto y la perfusión coronaria. Además, edema agudo de pulmón e hipoxia."
+        }
+      ],
+      "pie": "Si la pérdida no es de hematíes, como en vómitos o quemaduras, el hipovolémico da hemoconcentración, no hemodilución. #tiposdeshock",
+      "fuente": { "pagina": 49 }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "caso",
+      "gancho": "Herida por arma blanca y 2.000 ml de Ringer sin respuesta.",
+      "escenas": [
+        "Varón de 30 años apuñalado en el flanco derecho. Inconsciente.",
+        "Sigue hipotenso y taquicárdico pese a 2.000 ml de cristaloides.",
+        "La ecografía FAST muestra abundante líquido libre abdominal."
+      ],
+      "pregunta": "¿Qué toca ahora?",
+      "opciones": ["Seguir con cristaloides y repetir la ecografía", "Quirófano urgente", "TC abdominal con contraste"],
+      "c": 1,
+      "explicacion": "Inestable pese a la reposición y con hemoperitoneo en la FAST: el shock tiene un foco quirúrgico. Se traslada urgente al quirófano.",
+      "fuente": { "pagina": 10 }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "Se desmaya al sacarle sangre. ¿Está en shock?",
+      "escenas": [
+        "Estudiante sano que pierde el conocimiento en una extracción.",
+        "Presión baja durante un par de minutos.",
+        "Se recupera tumbado, sin secuelas."
+      ],
+      "pregunta": "¿Qué ha tenido?",
+      "opciones": ["Shock cardiogénico", "Hipotensión sin shock", "Shock hipovolémico"],
+      "c": 1,
+      "explicacion": "El síncope vagal es hipotensión sin daño celular significativo. Para hablar de shock hace falta afectación de órganos, como oliguria o acidosis láctica.",
+      "fuente": { "pagina": 21 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Hematocrito normal recién llegado. ¿Tranquilos?",
+      "escenas": [
+        "Paciente con una hemorragia aguda importante hace una hora.",
+        "El hematocrito de urgencias sale casi normal."
+      ],
+      "pregunta": "¿Por qué no ha bajado todavía?",
+      "opciones": ["Porque no ha sangrado tanto", "La hemodilución tarda de 3 a 6 horas", "Por un error de laboratorio"],
+      "c": 1,
+      "explicacion": "Al principio se pierde sangre completa. El líquido intersticial pasa al vaso y diluye los hematíes en 3-6 horas; hasta entonces el hematocrito puede engañar.",
+      "fuente": { "pagina": 50 }
+    },
+    {
+      "tipo": "mito",
+      "gancho": "En shock, más volumen siempre arregla la presión.",
+      "escenas": [
+        "Shock evolucionado, horas de hipoperfusión.",
+        "Cada bolo de suero apenas mueve la presión."
+      ],
+      "pregunta": "¿Por qué ya no responde?",
+      "opciones": ["Vasodilatación paralítica con un lecho capilar enorme", "Porque el suero está frío", "Por exceso de catecolaminas en el esfínter"],
+      "c": 0,
+      "explicacion": "En la fase paralítica los esfínteres precapilares dejan de responder a las catecolaminas y el lecho capilar puede llegar a 30 litros. La reposición fracasa, sobre todo por el territorio esplácnico.",
+      "fuente": { "pagina": 46 }
+    }
+  ]
+}

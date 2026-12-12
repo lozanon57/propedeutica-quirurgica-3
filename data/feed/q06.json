@@ -1,0 +1,278 @@
+{
+  "id": "q06",
+  "emoji": "🔪",
+  "bio": "Dónde y cómo cortar, cómo parar el sangrado, tres formas de desbridar, cuándo no suturar, profilaxis antitetánica, colgajos y terapia de vacío.",
+  "historias": [
+    {
+      "titulo": "Larga y bien orientada",
+      "texto": "Mejor una incisión larga bien orientada que una pequeña mal diseñada. Se traza siguiendo las líneas de mínima tensión de Langer.",
+      "fuente": { "pagina": 3 }
+    },
+    {
+      "titulo": "Dos trucos para encontrar las líneas",
+      "texto": "Pellizcar la piel en varias direcciones y pedir al paciente que gesticule. Las líneas de Langer coinciden con las de expresión facial.",
+      "fuente": { "pagina": 4 }
+    },
+    {
+      "titulo": "Dónde se abren las cicatrices",
+      "texto": "Las zonas propensas a cicatrices dehiscentes son el abdomen y la piel sobre las articulaciones, como la rodilla.",
+      "fuente": { "pagina": 14 }
+    },
+    {
+      "titulo": "La inmunoglobulina, pronto",
+      "texto": "La inmunoglobulina antitetánica neutraliza la tetanospasmina libre. Si el cuadro ya está instaurado, su acción terapéutica es discutible.",
+      "fuente": { "pagina": 30 }
+    },
+    {
+      "titulo": "Protección inmediata pero corta",
+      "dato": "4 semanas",
+      "texto": "Es la duración máxima de la protección que da la inmunoglobulina antitetánica. Se pone en un lugar separado de la vacuna.",
+      "fuente": { "pagina": 34 }
+    },
+    {
+      "titulo": "Colgajo no es injerto",
+      "texto": "El colgajo se moviliza para cubrir un defecto y mantiene su pedículo vascular con el lecho original. El injerto no lo conserva.",
+      "fuente": { "pagina": 38 }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "numero",
+      "titulo": "La escisión fusiforme en tres números",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["Parámetro", "Valor"],
+            "filas": [
+              ["Longitud", "El triple del ancho"],
+              ["Ángulo de los extremos", "30º como mínimo"],
+              ["Margen", "2 mm como mínimo"]
+            ]
+          }
+        },
+        {
+          "titulo": "Para qué sirve",
+          "texto": "Es la más usada. Obtiene piel sana alrededor de la lesión y permite cerrar sin tensión. También vale en urgencias para la maniobra de Friedrich."
+        }
+      ],
+      "pie": "Se pinta antes de cortar. Para lesiones sospechosas, margen de 2 mm. #incisiones",
+      "fuente": { "pagina": 9 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Fusiforme o tangencial",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["", "Fusiforme", "Tangencial"],
+            "filas": [
+              ["Qué es", "Huso con piel sana alrededor", "Afeitado de la lesión"],
+              ["Para qué", "Lesiones dermatológicas, sospechosas", "Pediculadas que no ofrecen dudas"],
+              ["Cierre", "Primario, sin tensión", "Segunda intención"]
+            ]
+          }
+        }
+      ],
+      "pie": "Si la lesión ofrece alguna duda, no se afeita: se extirpa en huso con margen. #incisiones",
+      "fuente": { "pagina": 6 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Cómo se controla una hemorragia local",
+      "slides": [
+        {
+          "titulo": "Primero",
+          "items": [
+            "Presión directa",
+            "Elevación del miembro",
+            "Presión arterial proximal",
+            "Hemostasia local"
+          ]
+        },
+        {
+          "titulo": "En el campo",
+          "items": [
+            "Evacuar cualquier hematoma",
+            "Electrocoagulación, ligaduras o suturas",
+            "Nitrato de plata",
+            "Selladores de fibrina y hemostáticos absorbibles"
+          ]
+        }
+      ],
+      "pie": "Arterial: roja y pulsátil. Venosa: continua y más oscura. Capilar: en sábana. #hemostasia",
+      "fuente": { "pagina": 16 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Tres formas de desbridar",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["Tipo", "Cómo actúa", "Detalle"],
+            "filas": [
+              ["Enzimático", "Colagenasa, estreptoquinasa", "Respeta el tejido sano; macera bordes"],
+              ["Autolítico", "Enzimas y fagocitos propios", "Cualquier apósito de cura húmeda"],
+              ["Quirúrgico", "Bisturí, tijeras, curetas", "Quita esfacelo, necrosis y escaras"]
+            ]
+          }
+        },
+        {
+          "titulo": "Objetivo común",
+          "texto": "Eliminar el tejido desvitalizado y los desechos del lecho para dar a la herida condiciones óptimas de cicatrización."
+        }
+      ],
+      "pie": "El enzimático puede usarse solo o junto a un desbridamiento cortante parcial. #desbridamiento",
+      "fuente": { "pagina": 18 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Cuándo dejar la herida abierta",
+      "slides": [
+        {
+          "titulo": "Segunda intención",
+          "items": [
+            "Heridas muy contaminadas: asta de toro, infecciones",
+            "Retraso en el tratamiento",
+            "Trayectos muy irregulares",
+            "Mordeduras humanas y de animales, con antibiótico"
+          ]
+        },
+        {
+          "texto": "La herida se deja con los bordes separados para que se cierre desde dentro. El proceso es lento."
+        }
+      ],
+      "pie": "Y no se sutura de primera intención si hay cuerpos extraños como virutas o tierra, atrición grave o sospecha de contaminación importante. #intenciones",
+      "fuente": { "pagina": 24 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Tres preguntas antes de la antitetánica",
+      "slides": [
+        {
+          "items": [
+            "¿La herida tiene riesgo tetanígeno?",
+            "¿Cuántas dosis de vacuna ha recibido?",
+            "¿Cuánto tiempo ha pasado desde la última?"
+          ]
+        },
+        {
+          "titulo": "Y no olvides",
+          "texto": "La limpieza exhaustiva, el desbridamiento y la retirada del tejido necrótico también previenen el tétanos."
+        }
+      ],
+      "pie": "Con esas tres respuestas se decide vacuna, inmunoglobulina o ambas. #tetanos",
+      "fuente": { "pagina": 30 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Qué heridas son tetanígenas",
+      "slides": [
+        {
+          "items": [
+            "Mucho tejido desvitalizado, también en quemaduras",
+            "Punzantes, sobre todo con tierra o estiércol, o con cuerpo extraño",
+            "Úlceras crónicas, fracturas con herida, mordeduras y congelación",
+            "Cirugía con riesgo de contaminación o que se retrasa más de 6 h",
+            "Pacientes con sepsis sistémica"
+          ]
+        }
+      ],
+      "pie": "Una herida limpia es cualquiera que no esté en esta lista; no precisa inmunoglobulina. #tetanos",
+      "fuente": { "pagina": 32 }
+    },
+    {
+      "tipo": "numero",
+      "titulo": "250 o 500 UI de inmunoglobulina",
+      "slides": [
+        {
+          "titulo": "Dosis habitual",
+          "texto": "**250 UI** intramuscular en dosis única."
+        },
+        {
+          "titulo": "Se sube a 500 UI si",
+          "items": [
+            "Han pasado más de 24 horas",
+            "Pesa más de 90 kg",
+            "Herida de alto riesgo de contaminación",
+            "Quemaduras, fracturas o heridas infectadas"
+          ]
+        }
+      ],
+      "pie": "En inmunodeprimidos, VIH incluido, y usuarios de drogas por vía parenteral, herida tetanígena es igual a inmunoglobulina, sea cual sea su vacunación. #tetanos",
+      "fuente": { "pagina": 34 }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "La terapia de vacío, en cuatro ideas",
+      "slides": [
+        {
+          "items": [
+            "Aplica presión negativa sobre la herida",
+            "Reduce el edema y la carga bacteriana",
+            "Promueve el tejido de granulación",
+            "Exige gestión continua y cambios de apósito"
+          ]
+        },
+        {
+          "texto": "Es eficaz en heridas complejas o infectadas: acorta el tiempo de curación y mejora los resultados."
+        }
+      ],
+      "pie": "Se conoce como VAC y se usa también sobre la herida quirúrgica para reducir el riesgo de infección. #terapiadevacio",
+      "fuente": { "pagina": 50 }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "caso",
+      "gancho": "Mordedura de perro en el antebrazo.",
+      "escenas": [
+        "Varón de 19 años. Le muerde un perro en el antebrazo derecho.",
+        "Herida anfractuosa. Vacunación antitetánica completa."
+      ],
+      "pregunta": "¿Cómo se maneja la herida según la clase?",
+      "opciones": ["Sutura primaria sin antibiótico", "Segunda intención con antibiótico", "Sutura primaria y alta"],
+      "c": 1,
+      "explicacion": "Las mordeduras humanas y de animales se dejan cicatrizar por segunda intención con tratamiento antibiótico. La presunción de contaminación importante contraindica la sutura primaria.",
+      "fuente": { "pagina": 24 }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "Un nevus dudoso. ¿Lo afeitamos?",
+      "escenas": [
+        "Lesión pigmentada de bordes irregulares en la espalda.",
+        "Alguien propone una escisión tangencial para no dejar cicatriz."
+      ],
+      "pregunta": "¿Qué escisión corresponde?",
+      "opciones": ["Tangencial, por estética", "Fusiforme con margen de al menos 2 mm", "Incisión simple sin margen"],
+      "c": 1,
+      "explicacion": "El afeitado se reserva para lesiones pediculadas que no ofrecen dudas. Ante una lesión sospechosa, escisión fusiforme con margen mínimo de 2 mm y longitud el triple del ancho.",
+      "fuente": { "pagina": 8 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Una púa con tierra, 30 horas y 95 kg.",
+      "escenas": [
+        "Jardinero de 95 kg que se clava una púa con tierra en el pie.",
+        "Consulta a las 30 horas. Hay que ponerle inmunoglobulina antitetánica."
+      ],
+      "pregunta": "¿Qué dosis?",
+      "opciones": ["125 UI", "250 UI", "500 UI"],
+      "c": 2,
+      "explicacion": "La dosis habitual es 250 UI intramuscular, pero se sube a 500 UI si han pasado más de 24 horas, si pesa más de 90 kg o si la herida tiene alto riesgo de contaminación.",
+      "fuente": { "pagina": 34 }
+    },
+    {
+      "tipo": "mito",
+      "gancho": "Desbridar siempre es meter el bisturí.",
+      "escenas": [
+        "Úlcera con tejido desvitalizado en un paciente frágil.",
+        "Se plantea cubrirla con un apósito de cura húmeda."
+      ],
+      "pregunta": "¿Qué tipo de desbridamiento consigue ese apósito?",
+      "opciones": ["Autolítico", "Enzimático", "Quirúrgico"],
+      "c": 0,
+      "explicacion": "Cualquier apósito que mantenga cura húmeda produce desbridamiento autolítico: los fagocitos y enzimas propios licuan y separan el tejido desvitalizado.",
+      "fuente": { "pagina": 19 }
+    }
+  ]
+}

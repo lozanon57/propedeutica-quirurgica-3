@@ -1,0 +1,386 @@
+{
+  "id": "q34",
+  "lite": true,
+  "n": 34,
+  "tema": "Tema 34",
+  "titulo": "Bloque quirúrgico y periodo perioperatorio",
+  "subtitulo": "Lista de verificación, anestesia, asepsia, hoja quirúrgica, dolor postoperatorio y URPA",
+  "bloque": "proceso",
+  "bloquesTemario": [
+    "Proceso quirúrgico y seguridad del paciente"
+  ],
+  "fuente": "Bloque quirúrgico.pdf",
+  "glosario": [],
+  "test": [
+    {
+      "q": "El listado de verificación quirúrgica de la Organización Mundial de la Salud se aplica en todos los quirófanos del bloque. Según la clase, ¿cuál es su objetivo declarado?",
+      "o": [
+        "Acortar el tiempo quirúrgico medio de cada intervención",
+        "Reducir en un tercio las muertes y complicaciones operatorias",
+        "Registrar la actividad del bloque para la memoria anual del servicio",
+        "Garantizar la esterilidad del instrumental antes de la incisión"
+      ],
+      "c": 1,
+      "e": [
+        "La lista no persigue la eficiencia del tiempo operatorio, sino la seguridad del paciente.",
+        "La clase enuncia literalmente ese objetivo para el listado de verificación quirúrgica. El listado de verificación quirúrgica de la OMS busca reducir en un tercio las muertes y complicaciones operatorias.",
+        "La lista es una herramienta de seguridad clínica, no un instrumento de registro de actividad.",
+        "La confirmación de la esterilidad es uno de los puntos de la lista, no su objetivo global."
+      ],
+      "p": 15
+    },
+    {
+      "q": "Antes de la inducción anestésica de una colecistectomía, la enfermera circulante va a iniciar el listado de verificación. Según la clase, ¿quiénes intervienen en el checklist quirúrgico?",
+      "o": [
+        "El paciente, la enfermera instrumentista, el anestesiólogo y el cirujano",
+        "Únicamente el cirujano y el anestesiólogo, como responsables del acto",
+        "El cirujano, el anestesiólogo y el celador de quirófano",
+        "La enfermera instrumentista y el anestesiólogo, sin presencia del cirujano"
+      ],
+      "c": 0,
+      "e": [
+        "Son los cuatro participantes que recoge la clase para el checklist quirúrgico. En el checklist quirúrgico participan el paciente, la enfermera instrumentista, el anestesiólogo y el cirujano.",
+        "Deja fuera al paciente y a la enfermera instrumentista, que la clase incluye expresamente.",
+        "El celador no figura entre los participantes que enumera la clase.",
+        "El cirujano participa en la verificación, sobre todo antes de la incisión cutánea."
+      ],
+      "p": 16
+    },
+    {
+      "q": "La anestesia general se define como una reducción reversible de las funciones del sistema nervioso central inducida farmacológicamente. ¿Cuáles son sus tres componentes según la clase?",
+      "o": [
+        "Inducción, mantenimiento y recuperación",
+        "Hipnosis, monitorización y ventilación mecánica",
+        "Hipnosis, relajación muscular y capnografía",
+        "Hipnosis, analgesia y relajación muscular"
+      ],
+      "c": 3,
+      "e": [
+        "Son las tres fases de la anestesia general, no sus componentes.",
+        "La monitorización y la ventilación son medios de soporte, no componentes de la anestesia.",
+        "La capnografía es un parámetro de monitorización, el CO2 exhalado, no un componente.",
+        "Son los tres componentes de la anestesia general que enumera la clase. Componentes de la anestesia general: hipnosis, analgesia y relajación muscular. Fases: inducción, mantenimiento y recuperación."
+      ],
+      "p": 22
+    },
+    {
+      "q": "Durante una intervención bajo anestesia general se vigilan de forma continua varios parámetros. ¿Cuál de los siguientes conjuntos corresponde a la monitorización básica que enumera la clase?",
+      "o": [
+        "Electrocardiograma, presión venosa central, diuresis horaria y temperatura",
+        "Electrocardiograma, tensión arterial, pulsioximetría, capnografía y temperatura",
+        "Tensión arterial, pulsioximetría, gasometría arterial seriada y diuresis",
+        "Pulsioximetría, capnografía y frecuencia respiratoria como únicos parámetros"
+      ],
+      "c": 1,
+      "e": [
+        "La presión venosa central y la diuresis horaria no figuran en la monitorización básica de la clase.",
+        "Son los cinco parámetros que la clase enumera en la monitorización de la anestesia general. Monitorización en anestesia general: ECG, tensión arterial, pulsioximetría (oxigenación), capnografía (CO2 exhalado) y temperatura.",
+        "La gasometría seriada y la diuresis no aparecen entre los parámetros básicos de la diapositiva.",
+        "Omite el electrocardiograma, la tensión arterial y la temperatura, que la clase incluye."
+      ],
+      "p": 24
+    },
+    {
+      "q": "Al terminar una gastrectomía, el anestesiólogo valora la extubación. El paciente respira de forma espontánea, abre los ojos cuando se le llama y está hemodinámicamente estable. ¿Qué criterio falta por comprobar según la clase?",
+      "o": [
+        "Que haya recuperado por completo la analgesia postoperatoria",
+        "Que la capnografía muestre un CO2 exhalado por debajo del valor basal",
+        "Que el paciente se encuentre ya en la unidad de recuperación postanestésica",
+        "Que haya recuperado los reflejos de laringe y faringe"
+      ],
+      "c": 3,
+      "e": [
+        "En la recuperación interesa precisamente que la analgesia persista, no que desaparezca.",
+        "La clase no incluye un umbral de capnografía entre los criterios de extubación.",
+        "La extubación se realiza en quirófano, antes del traslado a la URPA.",
+        "Junto a la respiración espontánea, el contacto adecuado y la estabilidad hemodinámica, la clase exige la recuperación de los reflejos laríngeos y faríngeos. Criterios de extubación: respiración espontánea, reflejos de laringe y faringe recuperados, contacto adecuado y estabilidad hemodinámica."
+      ],
+      "p": 54
+    },
+    {
+      "q": "Al final de una intervención bajo anestesia general, el paciente cumple ya los criterios de extubación y el anestesiólogo se dispone a retirar el tubo endotraqueal. ¿En qué orden describe la clase los pasos de este procedimiento?",
+      "o": [
+        "Deshinchar el balón, retirar el tubo, aspirar secreciones y comprobar el contacto",
+        "Dar oxígeno con mascarilla, aspirar las secreciones y después retirar el tubo",
+        "Aspirar secreciones, deshinchar el balón y retirar el tubo, oxígeno y comprobar",
+        "Comprobar la respiración, retirar el tubo, aspirar secreciones y deshinchar el balón"
+      ],
+      "c": 2,
+      "e": [
+        "Aspirar después de retirar el tubo expone al paciente a aspirar las secreciones acumuladas.",
+        "La oxigenación con mascarilla se aplica una vez retirado el tubo, no antes de aspirar.",
+        "Reproduce la secuencia exacta de la clase. Extubación: aspirar secreciones, deshinchar el balón y retirar el tubo, oxígeno con mascarilla y comprobar respiración y contacto.",
+        "Desordena por completo la secuencia e invierte la retirada y el deshinchado del balón."
+      ],
+      "p": 55
+    },
+    {
+      "q": "A una paciente que va a someterse a una cesárea se le propone una anestesia intradural. Dentro de la clasificación de la anestesia regional que presenta la clase, ¿dónde se encuadra esta técnica?",
+      "o": [
+        "Es una técnica neuroaxial, junto con la epidural",
+        "Es una técnica troncular, por bloquear un tronco nervioso",
+        "Es una modalidad de anestesia local con sedación",
+        "Es una técnica mixta entre la local y la troncular"
+      ],
+      "c": 0,
+      "e": [
+        "La clase sitúa la epidural y la intradural como las dos modalidades de anestesia neuroaxial. Anestesia regional: neuroaxial (epidural e intradural) y troncular, como el bloqueo de los nervios digitales.",
+        "La troncular bloquea troncos nerviosos periféricos, como en el bloqueo de los nervios digitales.",
+        "La anestesia local se limita a infiltrar la zona de la intervención, sin bloqueo neuroaxial.",
+        "La clase no contempla esa categoría dentro de la anestesia regional."
+      ],
+      "p": 35
+    },
+    {
+      "q": "Respecto a los anestésicos locales y a la forma de minimizar el dolor de la punción, ¿cuál de las siguientes afirmaciones es correcta según la clase?",
+      "o": [
+        "La lidocaína y la bupivacaína son ésteres, como la cocaína",
+        "La procaína es una amida y la mepivacaína un éster",
+        "Añadir bicarbonato aumenta el dolor de la infiltración, por lo que se evita",
+        "Mepivacaína, bupivacaína y lidocaína son amidas; aguja fina y bicarbonato alivian"
+      ],
+      "c": 3,
+      "e": [
+        "La lidocaína y la bupivacaína son amidas; los ésteres son la cocaína y la procaína.",
+        "Invierte ambos grupos: la procaína es un éster y la mepivacaína una amida.",
+        "El bicarbonato se emplea precisamente para minimizar el dolor de la infiltración.",
+        "Reproduce la clasificación y las dos medidas que recoge la clase. Anestésicos locales: ésteres (cocaína, procaína) y amidas (mepivacaína, bupivacaína, lidocaína); aguja fina y bicarbonato reducen el dolor de la punción."
+      ],
+      "p": 40
+    },
+    {
+      "q": "Un paciente va a ser intervenido de una hernia inguinal y presenta abundante vello en la zona. Según la preparación del campo quirúrgico que describe la clase, ¿cómo debe procederse antes de colocar los campos estériles?",
+      "o": [
+        "Rasurar con cuchilla la noche anterior y lavar con alcohol de 70 grados",
+        "Rasurar siempre con maquinilla eléctrica y lavar con clorhexidina",
+        "No eliminar el vello en ningún caso y lavar con povidona yodada",
+        "Rasurar con maquinilla eléctrica y colocar los campos sin antiséptico previo"
+      ],
+      "c": 1,
+      "e": [
+        "El rasurado con cuchilla la víspera y el alcohol no son la pauta que recoge la clase.",
+        "La clase indica el rasurado con maquinillas eléctricas y el lavado con clorhexidina como antiséptico. Preparación del campo: rasurado siempre con maquinilla eléctrica, lavado con clorhexidina y colocación de campos y sábanas estériles.",
+        "La clase sí contempla la eliminación del vello y señala la clorhexidina como antiséptico.",
+        "Omite el paso de lavado con antisépticos, que la clase sitúa antes de los campos."
+      ],
+      "p": 48
+    },
+    {
+      "q": "En la fase de inducción de la anestesia general se administra un fármaco hipnótico por vía intravenosa. ¿Qué fármacos cita la clase como hipnóticos de inducción?",
+      "o": [
+        "Mepivacaína y bupivacaína",
+        "Lidocaína y procaína",
+        "Propofol y tiopental",
+        "Propofol y clorhexidina"
+      ],
+      "c": 2,
+      "e": [
+        "Son anestésicos locales del grupo de las amidas, no hipnóticos intravenosos.",
+        "Corresponden a los anestésicos locales, amida y éster respectivamente.",
+        "Son los dos hipnóticos de inducción que menciona la clase. La inducción de la anestesia general se realiza con hipnóticos intravenosos: propofol o tiopental.",
+        "Mezcla un hipnótico con un antiséptico, de modo que no puede ser la pareja correcta."
+      ],
+      "p": 26
+    },
+    {
+      "q": "Al terminar una intervención el cirujano redacta la hoja quirúrgica. Según el esquema de ocho apartados que presenta la clase, ¿cuál de los siguientes conjuntos corresponde íntegramente a ese esquema?",
+      "o": [
+        "Posición, acceso, hallazgos, técnica, monitorización, drenajes, cierre y analgesia",
+        "Anestesia, acceso, hallazgos, técnica, drenajes, contaje de compresas, cierre y dieta",
+        "Posición, acceso, hallazgos, técnica, drenajes, contaje, cierre y muestra a estudio",
+        "Posición, hallazgos, técnica, contaje de compresas, cierre, drenajes, sondas y alta"
+      ],
+      "c": 2,
+      "e": [
+        "Sustituye el contaje de compresas y las muestras por elementos que no figuran en el esquema.",
+        "Incluye la anestesia y la dieta, ajenas al esquema de ocho apartados de la clase.",
+        "Son los ocho apartados que enumera la clase. La hoja quirúrgica recoge posición, acceso, hallazgos, técnica, drenajes, contaje de compresas, cierre y muestra enviada a anatomía patológica.",
+        "Sustituye el acceso y las muestras por las sondas y el alta, que no forman parte del esquema."
+      ],
+      "p": 56
+    },
+    {
+      "q": "Se programa una resección anterior de recto que requiere acceso simultáneo abdominal y perineal, con el paciente en decúbito supino y las piernas elevadas y separadas en perneras. ¿Qué posición quirúrgica es y qué puntos de apoyo señala la clase?",
+      "o": [
+        "Litotomía, con apoyo en sacro, isquion, calcáneos, escápulas y occipucio",
+        "Decúbito supino, con apoyo exclusivo en occipucio, escápulas y sacro",
+        "Posición de navaja o Jack Knife, con apoyo en rodillas y tórax",
+        "Decúbito lateral, con apoyo en trocánter mayor y hombro"
+      ],
+      "c": 0,
+      "e": [
+        "La diapositiva de litotomía marca esos puntos de apoyo, incluido el nervio cubital a la altura del olécranon. Litotomía: decúbito supino con piernas en perneras; vigilar sacro, tuberosidades isquiáticas, calcáneos, escápulas, occipucio y nervio cubital.",
+        "El decúbito supino no incluye la elevación de las piernas en perneras que describe el caso.",
+        "La posición de navaja se realiza en decúbito prono, incompatible con el acceso abdominal descrito.",
+        "No corresponde a la posición descrita ni figura asociada a este tipo de acceso en la clase."
+      ],
+      "p": 58
+    },
+    {
+      "q": "En la planta de hospitalización se revisa el tratamiento del dolor de un paciente operado de una laparotomía. ¿Cuál de las siguientes afirmaciones sobre el dolor postoperatorio recoge la clase?",
+      "o": [
+        "El dolor postoperatorio es útil porque avisa de las complicaciones",
+        "Conviene esperar a que el paciente lo refiera para no sobremedicarlo",
+        "La respuesta a los analgésicos es homogénea entre pacientes",
+        "Limita la movilidad y la respiración; se trata antes de que aparezca"
+      ],
+      "c": 3,
+      "e": [
+        "La clase afirma de forma expresa que el dolor postoperatorio no es útil.",
+        "La clase recomienda justo lo contrario: administrar los analgésicos antes de que aparezca el dolor.",
+        "La clase destaca que existe una gran variabilidad individual.",
+        "La clase subraya esa repercusión funcional y la pauta analgésica anticipada. El dolor postoperatorio no es útil, limita movilidad y respiración y tiene gran variabilidad individual: es preferible analgesia antes de que aparezca."
+      ],
+      "p": 66
+    },
+    {
+      "q": "Tras una colecistectomía, el paciente pasa a la unidad de recuperación postanestésica. La familia pregunta cuánto tiempo estará allí y qué se le hará. ¿Qué responde la clase?",
+      "o": [
+        "Permanecerá entre 6 y 12 horas, con los mismos medios que en la planta",
+        "Permanecerá un mínimo de 24 horas por protocolo de seguridad",
+        "Permanecerá entre 1 y 3 horas, con las mismas atenciones que en quirófano",
+        "Permanecerá hasta el día siguiente, cuando se reinicie la dieta oral"
+      ],
+      "c": 2,
+      "e": [
+        "Ni el tiempo ni el nivel de atención se corresponden con lo que indica la clase.",
+        "La clase no fija una estancia mínima de 24 horas en la URPA.",
+        "La clase señala esa estancia habitual y que el paciente dispone de las mismas atenciones que en quirófano. En la URPA el paciente tiene las mismas atenciones que en quirófano y permanece entre 1 y 3 horas, hasta recuperar todas sus funciones.",
+        "El reinicio de la dieta forma parte del tratamiento posterior en la planta de hospitalización."
+      ],
+      "p": 69
+    },
+    {
+      "q": "La clase diferencia el equipo que utiliza todo el personal que entra en el quirófano del equipo estéril propiamente dicho. ¿Qué elementos integran el equipo estéril?",
+      "o": [
+        "Pijama, gorro y calzas o calzado exclusivo",
+        "Bata y guantes",
+        "Mascarilla y gafas de protección",
+        "Gorro, mascarilla y bata"
+      ],
+      "c": 1,
+      "e": [
+        "Corresponde al equipo general del personal de quirófano, no al equipo estéril.",
+        "La clase define el equipo estéril como bata y guantes, frente al pijama, gorro, calzas, mascarilla y gafas del equipo general. Equipo del personal de quirófano: pijama, gorro, calzas o calzado exclusivo, mascarilla y gafas. Equipo estéril: bata y guantes.",
+        "Forman parte del equipo del personal de quirófano, destinado a la protección de barrera.",
+        "Mezcla dos elementos del equipo general con uno del estéril."
+      ],
+      "p": 44
+    }
+  ],
+  "cortas": [
+    {
+      "q": "Antes de describir cada técnica anestésica, la clase enumera los tipos de anestesia que pueden emplearse en una intervención. Cítelos en un máximo de veinte palabras.",
+      "r": "General, regional o locorregional, y local con o sin sedación.",
+      "k": [
+        [
+          "general"
+        ],
+        [
+          "regional"
+        ],
+        [
+          "local"
+        ]
+      ],
+      "e": "La clase parte de un objetivo común a toda anestesia, que la cirugía resulte indolora y confortable, y lo alcanza con tres tipos de técnica. La anestesia general produce una reducción reversible de las funciones del sistema nervioso central con abolición completa de la percepción. La anestesia locorregional bloquea un territorio y se divide a su vez en neuroaxial, que comprende la epidural y la intradural, y troncular. La anestesia local se limita a infiltrar la zona de la intervención y puede acompañarse o no de sedación. El error habitual es enumerar las subdivisiones de la regional, como la epidural o la intradural, como si fueran tipos independientes, o confundir los tipos con las fases de la anestesia general. Se considera acertada la respuesta que recoja la anestesia general, la locorregional y la local con o sin sedación.",
+      "max": 24,
+      "p": 19
+    },
+    {
+      "q": "La anestesia general se desarrolla en una secuencia temporal que la clase distingue de sus componentes farmacológicos. Enumere, en un máximo de veinte palabras, las fases de la anestesia general.",
+      "r": "Inducción, mantenimiento y recuperación.",
+      "k": [
+        [
+          "induccion"
+        ],
+        [
+          "mantenimient"
+        ],
+        [
+          "recuperacion"
+        ]
+      ],
+      "e": "La clase separa dos cosas que el alumno suele mezclar: los componentes de la anestesia general, que son la hipnosis, la analgesia y la relajación muscular, y sus fases, que describen el orden en el tiempo. La primera fase es la inducción, en la que se administran hipnóticos intravenosos como el propofol o el tiopental y se asegura la vía aérea. Sigue el mantenimiento, durante el cual se conserva el plano anestésico mientras dura la intervención, con monitorización continua del electrocardiograma, la tensión arterial, la pulsioximetría, la capnografía y la temperatura. La última es la recuperación, en la que el paciente recupera la hipnosis, la relajación muscular y la actividad refleja mientras persiste la analgesia. Se considera acertada la respuesta que recoja la inducción, el mantenimiento y la recuperación.",
+      "max": 24,
+      "p": 23
+    },
+    {
+      "q": "Tras una hemicolectomía, el paciente ingresa en la unidad de recuperación postanestésica (URPA). Enumere, en un máximo de veinte palabras, los objetivos de esta unidad según la clase.",
+      "r": "Mantener la homeostasis (la diapositiva escribe «hemostasis»), tratar el dolor y prevenir, detectar y tratar precozmente las complicaciones.",
+      "k": [
+        [
+          "mantener"
+        ],
+        [
+          "dolor"
+        ],
+        [
+          "complicacione"
+        ]
+      ],
+      "e": "La URPA es el destino inmediato del paciente tras la intervención y funciona como una prolongación del quirófano: el paciente dispone allí de las mismas atenciones que en el quirófano y permanece hasta recuperar todas sus funciones, habitualmente entre una y tres horas. La clase le asigna tres objetivos. El primero aparece en la diapositiva como «mantener la hemostasis», una errata por homeostasis: mantener estables las funciones vitales del paciente mientras se recupera de la anestesia. El segundo es tratar el dolor, que no es útil y limita la movilidad y la respiración. El tercero es prevenir, detectar y tratar precozmente algunas complicaciones del postoperatorio inmediato. El error típico es confundir estos objetivos con el tratamiento posterior en la planta, que incluye fluidos, dieta, actividad física o fisioterapia. Se considera acertada la respuesta que recoja el mantenimiento de la homeostasis (o «hemostasis», como figura en la diapositiva), el dolor y las complicaciones.",
+      "max": 24,
+      "p": 68
+    },
+    {
+      "q": "Al terminar una intervención bajo anestesia general, el anestesiólogo vigila el despertar del paciente. Según la clase, ¿qué debe recuperar el paciente y qué efecto interesa que persista? Responda en un máximo de veinte palabras.",
+      "r": "Recuperar la hipnosis, la relajación muscular y la actividad refleja, con persistencia de la analgesia.",
+      "k": [
+        [
+          "hipnosi"
+        ],
+        [
+          "relajacion"
+        ],
+        [
+          "reflej"
+        ],
+        [
+          "analgesi"
+        ]
+      ],
+      "e": "La recuperación es la última fase de la anestesia general y consiste en revertir de forma ordenada sus componentes. El paciente debe salir de la hipnosis, recuperar el tono muscular tras la relajación y recuperar la actividad refleja, en particular los reflejos de laringe y faringe, que protegen la vía aérea y son uno de los criterios de extubación. En cambio, de los tres componentes, la analgesia es el único que interesa que persista, porque el dolor postoperatorio no es útil y es preferible tratarlo antes de que aparezca. El error típico es afirmar que el paciente debe recuperar todos los componentes por igual, incluida la percepción del dolor. Se considera acertada la respuesta que recoja la recuperación de la hipnosis, la relajación muscular y la actividad refleja con persistencia de la analgesia.",
+      "max": 24,
+      "p": 53
+    }
+  ],
+  "largas": [
+    {
+      "q": "Varón de 58 años programado para una hemicolectomía derecha bajo anestesia general. Exponga, en un máximo de 350 palabras, su recorrido por el bloque quirúrgico: el listado de verificación (objetivo y participantes), la anestesia general (definición, componentes, fases, fármacos de inducción y monitorización), la preparación del campo, los criterios y el procedimiento de extubación y la estancia en la unidad de recuperación postanestésica.",
+      "guia": "Escribe primero tu respuesta (máximo 350 palabras) y después compárala con la respuesta modelo y la rúbrica.",
+      "modelo": "Antes de la inducción se aplica el listado de verificación quirúrgica, cuyo objetivo es reducir en un tercio las muertes y complicaciones operatorias; en él participan el paciente, la enfermera instrumentista, el anestesiólogo y el cirujano. La anestesia general es una reducción reversible de las funciones del sistema nervioso central inducida farmacológicamente, con abolición completa de la percepción de todos los sentidos, para poder llevar a cabo la intervención. Tiene tres componentes, hipnosis, analgesia y relajación muscular, y tres fases, inducción, mantenimiento y recuperación. La inducción se realiza con hipnóticos intravenosos como el propofol o el tiopental, y la vía aérea se asegura con intubación endotraqueal. Durante toda la intervención se monitorizan el ECG, la tensión arterial, la oxigenación tisular mediante pulsioximetría, el CO2 exhalado mediante capnografía y la temperatura. El campo quirúrgico se prepara rasurando siempre con maquinilla eléctrica, lavando la piel con un antiséptico como la clorhexidina y colocando campos y sábanas estériles; el equipo estéril del personal lo forman la bata y los guantes. Al terminar, el paciente debe recuperar la hipnosis, la relajación muscular y la actividad refleja, mientras persiste la analgesia. Para extubarlo deben cumplirse cuatro criterios: respiración espontánea, recuperación de los reflejos de laringe y faringe, capacidad de contacto adecuada, como abrir los ojos, y estabilidad hemodinámica. El procedimiento consiste en la aspiración de secreciones orofaríngeas y traqueobronquiales, deshinchar el balón y retirar el tubo, administrar oxígeno con mascarilla y comprobar la respiración y el contacto con el paciente. Después pasa a la unidad de recuperación postanestésica, cuyo objetivo es mantener la homeostasis, tratar el dolor y prevenir, detectar y tratar precozmente las complicaciones. Allí dispone de las mismas atenciones que en quirófano y permanece hasta recuperar todas sus funciones, habitualmente entre 1 y 3 horas. Ya en la planta, la analgesia debe administrarse antes de que aparezca el dolor, porque el dolor postoperatorio no es útil y limita la movilidad y la respiración.",
+      "rubrica": [
+        {
+          "c": "Expone el objetivo del listado de verificación y sus cuatro participantes",
+          "p": 1.7
+        },
+        {
+          "c": "Define la anestesia general como reducción reversible de las funciones del SNC y enumera sus tres componentes",
+          "p": 1.7
+        },
+        {
+          "c": "Enumera las fases y los hipnóticos de inducción",
+          "p": 0.8
+        },
+        {
+          "c": "Enumera la monitorización básica: ECG, tensión arterial, pulsioximetría, capnografía y temperatura",
+          "p": 1.7
+        },
+        {
+          "c": "Describe la preparación del campo: rasurado con maquinilla eléctrica y antisepsia con clorhexidina",
+          "p": 0.8
+        },
+        {
+          "c": "Enumera los criterios de extubación y el orden del procedimiento",
+          "p": 1.7
+        },
+        {
+          "c": "Describe los objetivos de la URPA y la duración habitual de la estancia",
+          "p": 1.6
+        }
+      ],
+      "p": 54
+    }
+  ]
+}

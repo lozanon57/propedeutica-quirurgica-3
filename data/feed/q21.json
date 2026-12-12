@@ -1,0 +1,304 @@
+{
+  "id": "q21",
+  "emoji": "🫁",
+  "bio": "Las cinco lesiones torácicas que matan ya, dónde sangra el inestable, la pelvis abierta y la cirugía de control de daños.",
+  "historias": [
+    {
+      "titulo": "Uno de cada tres politraumatizados",
+      "dato": "1/3",
+      "texto": "Un tercio de los politraumatizados tiene lesiones torácicas. El trauma torácico causa el 25 % de las muertes por trauma, y más de la mitad ocurren ya en el hospital.",
+      "fuente": { "pagina": 4 }
+    },
+    {
+      "titulo": "El neumotórax a tensión no espera a la placa",
+      "texto": "Es un diagnóstico clínico, no radiológico. Se trata con descompresión inmediata con aguja o dedo y después tubo endotorácico.",
+      "fuente": { "pagina": 6 }
+    },
+    {
+      "titulo": "Muy poca sangre basta",
+      "dato": "15-20 cc",
+      "texto": "En el taponamiento cardíaco, acumular solo 15-20 cc de sangre en el pericardio puede producir hipotensión.",
+      "fuente": { "pagina": 11 }
+    },
+    {
+      "titulo": "Un abdomen normal no descarta nada",
+      "dato": "40 %",
+      "texto": "En el trauma cerrado, hasta un 40 % de los pacientes con hemoperitoneo agudo tiene una exploración abdominal inicial normal. Sospecha alta si hay signo del cinturón.",
+      "fuente": { "pagina": 14 }
+    },
+    {
+      "titulo": "Una pelvis abierta es un depósito",
+      "dato": "> 3 litros",
+      "texto": "La pelvis abierta puede alojar más de 3 litros de sangre. Sangra al retroperitoneo, así que el E-FAST puede ser negativo.",
+      "fuente": { "pagina": 23 }
+    },
+    {
+      "titulo": "Fisiología antes que anatomía",
+      "texto": "La cirugía de control de daños es parte de la resucitación: laparotomía abreviada antes de que se agote la reserva fisiológica, y reparación definitiva más tarde.",
+      "fuente": { "pagina": 27 }
+    },
+    {
+      "titulo": "Más de 1 de cada 10 en UCI",
+      "dato": "> 10 %",
+      "texto": "Más del 10 % de los politraumatizados ingresados en UCI desarrolla síndrome compartimental abdominal. Hay que monitorizar la presión intraabdominal.",
+      "fuente": { "pagina": 34 }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "lista",
+      "titulo": "Las cinco lesiones torácicas que comprometen la vida ya",
+      "slides": [
+        {
+          "items": [
+            "Neumotórax a tensión",
+            "Neumotórax abierto",
+            "Hemotórax masivo",
+            "Tórax inestable o volet costal",
+            "Taponamiento cardíaco"
+          ]
+        },
+        {
+          "titulo": "Por qué en la revisión primaria",
+          "texto": "Todas pueden matar en minutos y casi todas se resuelven con un gesto sencillo a pie de cama: aguja, tubo, apósito o pericardiocentesis."
+        }
+      ],
+      "pie": "Son las que hay que buscar y tratar antes de cualquier prueba de imagen. #traumatorax #atls",
+      "fuente": { "pagina": 5 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Neumotórax a tensión frente a hemotórax masivo",
+      "slides": [
+        {
+          "titulo": "Los dos chocan y los dos quitan murmullo",
+          "tabla": {
+            "cols": ["", "Neumotórax a tensión", "Hemotórax masivo"],
+            "filas": [
+              ["Percusión", "Hiperresonancia, timpanismo", "Mate"],
+              ["Yugulares", "Ingurgitadas", "Pueden estar planas"],
+              ["Qué hay en la pleura", "Aire por mecanismo valvular", "Más de 1500 cc de sangre"],
+              ["Tratamiento", "Descompresión y tubo", "Drenaje 28-32F ± toracotomía"]
+            ]
+          }
+        },
+        {
+          "titulo": "De dónde sale la sangre",
+          "texto": "En el trauma cerrado, de vasos intercostales o de la mamaria interna. En el penetrante, de grandes vasos, corazón o parénquima pulmonar."
+        }
+      ],
+      "pie": "La percusión es la que separa: timpánica en el neumotórax, mate en el hemotórax. #neumotorax #hemotorax",
+      "fuente": { "pagina": 8 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Neumotórax abierto: el apósito que deja salir el aire",
+      "slides": [
+        {
+          "titulo": "Qué es",
+          "texto": "Una herida torácica penetrante de más de 2 cm que no se sella. El aire entra preferentemente por el orificio y el paciente hipoventila y se hipoxemia."
+        },
+        {
+          "titulo": "Qué se hace",
+          "texto": "Cerrar el orificio permitiendo que el aire salga en la espiración. Un cierre completo podría convertirlo en un neumotórax a tensión."
+        }
+      ],
+      "pie": "Lesión evidente a la vista, pero con una regla precisa para cerrarla. #neumotoraxabierto",
+      "fuente": { "pagina": 7 }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "La tríada de Beck",
+      "slides": [
+        {
+          "items": [
+            "Hipotensión",
+            "Tonos cardíacos apagados",
+            "Ingurgitación yugular"
+          ]
+        },
+        {
+          "titulo": "Pero cuesta verla",
+          "texto": "El taponamiento es de difícil diagnóstico clínico; ayuda el ecocardiograma. Piénsalo en el trauma penetrante precordial, la cardiac box. Tratamiento: pericardiocentesis o ventana pericárdica."
+        }
+      ],
+      "pie": "Comparte hipotensión e ingurgitación yugular con el neumotórax a tensión. La diferencia está en el pulmón: aquí ventila. #taponamiento",
+      "fuente": { "pagina": 11 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Volet costal: la pared que se mueve al revés",
+      "slides": [
+        {
+          "texto": "Fracturas costales múltiples en más de un foco dejan un segmento suelto que se mueve de forma paradójica con la respiración. Suele asociar contusión pulmonar."
+        },
+        {
+          "titulo": "Tratamiento",
+          "texto": "Control adecuado del dolor y ventilación con presión positiva."
+        }
+      ],
+      "pie": "El problema no es solo la pared: la contusión pulmonar de debajo es la que empeora el intercambio de gases. #voletcostal",
+      "fuente": { "pagina": 9 }
+    },
+    {
+      "tipo": "numero",
+      "titulo": "E-FAST: ve líquido desde unos 70 cc",
+      "slides": [
+        {
+          "titulo": "Las ventanas",
+          "items": [
+            "Pericardio",
+            "Perihepática",
+            "Periesplénica",
+            "Pelvis",
+            "Receso costofrénico"
+          ]
+        },
+        {
+          "titulo": "Sus límites",
+          "texto": "Busca líquido libre de más de 70 cc. Rinde peor con obesidad o enfisema subcutáneo y no valora el retroperitoneo."
+        }
+      ],
+      "pie": "Junto con la exploración, el mecanismo y la radiografía de tórax y pelvis, sirve para responder en el inestable: ¿dónde está el sangrado? #ecofast",
+      "fuente": { "pagina": 17 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Indicaciones de laparotomía urgente",
+      "slides": [
+        {
+          "items": [
+            "Inestable con líquido libre en E-FAST o peritonismo franco",
+            "Herida penetrante con evisceración",
+            "La mayoría de las heridas por arma de fuego",
+            "TC con lesión digestiva, diafragmática o sólida no apta para manejo no operatorio",
+            "Fallo del manejo no operatorio"
+          ]
+        },
+        {
+          "titulo": "Y en el estable",
+          "texto": "La mayoría de las lesiones leves y moderadas de víscera sólida se tratan sin cirugía, si el centro tiene UCI, banco de sangre, radiología intervencionista y quirófano 24/7."
+        }
+      ],
+      "pie": "El factor que más decide el manejo del trauma abdominal es la estabilidad hemodinámica. #laparotomia #manejonooperatorio",
+      "fuente": { "pagina": 21 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Presión intraabdominal: de la hipertensión al síndrome",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["Concepto", "Definición"],
+            "filas": [
+              ["Hipertensión intraabdominal", "PIA ≥ 12 mmHg sostenida"],
+              ["Síndrome compartimental", "PIA ≥ 20 y/o PPA < 60 + nueva disfunción orgánica"],
+              ["Presión de perfusión abdominal", "PAM − PIA; diana > 60 mmHg"]
+            ]
+          }
+        },
+        {
+          "titulo": "Primario o secundario",
+          "texto": "Primario: lesiones abdominales graves. Secundario: sin lesión abdominal, por fracturas de pelvis, lesiones vasculares extraperitoneales o edema visceral por fluidos y transfusiones."
+        }
+      ],
+      "pie": "La presión de perfusión abdominal orienta mejor que el pH, el déficit de bases, el lactato o la diuresis. #sindromecompartimental #uci",
+      "fuente": { "pagina": 32 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Los cuatro objetivos de la cirugía de control de daños",
+      "slides": [
+        {
+          "items": [
+            "Controlar la hemorragia",
+            "Controlar la contaminación peritoneal",
+            "Restablecer el flujo vascular",
+            "Cierre abdominal temporal"
+          ]
+        },
+        {
+          "titulo": "El precio",
+          "texto": "Mejora los parámetros de resucitación, pero aumenta las complicaciones (abscesos, fístulas, hernias) y hay riesgo de sobreindicarla. No hay ensayos aleatorizados que demuestren más supervivencia."
+        }
+      ],
+      "pie": "Técnicas incompletas a propósito: el único fin de la primera cirugía es restaurar la fisiología. #controldedanos",
+      "fuente": { "pagina": 29 }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "caso",
+      "gancho": "Moto contra quitamiedos. Se ahoga y la tensión cae.",
+      "escenas": [
+        "Motorista de 24 años, muy taquipneico, hipotenso y con las yugulares ingurgitadas.",
+        "Hemitórax derecho que no se mueve, timpánico y sin murmullo vesicular.",
+        "Alguien pide una radiografía de tórax urgente."
+      ],
+      "pregunta": "¿Qué toca primero?",
+      "opciones": [
+        "Radiografía para confirmar",
+        "Descompresión inmediata con aguja o dedo",
+        "Pericardiocentesis",
+        "TC de tórax"
+      ],
+      "c": 1,
+      "explicacion": "Neumotórax a tensión: diagnóstico clínico, no radiológico. Descompresión inmediata y después tubo endotorácico. Esperar a la placa puede costar la vida.",
+      "fuente": { "pagina": 6 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Puñalada paraesternal. Hipotenso y con los pulmones limpios.",
+      "escenas": [
+        "Herida en la región precordial izquierda.",
+        "Hipotensión, yugulares ingurgitadas y tonos cardíacos apagados.",
+        "Murmullo vesicular presente en ambos hemitórax."
+      ],
+      "pregunta": "¿Cuál es la sospecha y su tratamiento?",
+      "opciones": [
+        "Hemotórax masivo: drenaje torácico",
+        "Taponamiento: pericardiocentesis o ventana pericárdica",
+        "Volet costal: ventilación con presión positiva"
+      ],
+      "c": 1,
+      "explicacion": "Tríada de Beck en un trauma penetrante en la cardiac box: taponamiento. Bastan 15-20 cc de sangre para causar hipotensión. El ecocardiograma ayuda a confirmarlo.",
+      "fuente": { "pagina": 11 }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "E-FAST negativo en un inestable. ¿Descartamos sangrado?",
+      "escenas": [
+        "Atropello. Hipotensión y taquicardia que no responden a fluidos.",
+        "Tórax limpio. E-FAST sin líquido libre.",
+        "La pelvis se abre al presionar las crestas ilíacas."
+      ],
+      "pregunta": "¿Qué explica el E-FAST negativo?",
+      "opciones": [
+        "No hay hemorragia: buscar otra causa de shock",
+        "La pelvis sangra al retroperitoneo, que el E-FAST no ve",
+        "El E-FAST es siempre falso negativo en el trauma"
+      ],
+      "c": 1,
+      "explicacion": "La fractura de pelvis sangra al retroperitoneo y el E-FAST no lo valora. Primero cerrar el anillo (cinturón pélvico o fijador externo) y controlar el sangrado (angioembolización o packing).",
+      "fuente": { "pagina": 23 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Día 2 en UCI. Abdomen a tensión y no orina.",
+      "escenas": [
+        "Politraumatizado con fractura de pelvis, muchos litros de fluidos y transfusiones.",
+        "Abdomen distendido, oliguria y cada vez más presión en el respirador.",
+        "La presión intraabdominal medida es de 24 mmHg."
+      ],
+      "pregunta": "¿Qué cuadro es?",
+      "opciones": [
+        "Hipertensión intraabdominal sin repercusión",
+        "Síndrome compartimental abdominal secundario",
+        "Síndrome compartimental abdominal primario"
+      ],
+      "c": 1,
+      "explicacion": "PIA ≥ 20 mmHg con nueva disfunción orgánica es síndrome compartimental. Es secundario porque no hay lesión abdominal grave: lo causan la pelvis y el edema visceral por fluidos.",
+      "fuente": { "pagina": 34 }
+    }
+  ]
+}

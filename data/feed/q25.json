@@ -1,0 +1,290 @@
+{
+  "id": "q25",
+  "emoji": "🤰",
+  "bio": "El niño no es un adulto pequeño, el anciano tiene poca reserva y en la embarazada hay dos pacientes. Y cómo se puntúa la gravedad.",
+  "historias": [
+    {
+      "titulo": "Lo que mata al niño traumatizado",
+      "texto": "La principal causa de parada cardíaca tras un traumatismo en el niño es la hipoxia y el compromiso respiratorio.",
+      "fuente": { "pagina": 3 }
+    },
+    {
+      "titulo": "El niño que llora está ventilando",
+      "texto": "Si está consciente, llora, llama a sus padres o responde con coherencia, tiene vía aérea permeable, ventilación suficiente y perfusión cerebral.",
+      "fuente": { "pagina": 3 }
+    },
+    {
+      "titulo": "Caídas, la gran causa en mayores",
+      "dato": "40 %",
+      "texto": "El 40 % de las muertes por politraumatismo en mayores de 70 años se debe a caídas, seguidas de los atropellos. Traumas menores pueden causar lesiones graves.",
+      "fuente": { "pagina": 6 }
+    },
+    {
+      "titulo": "Uno de cada doce embarazos",
+      "dato": "1/12",
+      "texto": "Un embarazo de cada doce se complica con un traumatismo. Es la primera causa de muerte no obstétrica en la embarazada.",
+      "fuente": { "pagina": 8 }
+    },
+    {
+      "titulo": "Primero la madre",
+      "texto": "La principal causa de muerte fetal es el shock materno. En la reanimación inicial, la prioridad es la madre; después, monitorizar siempre al feto.",
+      "fuente": { "pagina": 8 }
+    },
+    {
+      "titulo": "Lo leve también mata fetos",
+      "dato": "90 %",
+      "texto": "El 90 % de los traumatismos en la embarazada son leves, pero causan el 60-70 % de las muertes fetales por trauma.",
+      "fuente": { "pagina": 10 }
+    },
+    {
+      "titulo": "ISS: trauma grave por encima de 15",
+      "dato": "ISS > 15",
+      "texto": "El Injury Severity Score suma los cuadrados del AIS de las tres regiones más afectadas. Va de 1 a 75 y se correlaciona con la supervivencia.",
+      "fuente": { "pagina": 15 }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "lista",
+      "titulo": "Vía aérea y ventilación: por qué el niño es distinto",
+      "slides": [
+        {
+          "titulo": "Más riesgo de obstrucción",
+          "items": [
+            "Lengua proporcionalmente mayor en menores de 2 años",
+            "Cráneo grande frente a la cara: flexión pasiva del cuello",
+            "Cuerpos extraños"
+          ]
+        },
+        {
+          "titulo": "Tórax elástico",
+          "texto": "Puede haber contusiones pulmonares graves sin fracturas costales. La taquipnea es fisiológica."
+        },
+        {
+          "titulo": "Signos que alertan",
+          "items": [
+            "Agitación y cianosis: hipoxia",
+            "Estupor, hipercapnia y estridor: obstrucción de la vía aérea"
+          ]
+        }
+      ],
+      "pie": "Para abrir la vía aérea: tracción anterior de la mandíbula, Guedel con la concavidad hacia abajo, intubación o punción cricoidea. #traumapediatrico",
+      "fuente": { "pagina": 3 }
+    },
+    {
+      "tipo": "error",
+      "titulo": "Fiarse de la tensión arterial del niño",
+      "slides": [
+        {
+          "texto": "El niño tiene más capacidad de respuesta ante la pérdida de sangre y mantiene las constantes en situación de preshock. La TAS no refleja bien su situación en fases precoces."
+        },
+        {
+          "titulo": "Y no subestimes el cuero cabelludo",
+          "texto": "En niños pequeños, un gran hematoma de partes blandas, como el subgaleal, puede justificar un shock hemorrágico."
+        }
+      ],
+      "pie": "Cuando la tensión cae, el niño ya ha agotado sus mecanismos de compensación. #shock #pediatria",
+      "fuente": { "pagina": 4 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "La C del niño en cuatro claves",
+      "slides": [
+        {
+          "items": [
+            "Acceso venoso difícil: flexura, safena o vía intraósea",
+            "Dosis de fluidos y fármacos por peso, con la cinta de Broselow",
+            "Las lesiones de víscera sólida suelen tratarse sin cirugía",
+            "Importa preservar el bazo"
+          ]
+        },
+        {
+          "titulo": "D y E",
+          "texto": "Glasgow modificado y exploración difícil: lo más fiable son las pupilas y el GCS seriado. Alto riesgo de hipotermia."
+        }
+      ],
+      "pie": "Se siguen los principios del ATLS, adaptados a la anatomía y fisiología infantil. #atls #ninos",
+      "fuente": { "pagina": 4 }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "Cuándo pensar en maltrato",
+      "slides": [
+        {
+          "items": [
+            "Lesiones en distintas fases de evolución",
+            "Múltiples visitas a urgencias",
+            "Lesiones que no cuadran con lo que cuenta la familia"
+          ]
+        },
+        {
+          "titulo": "Qué hacer",
+          "texto": "Siempre hay que descartarlo y, si se sospecha, avisar a los Servicios Sociales."
+        }
+      ],
+      "pie": "El trauma es la principal causa de mortalidad y discapacidad infantil. #maltratoinfantil",
+      "fuente": { "pagina": 2 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "El anciano: poca reserva y fármacos que engañan",
+      "slides": [
+        {
+          "titulo": "Menor reserva",
+          "items": [
+            "Arritmias, fallo cardíaco y mala tolerancia a fluidos rápidos",
+            "Menor capacidad ventilatoria y función renal",
+            "Menos masa ósea, fuerza y respuesta inmune; desnutrición"
+          ]
+        },
+        {
+          "titulo": "Los fármacos",
+          "items": [
+            "Betabloqueantes y antagonistas del calcio: bradicardia, sin vasoconstricción",
+            "Anticoagulantes y antiagregantes: favorecen la hemorragia"
+          ]
+        },
+        {
+          "titulo": "Pronóstico",
+          "texto": "Las fracturas costales y la contusión pulmonar son frecuentes y de mal pronóstico, por fallo respiratorio y neumonía. Las lesiones ortopédicas aisladas, las de mejor pronóstico: fijar y movilizar pronto."
+        }
+      ],
+      "pie": "Un anciano betabloqueado puede sangrar sin taquicardia. Sin ensañamiento terapéutico, pero tampoco edadismo. #geriatria #trauma",
+      "fuente": { "pagina": 6 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Lo que cambia el embarazo en el ABC",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["Cambio", "Consecuencia práctica"],
+            "filas": [
+              ["Diafragma 4 cm más alto", "Drenaje torácico 1-2 espacios más arriba"],
+              ["Compromiso de vía aérea o ventilación", "Intubación precoz"],
+              ["Compresión aortocava desde la semana 20", "Decúbito lateral izquierdo o desplazar útero"],
+              ["Útero que comprime la cava", "Evitar la vía femoral"]
+            ]
+          }
+        },
+        {
+          "titulo": "Constantes que confunden",
+          "texto": "Aumentan la volemia y el gasto cardíaco. La presión arterial baja 5-15 mmHg y la frecuencia sube unos 15 lpm. La PaCO2 normal es de 25-30 mmHg."
+        }
+      ],
+      "pie": "Una frecuencia algo alta y una tensión algo baja pueden ser normales en la gestante. No por eso dejes de buscar sangrado. #embarazo #trauma",
+      "fuente": { "pagina": 9 }
+    },
+    {
+      "tipo": "numero",
+      "titulo": "24 semanas: dos traveses por encima del ombligo",
+      "slides": [
+        {
+          "titulo": "Viabilidad fetal",
+          "texto": "El feto se considera viable desde las 24 semanas: el fondo uterino a 2 traveses de dedo sobre el ombligo. Desde la semana 20, los centímetros de sínfisis a fondo equivalen a las semanas."
+        },
+        {
+          "titulo": "Monitorización",
+          "texto": "Cardiotocografía obligatoria en toda gestante traumatizada, sea cual sea la gravedad, durante 4-24 horas. La muerte fetal no es indicación de cesárea."
+        }
+      ],
+      "pie": "Primero se valora la edad gestacional y la viabilidad, luego la exploración obstétrica, luego el registro. #monitorizacionfetal",
+      "fuente": { "pagina": 10 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Escalas fisiológicas frente a anatómicas",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["", "Fisiológicas", "Anatómicas"],
+            "filas": [
+              ["Ejemplos", "Glasgow, Revised Trauma Score", "AIS, Injury Severity Score"],
+              ["Para qué sirven", "Triaje", "Evaluar resultados y comparar"],
+              ["Se correlacionan con", "Supervivencia", "Pronóstico y supervivencia"]
+            ]
+          }
+        },
+        {
+          "titulo": "El AIS",
+          "texto": "La Abbreviated Injury Scale divide el cuerpo en 6 regiones y gradúa cada lesión de 0 a 6. El ISS se calcula a partir de ella. El Glasgow pierde valor en el paciente intubado o sedado."
+        }
+      ],
+      "pie": "Glasgow: TCE grave por debajo de 9. ISS: trauma grave por encima de 15. #escalasdegravedad #iss",
+      "fuente": { "pagina": 12 }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "caso",
+      "gancho": "Niño de 4 años atropellado. Tensión normal.",
+      "escenas": [
+        "Llega pálido y taquicárdico, con relleno capilar lento.",
+        "La TAS está en rango normal para su edad.",
+        "Un compañero dice que, con esa tensión, no puede estar en shock."
+      ],
+      "pregunta": "¿Tiene razón?",
+      "opciones": [
+        "Sí: la TAS normal descarta el shock",
+        "No: el niño mantiene constantes en preshock",
+        "Sí, salvo que haya fracturas abiertas"
+      ],
+      "c": 1,
+      "explicacion": "El niño tiene más capacidad de compensar la pérdida de sangre y mantiene las constantes en preshock. La TAS no es un buen reflejo de su situación en fases precoces.",
+      "fuente": { "pagina": 4 }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "82 años, cae en casa y tiene 60 lpm. ¿Estable?",
+      "escenas": [
+        "Caída desde su altura. Fracturas costales y dolor abdominal.",
+        "TA 100/60, frecuencia cardíaca 60 lpm.",
+        "Toma betabloqueantes y anticoagulantes."
+      ],
+      "pregunta": "¿Qué debe hacerte desconfiar?",
+      "opciones": [
+        "Nada: sin taquicardia no hay sangrado",
+        "Sus fármacos ocultan la taquicardia y favorecen el sangrado",
+        "Que la caída fue de poca energía"
+      ],
+      "c": 1,
+      "explicacion": "Los betabloqueantes dan bradicardia y anulan la vasoconstricción; los anticoagulantes favorecen la hemorragia. Y en el anciano, traumas menores pueden producir lesiones graves.",
+      "fuente": { "pagina": 6 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Gestante de 32 semanas, hipotensa tras un choque.",
+      "escenas": [
+        "Colisión frontal. Está tumbada boca arriba en la camilla.",
+        "TA 85/50. Mejora al girarla hacia la izquierda.",
+        "El feto tiene latido."
+      ],
+      "pregunta": "¿Cuál es la prioridad?",
+      "opciones": [
+        "Cesárea urgente para salvar al feto",
+        "Reanimar a la madre, en decúbito lateral izquierdo",
+        "Registro cardiotocográfico antes de nada"
+      ],
+      "c": 1,
+      "explicacion": "La principal causa de muerte fetal es el shock materno. Desde la semana 20 el útero comprime la cava en supino: decúbito lateral izquierdo o desplazamiento manual. Después, monitorizar al feto.",
+      "fuente": { "pagina": 8 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Parada cardíaca en una gestante. El útero está sobre el ombligo.",
+      "escenas": [
+        "Politraumatizada en parada. Fondo uterino a 3 traveses sobre el ombligo.",
+        "Se inicia la reanimación cardiopulmonar."
+      ],
+      "pregunta": "¿Qué se plantea y en qué plazo?",
+      "opciones": [
+        "Nada hasta recuperar a la madre",
+        "Cesárea perimortem, idealmente en los primeros 5 minutos",
+        "Cesárea solo si el feto muere"
+      ],
+      "c": 1,
+      "explicacion": "Parada materna con más de 24 semanas: cesárea perimortem. Busca la supervivencia fetal y mejorar el gasto cardíaco materno. La supervivencia fetal sube al 70-100 % en los primeros 5 minutos.",
+      "fuente": { "pagina": 11 }
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+{
+  "id": "q07",
+  "lite": true,
+  "n": 7,
+  "tema": "Tema 7",
+  "titulo": "Técnicas quirúrgicas básicas: suturas y drenajes",
+  "subtitulo": "Materiales de sutura, agujas, elección y retirada de puntos, tipos de punto y drenajes",
+  "bloque": "heridas",
+  "bloquesTemario": [
+    "Heridas, cicatrización y técnica quirúrgica"
+  ],
+  "fuente": "4.- TÉCNICAS QUIRÚRGICAS BÁSICAS 2026-2027.pdf",
+  "glosario": [],
+  "test": [
+    {
+      "q": "Al elegir el hilo para reparar un tejido, la capacidad de ese tejido para soportar tensión predetermina el calibre y la fuerza de tensión de la sutura. ¿Qué regla general recoge la clase?",
+      "o": [
+        "Usar el mayor calibre disponible para evitar roturas",
+        "La fuerza de tensión de la sutura debe superar ampliamente la del tejido",
+        "Usar el calibre más pequeño que mantenga adecuadamente la reparación",
+        "El calibre es indiferente si la sutura es monofilamento"
+      ],
+      "c": 2,
+      "e": [
+        "Un calibre excesivo aumenta el material extraño y la reacción tisular sin mejorar la reparación.",
+        "La clase establece que la fuerza de tensión de la sutura debe ser menor o igual que la del tejido, no superior.",
+        "Se selecciona el calibre más pequeño que mantenga adecuadamente la reparación del tejido herido. Fuerza de tensión de la sutura ≤ la del tejido; elegir el menor calibre que mantenga la reparación.",
+        "El tipo de filamento no anula la regla; el calibre se ajusta a la resistencia del tejido en cualquier sutura."
+      ],
+      "p": 13
+    },
+    {
+      "q": "Al preparar el material para una cirugía, el residente repasa la clasificación de las suturas por su origen, que las divide en naturales (animales, vegetales y minerales) y sintéticas. ¿Cuál de los siguientes materiales es sintético?",
+      "o": [
+        "Catgut cromado",
+        "Poliglactina 910",
+        "Crin de Florencia",
+        "Acero inoxidable"
+      ],
+      "c": 1,
+      "e": [
+        "El catgut procede del intestino de oveja o de bovino; es natural de origen animal.",
+        "La poliglactina 910 (Vicryl) es un polímero sintético reabsorbible. Naturales: animal (catgut, seda), vegetal (lino, algodón) y mineral (acero, plata); el Vicryl es sintético.",
+        "La crin de Florencia es natural de origen animal, como el catgut y la seda.",
+        "El acero se clasifica en la clase como material natural de origen mineral, junto con la plata."
+      ],
+      "p": 27
+    },
+    {
+      "q": "La capilaridad es el paso de líquido a través del hilo de sutura y condiciona complicaciones como fístulas o infecciones de la herida. Según la clase, ¿qué afirmación sobre esta propiedad es correcta?",
+      "o": [
+        "Es mayor en multifilamentos que en monofilamentos y acero",
+        "Es mayor en el acero que en los multifilamentos",
+        "Depende del calibre del hilo y no de su materia prima",
+        "Es igual en los monofilamentos y en los multifilamentos"
+      ],
+      "c": 0,
+      "e": [
+        "La clase la ordena de mayor a menor como multifilamentos, monofilamentos y acero. Capilaridad: multifilamento > monofilamento > acero; si es alta, más sangrado, fístulas e infección.",
+        "Invierte el orden; el acero es el material con menor capilaridad de los tres.",
+        "La clase cita como factores la materia prima del hilo y el líquido ambiente, no el calibre.",
+        "La estructura trenzada o torcida de los multifilamentos los hace más capilares que los monofilamentos."
+      ],
+      "p": 17
+    },
+    {
+      "q": "Al comparar monofilamentos y multifilamentos, la clase recoge ventajas e inconvenientes de cada uno. ¿Cuál de los siguientes es un inconveniente propio de los monofilamentos?",
+      "o": [
+        "Mayor riesgo de infección de la herida quirúrgica",
+        "Mayor lesión de tejidos y peor cicatriz por superficie rugosa",
+        "Mayor capilaridad que el multifilamento",
+        "Alta memoria y menor flexibilidad, con nudo menos seguro"
+      ],
+      "c": 3,
+      "e": [
+        "El mayor riesgo de infección es un inconveniente del multifilamento; el monofilamento lo disminuye.",
+        "La superficie rugosa y la mayor lesión tisular son inconvenientes del multifilamento, no del monofilamento.",
+        "La capilaridad es menor en los monofilamentos que en los multifilamentos.",
+        "El monofilamento tiene alta memoria, menos flexibilidad, peor manejo y menor seguridad del nudo. Monofilamento: menos infección y menos lesión tisular, pero más memoria, peor manejo y nudo menos seguro."
+      ],
+      "p": 23
+    },
+    {
+      "q": "Para realizar una anastomosis intestinal se necesita una aguja que separe las fibras del tejido en lugar de cortarlas. Según la clase, ¿qué tipo de punta es la indicada?",
+      "o": [
+        "Triangular convencional cortante",
+        "Triangular reversa",
+        "Cónica o cilíndrica (ahusada)",
+        "Punta roma de acero sin filo"
+      ],
+      "c": 2,
+      "e": [
+        "La triangular tiene bordes cortantes y se reserva para tejidos de alta resistencia como la piel.",
+        "La triangular reversa también corta; su ventaja es la mayor resistencia y el menor riesgo de desgarro, pero se usa en piel.",
+        "La punta cónica separa fibras sin cortarlas y está indicada en el tracto gastrointestinal. Punta cónica: separa fibras sin cortar; tubo digestivo, vía biliar, serosas, vasos. Triangular: piel.",
+        "La clase no recoge la punta roma entre los tipos de aguja presentados."
+      ],
+      "p": 34
+    },
+    {
+      "q": "Mujer de 30 años con una herida incisa limpia de 3 cm en la mejilla tras una caída. Se decide sutura cutánea. Según la tabla de elección y retirada de la clase, ¿qué combinación es la adecuada?",
+      "o": [
+        "Seda 2/0 y retirada de los puntos a los 8-10 días",
+        "Monofilamento 4/0-6/0 y retirada a los 4-6 días",
+        "Grapas y retirada a los 8-10 días",
+        "Monofilamento 3/0 y retirada a los 8-12 días"
+      ],
+      "c": 1,
+      "e": [
+        "Seda 2/0 con retirada a los 8-10 días es la pauta del cuero cabelludo, demasiado gruesa y prolongada para la cara.",
+        "En cara y cuello se usa monofilamento 4/0-6/0 y los puntos se retiran a los 4-6 días. Cara y cuello: monofilamento (o seda) 4/0-6/0 y retirada a los 4-6 días.",
+        "Las grapas se reservan en la tabla para el cuero cabelludo, nunca para la cara.",
+        "3/0 y 8-12 días corresponden a tórax, abdomen, espalda y extremidades."
+      ],
+      "p": 43
+    },
+    {
+      "q": "Varón de 45 años con una herida lineal de 5 cm en el cuero cabelludo por un golpe contra una estantería, sin fractura subyacente. Según la tabla de elección de sutura de la clase, ¿qué cierre y retirada corresponden?",
+      "o": [
+        "Sutura intradérmica reabsorbible sin retirada",
+        "Seda 4/0 y retirada de los puntos a los 4-6 días",
+        "Monofilamento 3/0 y retirada a los 14-21 días",
+        "Grapas o seda 2/0-3/0, retirada a los 8-10 días"
+      ],
+      "c": 3,
+      "e": [
+        "La intradérmica se elige por motivos estéticos en piel visible; la clase no la propone en el cuero cabelludo.",
+        "4/0 con retirada a los 4-6 días corresponde a cara y cuello, no al cuero cabelludo.",
+        "14-21 días es el plazo de las suturas de retención y prolongarlo eleva el riesgo de infección.",
+        "En el cuero cabelludo, grapas o seda 2/0-3/0 y retirada a los 8-10 días. Cuero cabelludo: grapas o seda 2/0-3/0, retirada a los 8-10 días."
+      ],
+      "p": 43
+    },
+    {
+      "q": "Varón de 62 años intervenido por laparotomía media. Al cerrar la aponeurosis, tejido de cicatrización lenta que debe mantener la tensión mucho tiempo, ¿qué tipo de sutura reabsorbible recomienda la clase?",
+      "o": [
+        "De absorción rápida, alrededor de 30 días, como Vicryl Rapid",
+        "De absorción media, 30-90 días, como Vicryl",
+        "Catgut simple de origen animal",
+        "De absorción lenta, más de 120 días, como PDS o Maxon"
+      ],
+      "c": 3,
+      "e": [
+        "La absorción rápida, de unos 30 días, se reserva para mucosas; la aponeurosis perdería sujeción demasiado pronto.",
+        "La absorción media, de 30 a 90 días, se usa en subcutáneo, músculo, vejiga, colon o estómago, no en aponeurosis.",
+        "El catgut es natural y se absorbe por vía enzimática, más agresiva; no ofrece la duración que exige la fascia.",
+        "Tendones y aponeurosis requieren absorción lenta, de más de 120 días, como Maxon o PDS. Aponeurosis y tendones (cicatrización lenta): absorbible lenta, más de 120 días (PDS, Maxon), o irreabsorbible."
+      ],
+      "p": 39
+    },
+    {
+      "q": "Las agujas quirúrgicas se clasifican por la curvatura de su cuerpo (1/4, 3/8, 1/2 y 5/8 de círculo, rectas y compuestas). Según la clase, ¿cuál es la aplicación típica de la aguja de 3/8 de círculo?",
+      "o": [
+        "Cierre de piel",
+        "Oftalmología y microcirugía",
+        "Procedimientos anorrectales y urogenitales",
+        "Cirugía intraoral en cavidades estrechas"
+      ],
+      "c": 0,
+      "e": [
+        "La clase asigna la aguja de 3/8 de círculo al cierre de piel. Curvatura de la aguja: 1/4 ojo y microcirugía; 3/8 piel; 1/2 planos profundos; 5/8 espacios estrechos.",
+        "Oftalmología y microcirugía usan la aguja de 1/4 de círculo, la menos curvada.",
+        "Los procedimientos anorrectales y urogenitales requieren la curvatura de 5/8, para espacios reducidos.",
+        "La cirugía intraoral figura entre las aplicaciones de la aguja de 5/8 de círculo."
+      ],
+      "p": 31
+    },
+    {
+      "q": "Entre las agujas de punta triangular, la clase distingue la convencional (tercer borde cortante en la concavidad) y la reversa (tercer borde en la convexidad). ¿Qué ventaja atribuye la clase a la reversa?",
+      "o": [
+        "Separa las fibras del tejido sin cortarlas",
+        "Está indicada sobre todo en cirugía oftalmológica",
+        "Mayor resistencia y menos riesgo de cortar tejido",
+        "Penetra mejor en las mucosas del tubo digestivo"
+      ],
+      "c": 2,
+      "e": [
+        "Separar las fibras sin cortarlas es propio de la punta cónica o ahusada, no de ninguna triangular.",
+        "La aplicación oftalmológica es la de la punta lateral o en espátula.",
+        "La triangular reversa ofrece mayor resistencia y menos riesgo de que el punto corte el tejido. Triangular reversa (borde en la convexidad): más resistente y con menos riesgo de cortar el tejido.",
+        "Las mucosas digestivas, tejido poco resistente, se suturan con aguja cónica, no con puntas cortantes."
+      ],
+      "p": 33
+    },
+    {
+      "q": "Al cerrar una herida profunda en el muslo, el cirujano da puntos sueltos en el tejido subcutáneo empezando por el borde de salida, de abajo arriba, de modo que el nudo queda en profundidad. ¿Qué característica tiene este punto según la clase?",
+      "o": [
+        "Se hace con material reabsorbible y cierra espacios muertos",
+        "Se hace con material irreabsorbible y se retira a los 7 días",
+        "Es una sutura continua de rápida ejecución",
+        "Proporciona la máxima eversión de los bordes cutáneos"
+      ],
+      "c": 0,
+      "e": [
+        "Se realiza con material reabsorbible, cortando el nudo a ras, y cierra espacios muertos. Punto con nudo enterrado: reabsorbible, aproxima planos profundos, cierra espacios muertos y reduce tensión.",
+        "Al quedar enterrado no puede retirarse, por eso se emplea material reabsorbible.",
+        "Es un punto suelto, discontinuo, no una sutura continua.",
+        "Su función es profunda; la eversión cutánea la aportan otros puntos, como el colchonero."
+      ],
+      "p": 48
+    },
+    {
+      "q": "Varón de 58 años con una herida de 8 cm en la pierna producida al caer en un huerto, con sospecha de contaminación. Se decide suturarla tras limpieza y desbridamiento. ¿Qué técnica de sutura cutánea desaconseja la clase en esta situación?",
+      "o": [
+        "Puntos sueltos simples",
+        "Puntos colchoneros verticales",
+        "Sutura continua",
+        "Puntos colchoneros horizontales"
+      ],
+      "c": 2,
+      "e": [
+        "Los puntos sueltos permiten retirar solo los necesarios si aparece infección, lo que los hace preferibles.",
+        "El colchonero vertical es una variante de la sutura discontinua y permite retirar puntos de forma selectiva.",
+        "La sutura continua está contraindicada si hay sospecha de infección porque dificulta el drenaje y se retira entera. Si se sospecha infección, evitar la sutura continua; la discontinua permite retirar solo los puntos necesarios.",
+        "El colchonero horizontal también es discontinuo y no comparte esa contraindicación."
+      ],
+      "p": 59
+    },
+    {
+      "q": "Para cerrar una herida cutánea sometida a gran tensión se valora una sutura continua de material irreabsorbible. ¿Qué característica atribuye la clase al punto continuo bloqueante frente al punto continuo simple?",
+      "o": [
+        "Es más estético porque no deja puntos visibles",
+        "Proporciona poca eversión de los bordes",
+        "Dificulta ajustar la tensión a lo largo de la herida",
+        "Ajusta bien la tensión y evierte bien los bordes"
+      ],
+      "c": 3,
+      "e": [
+        "La sutura sin puntos visibles y muy estética es la intradérmica, no la bloqueante.",
+        "La escasa eversión es el defecto del punto continuo simple; el bloqueante la mejora.",
+        "La dificultad para ajustar la tensión caracteriza al continuo simple, no al bloqueante.",
+        "El bloqueante es útil en heridas de gran tensión, la ajusta muy bien y evierte adecuadamente los bordes. Continuo simple: mala eversión y tensión difícil de ajustar; bloqueante: buena eversión y útil con gran tensión."
+      ],
+      "p": 70
+    },
+    {
+      "q": "Tras una mastectomía con amplio despegamiento cutáneo se deja un drenaje para evacuar colecciones del espacio muerto. ¿Qué característica atribuye la clase a los drenajes cerrados frente a los abiertos?",
+      "o": [
+        "Permiten lavar la cavidad introduciendo sustancias",
+        "Riesgo mínimo de infección y conexión a succión",
+        "No permiten cuantificar el débito drenado",
+        "Se reservan para colecciones localizadas de partes blandas"
+      ],
+      "c": 1,
+      "e": [
+        "La entrada de sustancias para lavar es una característica de los drenajes abiertos.",
+        "Los drenajes cerrados tienen mínimo riesgo de infección y se conectan a sistemas de succión. Drenaje cerrado: espacios muertos, mínimo riesgo de infección, succión y débito medible; el abierto, lo contrario.",
+        "No cuantificar el drenaje es un inconveniente del drenaje abierto; el cerrado sí permite medirlo.",
+        "Las colecciones localizadas de partes blandas son la indicación del drenaje abierto."
+      ],
+      "p": 84
+    },
+    {
+      "q": "Las suturas absorbibles se describen por su mecanismo de absorción y por dos parámetros: el periodo de resistencia útil (PRU) y el periodo de absorción (PA). ¿Qué afirmación es correcta según la clase?",
+      "o": [
+        "Las sintéticas se absorben por vía enzimática y las naturales por hidrólisis",
+        "El PRU es el tiempo que tarda el hilo en desaparecer por completo",
+        "Las naturales se absorben por vía enzimática, más agresiva",
+        "La absorción por hidrólisis es la más agresiva para los tejidos adyacentes"
+      ],
+      "c": 2,
+      "e": [
+        "Invierte los mecanismos; las naturales se absorben por vía enzimática y las sintéticas por hidrólisis.",
+        "Esa es la definición del periodo de absorción; el PRU es el tiempo con resistencia suficiente para mantener los bordes unidos.",
+        "Las naturales se absorben por vía enzimática, mecanismo más agresivo por la lesión de los tejidos adyacentes. Absorbibles naturales: absorción enzimática, más agresiva; sintéticas: hidrólisis. PRU = sujeción; PA = desaparición.",
+        "La hidrólisis, propia de las sintéticas, es la menos agresiva; la clase atribuye la agresividad al mecanismo enzimático."
+      ],
+      "p": 25
+    }
+  ],
+  "cortas": [
+    {
+      "q": "Entre las características generales de un hilo de sutura, como el calibre, la memoria o la capilaridad, la clase define la fuerza de tensión. ¿Qué es la fuerza de tensión de una sutura? Responda en un máximo de veinte palabras.",
+      "r": "La fuerza que el hilo de sutura puede soportar antes de romperse tras ser anudado",
+      "k": [
+        [
+          "romp"
+        ],
+        [
+          "anud"
+        ]
+      ],
+      "e": "La clase define la fuerza de tensión como la fuerza que el hilo de sutura puede soportar antes de romperse tras ser anudado. El matiz del nudo es importante, porque el nudo es el punto más débil del hilo y la resistencia que interesa en la práctica es la del hilo ya anudado, no la del hilo recto. Esta propiedad, junto con el calibre, viene predeterminada por la capacidad del tejido que se repara para soportar tensión: la fuerza de tensión de la sutura debe ser igual o menor que la del tejido, y se elige el calibre más pequeño que mantenga adecuadamente la reparación. No debe confundirse con la resistencia a la tracción en la unión del hilo con la aguja, que es otra característica distinta. Se considera acertada la respuesta que recoja que es la fuerza que soporta el hilo antes de romperse y que se mide con el hilo anudado.",
+      "max": 24,
+      "p": 11
+    },
+    {
+      "q": "Tras una cirugía puede dejarse un drenaje para evacuar colecciones o vigilar complicaciones. Enumere, en un máximo de veinte palabras, los cuatro tipos de drenaje que distingue la clase.",
+      "r": "Abiertos o pasivos, cerrados, percutáneos y aspirativos",
+      "k": [
+        [
+          "abiert"
+        ],
+        [
+          "cerrad"
+        ],
+        [
+          "percutane"
+        ],
+        [
+          "aspirativ"
+        ]
+      ],
+      "e": "La clase clasifica los drenajes en cuatro tipos. Los abiertos o pasivos son terapéuticos, se usan en colecciones localizadas de partes blandas, no se ocluyen, permiten introducir sustancias para lavar, tienen riesgo de infección y no permiten cuantificar lo drenado. Los cerrados evacuan colecciones de espacios muertos, tienen un riesgo mínimo de infección, se conectan a sistemas de succión y funcionan como una ventana al interior. Los aspirativos tienen varias luces para aspirar e irrigar y se emplean en procesos sépticos abdominales o para evacuar el espacio pleural. Los percutáneos se colocan en colecciones y abscesos con guía de ecografía o TC. Esta clasificación es independiente de la finalidad del drenaje, que puede ser profiláctica o terapéutica, y conviene no mezclar ambos criterios. Se considera acertada la respuesta que recoja los cuatro tipos: abiertos o pasivos, cerrados, percutáneos y aspirativos.",
+      "max": 24,
+      "p": 82
+    },
+    {
+      "q": "Los drenajes quirúrgicos pueden ser terapéuticos o profilácticos. Según la clase, ¿en qué dos situaciones se deja un drenaje profiláctico y en qué cirugías concretas? Responda en un máximo de veinte palabras.",
+      "r": "En grandes despegamientos, como pared abdominal o mama, y para vigilancia en cuello, páncreas, hepatobiliar o anastomosis digestivas",
+      "k": [
+        [
+          "despegamient"
+        ],
+        [
+          "vigilanci"
+        ]
+      ],
+      "e": "La clase distingue entre drenajes terapéuticos, que evacuan una colección ya establecida, y drenajes profilácticos, que se colocan antes de que exista. Los profilácticos tienen dos indicaciones. La primera son los grandes despegamientos, como en la cirugía de la pared abdominal o de la mama, donde queda un espacio muerto en el que se acumulan sangre y serosidad. La segunda es la vigilancia, en cirugías en las que una complicación precoz, como una fuga, un sangrado o una fístula, debe detectarse cuanto antes: cirugía del cuello, del páncreas, hepatobiliar y anastomosis digestivas. Conviene recordar que el drenaje no es inocuo: puede funcionar mal o perderse, infectarse, producir decúbito, sangrado, eventración o evisceración, o no poder extraerse. Se considera acertada la respuesta que recoja los grandes despegamientos y la vigilancia como las dos indicaciones, con algún ejemplo de cada una.",
+      "max": 24,
+      "p": 81
+    },
+    {
+      "q": "Cuando el resultado estético es importante, los mejores resultados se obtienen con una aposición prolongada de los tejidos y evitando irritantes. Según la clase, ¿qué medidas de sutura se recomiendan para conseguirlo? Responda en un máximo de veinte palabras.",
+      "r": "Monofilamento del menor calibre, sutura intradérmica siempre que sea posible y cinta estéril para asegurar la yuxtaposición de bordes",
+      "k": [
+        [
+          "monofilament"
+        ],
+        [
+          "calibr"
+        ],
+        [
+          "intradermic"
+        ]
+      ],
+      "e": "Cuando el factor estético es importante, la clase recomienda tres medidas. La primera es usar un monofilamento del menor calibre posible, porque su superficie lisa lesiona menos los tejidos, deja menos cicatriz y tiene menos capilaridad que un multifilamento. La segunda es emplear una sutura intradérmica siempre que sea posible, porque así se evita suturar la epidermis y no quedan marcas de los puntos. La tercera es reforzar la yuxtaposición de los bordes con cinta estéril para la piel. Todo ello busca una aposición prolongada de los tejidos sin irritantes. El error habitual es elegir seda o multifilamento por su buen manejo, olvidando que su superficie rugosa produce más lesión tisular y peor cicatriz. Se considera acertada la respuesta que recoja el monofilamento de menor calibre y la sutura intradérmica; la mención de la cinta estéril completa la respuesta.",
+      "max": 24,
+      "p": 41
+    }
+  ],
+  "largas": [
+    {
+      "q": "Mujer de 28 años con una herida incisa limpia de 6 cm en la cara anterior del muslo, de 2 horas de evolución, que alcanza un tejido subcutáneo profundo. Exponga, en un máximo de 350 palabras, cómo la suturaría: principios generales de la técnica, elección del material (monofilamento o multifilamento, reabsorbible o irreabsorbible), punto para el plano profundo y para la piel, diferencias entre sutura discontinua y continua, y cuándo y por qué retiraría los puntos.",
+      "guia": "Escribe primero tu respuesta (máximo 350 palabras) y después compárala con la respuesta modelo y la rúbrica.",
+      "modelo": "Antes de suturar se explica la técnica a la paciente, se prepara el material (gasas estériles, antiséptico, suero salino, instrumental, foco de luz, guantes y campo estéril) y se hace lavado de manos. Los principios generales son suturar con la mínima tensión posible, que mejora la cicatrización y reduce las infecciones, conseguir la eversión de los bordes, hacer un cierre por planos y elegir el tipo de sutura y el tiempo de mantenimiento correctos.\n\nLa fuerza de tensión de la sutura debe ser igual o menor que la del tejido, y se elige el calibre más pequeño que mantenga la reparación. El monofilamento tiene menos riesgo de infección y menor capilaridad, y lesiona menos los tejidos, pero tiene más memoria y un nudo menos seguro; se prefiere en cara, mano, heridas contaminadas e intradérmicas. El multifilamento resiste más la tensión y se maneja mejor, pero tiene más riesgo de infección y más lesión tisular.\n\nEl plano profundo se cierra con punto simple con nudo invertido o enterrado: se empieza por el borde de salida, de abajo arriba, para que el nudo quede en profundidad. Se usa material reabsorbible de absorción media (30-90 días, como Vicryl), que aproxima planos profundos, cierra espacios muertos y disminuye la tensión de la piel.\n\nLa piel se cierra con material irreabsorbible, que después se retira. La sutura discontinua produce poca isquemia de los bordes, permite retirar solo los puntos necesarios y aproxima mejor los bordes en heridas complejas; incluye el punto simple y los colchoneros vertical, horizontal y semienterrado. La sutura continua es de rápida ejecución y da mayor impermeabilización, pero se retira entera, dificulta el drenaje y está contraindicada si hay sospecha de infección; su variante intradérmica es la más estética.\n\nEn esta herida del muslo usaría puntos sueltos simples de monofilamento 3/0 o 4/0, que según la tabla de la clase se retiran a los 8-12 días. En general, puntos y grapas se retiran a los 7-10 días y las suturas de retención a los 14-21 días. Mantenerlos demasiado aumenta el riesgo de infección y deja más cicatriz.",
+      "rubrica": [
+        {
+          "c": "Enuncia los principios generales: mínima tensión, eversión de los bordes y cierre por planos",
+          "p": 1.7
+        },
+        {
+          "c": "Cierra el plano profundo con punto simple de nudo invertido y material reabsorbible para cerrar espacios muertos",
+          "p": 1.7
+        },
+        {
+          "c": "Justifica el material: monofilamento frente a multifilamento, absorción media en el subcutáneo e irreabsorbible en la piel",
+          "p": 1.7
+        },
+        {
+          "c": "Describe la sutura discontinua: poca isquemia, retirada selectiva, mejor aproximación y tipos (simple, colchoneros)",
+          "p": 1.7
+        },
+        {
+          "c": "Describe la sutura continua: rápida, más impermeable, se retira entera y está contraindicada con sospecha de infección; la intradérmica es la más estética",
+          "p": 1.7
+        },
+        {
+          "c": "Sitúa la retirada (8-12 días en extremidades, 7-10 en general, 14-21 las de retención) y el riesgo de retrasarla",
+          "p": 1.5
+        }
+      ],
+      "p": 46
+    }
+  ]
+}

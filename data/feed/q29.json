@@ -1,0 +1,260 @@
+{
+  "id": "q29",
+  "emoji": "☀️",
+  "bio": "Basocelular, epidermoide y melanoma: de qué célula sale cada uno, el ABCDE, el índice de Breslow y los márgenes de resección.",
+  "historias": [
+    {
+      "titulo": "El cáncer más frecuente",
+      "texto": "El cáncer de piel es el más frecuente de todos. La mayoría son «no melanomas»: no suelen metastatizar y se curan en un porcentaje muy alto.",
+      "fuente": { "pagina": 6 }
+    },
+    {
+      "titulo": "La mayoría nace de novo",
+      "dato": "75 %",
+      "texto": "Tres de cada cuatro melanomas aparecen de novo, sin un lunar previo reconocible. Vigilar solo los lunares no basta.",
+      "fuente": { "pagina": 13 }
+    },
+    {
+      "titulo": "Marjolin: la cicatriz que se maligniza",
+      "texto": "Úlcera de Marjolin: transformación maligna de una herida o cicatriz crónica, generalmente hacia carcinoma epidermoide.",
+      "fuente": { "pagina": 4 }
+    },
+    {
+      "titulo": "El melanoma de las palmas",
+      "texto": "El melanoma acral aparece en palmas, plantas y aparato ungueal. Hay que explorarlos aunque estén lejos del sol.",
+      "fuente": { "pagina": 4 }
+    },
+    {
+      "titulo": "Bowen ya es cáncer",
+      "texto": "La enfermedad de Bowen es un carcinoma epidermoide in situ: las células neoplásicas siguen confinadas a la epidermis.",
+      "fuente": { "pagina": 7 }
+    },
+    {
+      "titulo": "El basocelular no viaja",
+      "texto": "El carcinoma basocelular no disemina: no suelen hacerse pruebas complementarias. En el epidermoide sí se estudia la extensión: TAC, RM, PET-TAC y ecografía de ganglios.",
+      "fuente": { "pagina": 9 }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "comparacion",
+      "titulo": "Tres tumores, tres células de origen",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["Célula", "Precursora", "Tumor"],
+            "filas": [
+              ["Capa basal, no melanocitos", "No existe", "Basocelular"],
+              ["Queratinocitos", "Queratosis actínica, Bowen", "Epidermoide"],
+              ["Melanocitos de la basal", "Algunos nevus", "Melanoma"]
+            ]
+          }
+        },
+        {
+          "titulo": "Recuerda la epidermis",
+          "texto": "Epitelio plano estratificado queratinizado, sin vasos. Los melanocitos están entre las células basales y transfieren la melanina a los queratinocitos."
+        }
+      ],
+      "pie": "Si te preguntan qué tumor cutáneo no tiene lesión precursora, la respuesta es el basocelular. #cancerdepiel #histologia",
+      "fuente": { "pagina": 5 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Factores de riesgo del cáncer de piel",
+      "slides": [
+        {
+          "items": [
+            "Piel clara y exposición al sol",
+            "Inmunosupresión: trasplantados, VIH",
+            "Radioterapia y exposición a arsénico",
+            "Infecciones crónicas de la piel",
+            "Quemaduras solares y cánceres de piel previos"
+          ]
+        },
+        {
+          "titulo": "Por qué",
+          "texto": "La radiación ultravioleta daña el ADN. El riesgo depende de la exposición, del tipo de piel y de la capacidad de reparación y de vigilancia inmunológica."
+        }
+      ],
+      "pie": "Prevención: sombra al mediodía, nada de cabinas de bronceado, fotoprotector todo el año y ropa, sombrero y gafas. #fotoproteccion",
+      "fuente": { "pagina": 3 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "El ABCDE del melanoma",
+      "slides": [
+        {
+          "items": [
+            "A: asimetría",
+            "B: bordes irregulares",
+            "C: color heterogéneo",
+            "D: diámetro",
+            "E: evolución, cambios recientes"
+          ]
+        },
+        {
+          "titulo": "Quién tiene más riesgo",
+          "texto": "Piel clara, quemaduras solares, más de 50 lunares, lunares atípicos y antecedentes personales o familiares de nevus atípicos o congénitos."
+        }
+      ],
+      "pie": "Y explora también las áreas de drenaje linfático, no solo la lesión. #melanoma #abcde",
+      "fuente": { "pagina": 13 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Breslow: el espesor que lo cambia todo",
+      "slides": [
+        {
+          "titulo": "Qué mide",
+          "texto": "La profundidad vertical del melanoma, en milímetros, desde la capa granulosa de la epidermis hasta la célula tumoral más profunda."
+        },
+        {
+          "titulo": "Si está ulcerado",
+          "texto": "Se mide desde la base de la ulceración."
+        },
+        {
+          "titulo": "Cómo se obtiene",
+          "texto": "Biopsia excisional completa con margen estrecho de 1-3 mm y suficiente profundidad. Parcial planificada solo si la lesión es grande o la localización comprometida."
+        }
+      ],
+      "pie": "Sin Breslow no hay estadificación ni márgenes: por eso el melanoma se biopsia entero siempre que se pueda. #breslow #melanoma",
+      "fuente": { "pagina": 14 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Márgenes de ampliación del melanoma",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["Melanoma", "Margen clínico"],
+            "filas": [
+              ["In situ", "0,5-1 cm"],
+              ["Invasivo hasta 1 mm", "1 cm"],
+              ["Más de 1 y hasta 2 mm", "1-2 cm"],
+              ["Más de 2 mm", "2 cm"]
+            ]
+          }
+        },
+        {
+          "titulo": "Ganglio centinela",
+          "texto": "Es el primer ganglio que recibe el drenaje linfático del tumor. Su biopsia detecta enfermedad regional microscópica y aporta estadificación y pronóstico."
+        }
+      ],
+      "pie": "El margen lo decide el Breslow, no el tamaño de la mancha. #melanoma #margenes",
+      "fuente": { "pagina": 17 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Carcinoma localizado: qué técnica y cuándo",
+      "slides": [
+        {
+          "items": [
+            "Resección con márgenes de seguridad: lo habitual",
+            "Cirugía de Mohs: cara, orejas, manos o alto riesgo",
+            "Legrado y electrodesecación: lesiones pequeñas y de bajo riesgo",
+            "Radioterapia: si no puede operarse o como complemento"
+          ]
+        },
+        {
+          "titulo": "Por qué Mohs en la cara",
+          "texto": "Analiza el tejido capa por capa durante la misma intervención para asegurar que no quedan células tumorales, ahorrando tejido sano."
+        }
+      ],
+      "pie": "La resección es el tratamiento principal; Mohs se reserva para donde cada milímetro cuenta. #mohs #basocelular",
+      "fuente": { "pagina": 11 }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "El epidermoide avanzado se trata con inmunoterapia",
+      "slides": [
+        {
+          "texto": "Los inhibidores del punto de control inmunitario, como cemiplimab o pembrolizumab, son hoy la primera elección sistémica en el carcinoma epidermoide avanzado o inoperable."
+        },
+        {
+          "titulo": "El resto del arsenal",
+          "items": [
+            "Linfadenectomía de los ganglios afectados con radioterapia",
+            "Quimioterapia o terapia dirigida: platinos con cetuximab"
+          ]
+        }
+      ],
+      "pie": "Abordaje multidisciplinar: la cirugía sola no basta cuando el tumor ya ha salido de la piel. #inmunoterapia #epidermoide",
+      "fuente": { "pagina": 12 }
+    },
+    {
+      "tipo": "error",
+      "titulo": "Una queratosis actínica no es solo piel seca",
+      "slides": [
+        {
+          "titulo": "Cómo se ve",
+          "texto": "Pequeña lesión áspera y descamativa sobre piel con daño solar. Es precursora del carcinoma epidermoide."
+        },
+        {
+          "titulo": "Cómo se trata",
+          "items": [
+            "Crioterapia o curetaje",
+            "Láser de CO2",
+            "Tópicos: 5-fluorouracilo, diclofenaco",
+            "Terapia fotodinámica"
+          ]
+        }
+      ],
+      "pie": "Error típico: tratarla con crema hidratante y olvidarse. Se trata porque es la antesala del epidermoide. #queratosisactinica",
+      "fuente": { "pagina": 7 }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "caso",
+      "gancho": "Un bultito perlado en la nariz que lleva un año ahí.",
+      "escenas": [
+        "Agricultor de 72 años. Lesión nodular, lisa, brillante y perlada en el ala nasal.",
+        "La biopsia confirma un carcinoma basocelular."
+      ],
+      "pregunta": "¿Qué estudio de extensión necesita?",
+      "opciones": ["PET-TAC", "TAC y ecografía de ganglios", "Ninguno habitualmente"],
+      "c": 2,
+      "explicacion": "El basocelular no disemina: no suelen hacerse pruebas complementarias. En la nariz, por la localización, la cirugía de Mohs es una buena opción.",
+      "fuente": { "pagina": 9 }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "Melanoma ulcerado: ¿desde dónde se mide el Breslow?",
+      "escenas": [
+        "Llega el informe de una biopsia excisional de melanoma.",
+        "La lesión está ulcerada en superficie."
+      ],
+      "pregunta": "¿Desde dónde se mide el espesor?",
+      "opciones": ["Desde la superficie de la costra", "Desde la base de la ulceración", "Desde la dermis reticular"],
+      "c": 1,
+      "explicacion": "El Breslow se mide desde la capa granulosa hasta la célula tumoral más profunda. Si hay ulceración, desde la base de la úlcera.",
+      "fuente": { "pagina": 14 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Breslow de 1,6 mm. ¿Cuánto margen?",
+      "escenas": [
+        "Mujer de 45 años con un melanoma invasivo en la espalda.",
+        "La biopsia excisional da un Breslow de 1,6 mm."
+      ],
+      "pregunta": "¿Qué margen clínico de ampliación?",
+      "opciones": ["0,5 cm", "1-2 cm", "5 cm"],
+      "c": 1,
+      "explicacion": "Melanoma de más de 1 y hasta 2 mm: margen de 1-2 cm. Hasta 1 mm, 1 cm; más de 2 mm, 2 cm; in situ, 0,5-1 cm.",
+      "fuente": { "pagina": 17 }
+    },
+    {
+      "tipo": "mito",
+      "gancho": "Si no tienes lunares raros, no te sale un melanoma.",
+      "escenas": [
+        "Un compañero dice que solo vigila sus lunares de siempre.",
+        "Le aparece una mancha nueva, asimétrica y de varios colores en el muslo."
+      ],
+      "pregunta": "¿Qué es cierto?",
+      "opciones": ["El melanoma siempre nace de un lunar previo", "La mayoría de melanomas aparecen de novo", "Las manchas nuevas no preocupan"],
+      "c": 1,
+      "explicacion": "Un 75 % de los melanomas aparecen de novo, sin un lunar previo reconocible. Una lesión nueva con criterios ABCDE se biopsia.",
+      "fuente": { "pagina": 13 }
+    }
+  ]
+}

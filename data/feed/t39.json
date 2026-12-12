@@ -1,0 +1,447 @@
+{
+  "id": "t39",
+  "emoji": "🩺",
+  "bio": "Desde que el paciente entra hasta que sale: anestesia, monitorización, ayuno, temperatura, piel, antibiótico, cierre y lista de la OMS.",
+  "historias": [
+    {
+      "titulo": "Lo que más falla no es la técnica",
+      "texto": "Cuando se analiza un error grave en quirófano, la causa suele ser de comunicación: alguien sabía algo y no lo dijo, o lo dijo y nadie le oyó.",
+      "fuente": {
+        "pagina": 3
+      }
+    },
+    {
+      "titulo": "Agua hasta dos horas antes",
+      "dato": "2 h",
+      "texto": "Líquidos claros hasta dos horas antes de la anestesia. «Nada por boca desde medianoche» es un error, y en la práctica los pacientes ayunan más de 14 horas.",
+      "fuente": {
+        "pagina": 7
+      }
+    },
+    {
+      "titulo": "Un paciente caliente se infecta menos",
+      "dato": "19 % → 6 %",
+      "texto": "En el ensayo de Kurz, la infección de herida bajó del 19 % al 6 % manteniendo la normotermia. El frío, además, hace sangrar más.",
+      "fuente": {
+        "pagina": 8
+      }
+    },
+    {
+      "titulo": "La cuchilla empeora",
+      "texto": "Rasurar con cuchilla aumenta la infección: los microcortes dejan crecer bacterias hasta la incisión. Lo mejor es no quitar el vello; si estorba, maquinilla y el mismo día.",
+      "fuente": {
+        "pagina": 9
+      }
+    },
+    {
+      "titulo": "La postura también es responsabilidad",
+      "texto": "Cada abordaje necesita una postura y la decide el equipo quirúrgico. La lesión del plexo braquial por hiperabducción del brazo es completamente evitable.",
+      "fuente": {
+        "pagina": 11
+      }
+    },
+    {
+      "titulo": "Cuatro veces la herida",
+      "dato": "4:1",
+      "texto": "Al cerrar una laparotomía, la longitud de la sutura debe ser al menos cuatro veces la de la herida. Una herida de 20 cm necesita 80 cm de hilo.",
+      "fuente": {
+        "pagina": 15
+      }
+    },
+    {
+      "titulo": "Cuando no se puede cerrar",
+      "texto": "A veces el abdomen no se puede cerrar al terminar. Se cubre de forma temporal y se cierra días después.",
+      "fuente": {
+        "pagina": 16
+      }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "comparacion",
+      "titulo": "Local, regional o general: qué se apaga en cada una",
+      "slides": [
+        {
+          "tabla": {
+            "cols": [
+              "Tipo",
+              "Consciencia",
+              "Reflejos de la vía aérea"
+            ],
+            "filas": [
+              [
+                "Local",
+                "Despierto",
+                "Conservados"
+              ],
+              [
+                "Regional (epidural, intradural, plexo)",
+                "Despierto o sedado",
+                "Conservados"
+              ],
+              [
+                "General",
+                "Inconsciente",
+                "Perdidos"
+              ]
+            ]
+          }
+        },
+        {
+          "titulo": "Los tres componentes de la general",
+          "items": [
+            "Hipnosis: que no se entere",
+            "Analgesia: que no le duela",
+            "Relajación muscular: que se pueda operar"
+          ]
+        }
+      ],
+      "pie": "Lo que obliga a manejar la vía aérea en la general no es la inconsciencia, es la pérdida de los reflejos que la protegen. #anestesia",
+      "fuente": {
+        "pagina": 4
+      }
+    },
+    {
+      "tipo": "numero",
+      "titulo": "1 de cada 8.200: el despertar con relajante",
+      "slides": [
+        {
+          "titulo": "Despertar intraoperatorio",
+          "tabla": {
+            "cols": [
+              "Situación",
+              "Frecuencia"
+            ],
+            "filas": [
+              [
+                "Global",
+                "1 de cada 19.600"
+              ],
+              [
+                "Con relajante muscular",
+                "1 de cada 8.200"
+              ],
+              [
+                "Sin relajante",
+                "1 de cada 135.900"
+              ],
+              [
+                "Cesárea",
+                "1 de cada 670"
+              ]
+            ]
+          }
+        },
+        {
+          "titulo": "Por qué",
+          "texto": "El relajante **no despierta a nadie**: suprime la señal de alarma. Sin él, el paciente que empieza a despertar se mueve y el anestesiólogo profundiza. Con él, puede estar consciente sin forma de avisar."
+        }
+      ],
+      "pie": "El 75 % de los episodios dura menos de cinco minutos, pero el 41 % de esos pacientes queda con secuelas a largo plazo. #despertar #anestesia",
+      "fuente": {
+        "pagina": 6
+      }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "La regla del ayuno: 2-6-8",
+      "slides": [
+        {
+          "items": [
+            "Líquidos claros: hasta 2 horas antes",
+            "Comida ligera: hasta 6 horas",
+            "Comida grasa o carne: hasta 8 horas",
+            "Lactante: leche materna 4 horas, fórmula 6"
+          ]
+        },
+        {
+          "titulo": "Qué es un líquido claro",
+          "texto": "Agua, té o café sin leche y zumo sin pulpa. A las dos horas el estómago ya está vacío de ellos."
+        },
+        {
+          "titulo": "El precio de ayunar de más",
+          "texto": "Deshidratación, hipoglucemia, resistencia a la insulina, sed y ansiedad. Ayunar más no añade seguridad."
+        }
+      ],
+      "pie": "El riesgo de aspiración se concentra en la cirugía urgente, con el estómago lleno, no en el paciente programado que bebió agua dos horas antes. #ayuno #preoperatorio",
+      "fuente": {
+        "pagina": 7
+      }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Normotermia: no hace falta llegar a 37 °C",
+      "slides": [
+        {
+          "titulo": "Qué hace el frío",
+          "items": [
+            "Vasoconstricción cutánea: menos oxígeno en la herida",
+            "Peor función de los neutrófilos",
+            "Más sangrado"
+          ]
+        },
+        {
+          "titulo": "Kurz y PROTECT",
+          "texto": "Kurz: a 34,7 °C, 19 % de infección; a 36,6 °C, 6 %. PROTECT comparó 37,1 °C con 35,6 °C y no vio diferencias. No refuta a Kurz: le pone un suelo, en torno a 35,5 °C."
+        },
+        {
+          "titulo": "En la práctica",
+          "texto": "Hipotermia es temperatura central inferior a 36 °C. No se induce por debajo salvo urgencia, y el termómetro timpánico o frontal no sirve para decidirlo."
+        }
+      ],
+      "pie": "Calentar fluidos, quirófano a 21 °C como mínimo y medir la temperatura central cada 30 minutos. #normotermia",
+      "fuente": {
+        "pagina": 8
+      }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Preparar la piel: lo que funciona, lo que da igual y lo que empeora",
+      "slides": [
+        {
+          "tabla": {
+            "cols": [
+              "Medida",
+              "Efecto"
+            ],
+            "filas": [
+              [
+                "Clorhexidina alcohólica",
+                "Funciona: menos infección"
+              ],
+              [
+                "Antibiótico oral en cirugía de recto",
+                "Funciona"
+              ],
+              [
+                "Ducha con clorhexidina",
+                "Da igual"
+              ],
+              [
+                "Drenaje profiláctico en anastomosis",
+                "Da igual: ni protege ni avisa"
+              ],
+              [
+                "Paño adhesivo de plástico",
+                "Empeora"
+              ],
+              [
+                "Rasurado con cuchilla",
+                "Empeora: RR 1,82"
+              ]
+            ]
+          }
+        }
+      ],
+      "pie": "Rasurar la noche anterior es todavía peor que hacerlo en el antequirófano: das a las bacterias toda la noche. #asepsia #infeccion",
+      "fuente": {
+        "pagina": 9
+      }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "La ventana del antibiótico tiene forma de U",
+      "slides": [
+        {
+          "titulo": "Cuándo ponerlo",
+          "items": [
+            "Entre 120 y 0 minutos antes de la incisión: mismo resultado",
+            "Después de la incisión: casi el doble de infección",
+            "Más de 120 minutos antes: cinco veces más"
+          ]
+        },
+        {
+          "titulo": "Tres reglas",
+          "items": [
+            "Tiene que estar en el tejido al incidir",
+            "Se redosifica si la cirugía es larga o sangra mucho",
+            "Se suspende al cerrar"
+          ]
+        }
+      ],
+      "pie": "Prolongarlo no reduce la infección y sí crea resistencias y colitis por Clostridioides. Ni siquiera aunque haya un drenaje. #profilaxis #antibiotico",
+      "fuente": {
+        "pagina": 10
+      }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Por dónde se entra: cada vía tiene su precio",
+      "slides": [
+        {
+          "tabla": {
+            "cols": [
+              "Vía",
+              "Gana",
+              "Paga"
+            ],
+            "filas": [
+              [
+                "Abierta",
+                "Ver y tocar todo",
+                "Pared dañada, dolor, recuperación larga"
+              ],
+              [
+                "Endoscópica",
+                "Incisiones de 5-12 mm, menos dolor",
+                "Curva larga, coste, sin tacto"
+              ],
+              [
+                "Transorificial",
+                "Sin cicatriz externa",
+                "El NOTES puro fracasó"
+              ]
+            ]
+          }
+        },
+        {
+          "titulo": "Lo que sobrevivió",
+          "texto": "De la vía transorificial quedó su descendiente endoluminal: el POEM para la acalasia, hoy práctica estándar."
+        }
+      ],
+      "pie": "No hay una vía mejor: hay una mejor para cada caso. #abordaje #laparoscopia",
+      "fuente": {
+        "pagina": 12
+      }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Small bites: puntos pequeños y juntos",
+      "slides": [
+        {
+          "titulo": "La técnica",
+          "texto": "Puntos de 5 mm separados 5 mm, en lugar de 1 cm y 1 cm. El punto grande estrangula más tejido, que se necrosa, y reparte la fuerza entre menos puntos."
+        },
+        {
+          "titulo": "La evidencia",
+          "texto": "STITCH: hernia incisional al año del 13 % con small bites frente al 21 %. ESTOIH no encontró diferencia significativa a cinco años. Lo favorece la mejor evidencia, pero descansa en un solo ensayo."
+        }
+      ],
+      "pie": "Sutura continua, puntos pequeños y juntos, y una relación sutura/herida de al menos 4:1. #pared #herniaincisional",
+      "fuente": {
+        "pagina": 14
+      }
+    },
+    {
+      "tipo": "error",
+      "titulo": "Firmada no es hecha: la lista de verificación",
+      "slides": [
+        {
+          "titulo": "Tres paradas",
+          "items": [
+            "Entrada: antes de dormir al paciente",
+            "Pausa: antes de la incisión, todo el equipo parado",
+            "Salida: antes de que nadie abandone el quirófano"
+          ]
+        },
+        {
+          "titulo": "El error",
+          "texto": "Con cámaras en quirófano se completa el 47 % de los ítems, mientras la historia clínica registra el 89 %. Lo que se mide muchas veces es la firma, no la conducta."
+        }
+      ],
+      "pie": "La pausa es la que cambia las cosas: cada uno dice su nombre y función en voz alta, y así es más fácil interrumpir. Eso es aplanar la jerarquía. #checklist #seguridad",
+      "fuente": {
+        "pagina": 17
+      }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "caso",
+      "gancho": "Le operan a las 12. Son las 9 y tiene sed.",
+      "escenas": [
+        "Colecistectomía programada al mediodía.",
+        "En la planta figura la orden «nada por boca desde medianoche».",
+        "El paciente pide un vaso de agua."
+      ],
+      "pregunta": "¿Qué se le responde?",
+      "opciones": [
+        "Nada hasta después de la operación",
+        "Puede beber líquidos claros hasta dos horas antes",
+        "Solo si se retrasa el quirófano"
+      ],
+      "c": 1,
+      "explicacion": "Los líquidos claros se permiten hasta dos horas antes. El ayuno desde medianoche no añade seguridad y sí deshidratación, hipoglucemia, sed y ansiedad.",
+      "fuente": {
+        "pagina": 7
+      }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Acaba de intubar. El monitor no dibuja nada.",
+      "escenas": [
+        "Inducción de anestesia general en un paciente programado.",
+        "Tras colocar el tubo, ventila, pero no aparece curva de capnografía."
+      ],
+      "pregunta": "¿Qué hay que asumir?",
+      "opciones": [
+        "Fallo del monitor",
+        "Tubo en el esófago",
+        "Broncoespasmo leve sin importancia"
+      ],
+      "c": 1,
+      "explicacion": "Sin curva de capnografía tras intubar, el tubo está en el esófago hasta que se demuestre lo contrario. Ningún otro monitor detecta esa situación con la misma fiabilidad y rapidez.",
+      "fuente": {
+        "pagina": 5
+      }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "Lleva un drenaje. ¿Seguimos con el antibiótico?",
+      "escenas": [
+        "Colectomía programada. Cefazolina antes de la incisión.",
+        "Al cerrar se deja un drenaje.",
+        "Alguien propone mantener la profilaxis mientras el drenaje siga puesto."
+      ],
+      "pregunta": "¿Qué se hace con el antibiótico?",
+      "opciones": [
+        "Mantenerlo hasta retirar el drenaje",
+        "Mantenerlo 24 horas por seguridad",
+        "Suspenderlo al cerrar"
+      ],
+      "c": 2,
+      "explicacion": "La profilaxis se suspende al cerrar, aunque haya drenaje. Prolongarla no reduce la infección y sí genera resistencias y colitis por Clostridioides.",
+      "fuente": {
+        "pagina": 10
+      }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "35,4 °C en el antequirófano. ¿Se duerme ya?",
+      "escenas": [
+        "Paciente programado para una resección de colon.",
+        "La temperatura central antes de la inducción es de 35,4 °C. No es una urgencia."
+      ],
+      "pregunta": "¿Qué es lo correcto?",
+      "opciones": [
+        "Calentarlo antes de inducir",
+        "Inducir y calentar al terminar",
+        "Da igual, el frío no aumenta la infección"
+      ],
+      "c": 0,
+      "explicacion": "Hipotermia es temperatura central inferior a 36 °C y no se debe iniciar la inducción por debajo de esa cifra salvo urgencia. El frío aumenta la infección de herida y el sangrado.",
+      "fuente": {
+        "pagina": 8
+      }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "«Oía hablar al cirujano y no podía moverme».",
+      "escenas": [
+        "Mujer operada con anestesia general y relajante muscular.",
+        "Al día siguiente cuenta que recuerda voces del quirófano."
+      ],
+      "pregunta": "¿Por qué el relajante aumenta este riesgo?",
+      "opciones": [
+        "Porque reduce el efecto del hipnótico",
+        "Porque suprime el movimiento que avisaría del despertar",
+        "Porque aumenta la sensibilidad al dolor"
+      ],
+      "c": 1,
+      "explicacion": "El relajante no despierta a nadie: quita al paciente la forma de avisar. Sin él, quien empieza a despertar se mueve y el anestesiólogo profundiza. Con él, el despertar es unas dieciséis veces más frecuente.",
+      "fuente": {
+        "pagina": 6
+      }
+    }
+  ]
+}

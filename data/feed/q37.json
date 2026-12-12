@@ -1,0 +1,318 @@
+{
+  "id": "q37",
+  "emoji": "📊",
+  "bio": "Eficacia, efectividad y eficiencia, gestión por procesos, ciclo PDCA, lista de espera quirúrgica y cirugía mayor ambulatoria.",
+  "historias": [
+    {
+      "titulo": "Gestionar es hacer",
+      "texto": "Gestión viene del latín gestio, del verbo gerere: hacer, llevar a cabo. Gestionar es planificar, organizar, dirigir y controlar los recursos.",
+      "fuente": { "pagina": 4 }
+    },
+    {
+      "titulo": "La calidad no tiene techo",
+      "texto": "Calidad es un término relativo: no hay un nivel mínimo para hablar de ella. Hay que definir indicadores, medir, comparar y hacer que el nivel crezca.",
+      "fuente": { "pagina": 23 }
+    },
+    {
+      "titulo": "Entradas, recursos, salidas",
+      "texto": "Un proceso es un conjunto de actividades secuenciales que transforman entradas en salidas con valor añadido: más calidad o menos coste.",
+      "fuente": { "pagina": 29 }
+    },
+    {
+      "titulo": "Un grupo pequeño",
+      "dato": "3-7",
+      "texto": "Para definir un proceso se crea un grupo de trabajo interdisciplinar de 3 a 7 personas, con coordinador, actas y reparto de tareas.",
+      "fuente": { "pagina": 33 }
+    },
+    {
+      "titulo": "Si se pasa el plazo",
+      "texto": "Los decretos de garantía fijan tiempos máximos de espera. Si se incumplen, el paciente puede operarse en un centro concertado o privado a cargo del sistema público.",
+      "fuente": { "pagina": 45 }
+    },
+    {
+      "titulo": "No es por orden de llegada",
+      "texto": "La lista de espera se ordena por gravedad, riesgo e impacto del retraso en la salud y la calidad de vida. La fecha de entrada solo desempata.",
+      "fuente": { "pagina": 46 }
+    },
+    {
+      "titulo": "A casa el mismo día",
+      "texto": "Cirugía mayor ambulatoria: intervenciones con cuidados postoperatorios poco intensivos y cortos, con alta el mismo día y sin pernoctar en el hospital.",
+      "fuente": { "pagina": 48 }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "comparacion",
+      "titulo": "Eficacia, efectividad y eficiencia",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["Término", "Qué mide"],
+            "filas": [
+              ["Eficacia", "Lograr el efecto en condiciones ideales"],
+              ["Efectividad", "Lograr el efecto en condiciones reales"],
+              ["Eficiencia", "Lograr el resultado con el mínimo de recursos"]
+            ]
+          }
+        },
+        {
+          "titulo": "Para no confundirlas",
+          "texto": "Un ensayo clínico mide eficacia. Lo que pasa después en la población, con pacientes y hospitales reales, es efectividad. Y si además cuesta poco, es eficiente."
+        }
+      ],
+      "pie": "Las tres palabras más intercambiadas del tema, y no significan lo mismo. #gestion #calidad",
+      "fuente": { "pagina": 5 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Tres tipos de procesos en un hospital",
+      "slides": [
+        {
+          "items": [
+            "Asistenciales: enfermería, hospitalización, proceso quirúrgico",
+            "Estratégicos: planificación, programas de calidad y mejora",
+            "De apoyo: citas y admisiones, farmacia, laboratorio"
+          ]
+        },
+        {
+          "titulo": "Qué es un proceso",
+          "texto": "Una secuencia organizada de actividades para lograr un objetivo asistencial. Suele centrarse en el paciente e implicar a profesionales de varias disciplinas."
+        }
+      ],
+      "pie": "El proceso quirúrgico es un proceso asistencial, pero depende de los de apoyo para funcionar. #gestionporprocesos",
+      "fuente": { "pagina": 6 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Mejora continua frente a acreditación",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["", "Mejora continua", "Acreditación"],
+            "filas": [
+              ["Idea", "Todo lo que hacemos se puede mejorar", "Nivel mínimo de calidad establecido"],
+              ["Qué evalúa", "Cómo se gestionan los procesos", "Si la estructura cumple ese nivel"],
+              ["Cómo", "Medir y mejorar sin parar", "Métodos de medida y control"]
+            ]
+          }
+        },
+        {
+          "titulo": "Y las normas",
+          "texto": "Documentos de aplicación voluntaria, fruto del consenso y aprobados por un organismo de normalización reconocido, como AENOR. Su cumplimiento se certifica."
+        }
+      ],
+      "pie": "Dos modelos de gestión de la calidad con lógicas distintas: crecer siempre o garantizar un mínimo. #calidad #acreditacion",
+      "fuente": { "pagina": 24 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Gestión por procesos en cinco etapas",
+      "slides": [
+        {
+          "items": [
+            "Selección de los procesos",
+            "Definición del proceso",
+            "Análisis del proceso",
+            "Evaluación del proceso",
+            "Mejora del proceso"
+          ]
+        },
+        {
+          "titulo": "Qué procesos se eligen primero",
+          "items": [
+            "Frecuencia elevada",
+            "Variabilidad conocida",
+            "Impacto en resultados y en costes",
+            "Posibilidades reales de mejora"
+          ]
+        }
+      ],
+      "pie": "Es un ciclo: después de mejorar se vuelve a seleccionar. #gestionporprocesos",
+      "fuente": { "pagina": 32 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "El ciclo PDCA: planificar, hacer, comprobar, actuar",
+      "slides": [
+        {
+          "titulo": "Plan",
+          "texto": "Identificar problemas, formular objetivos, analizar causas y planificar acciones correctoras."
+        },
+        {
+          "titulo": "Do",
+          "texto": "Implantar las acciones y medir los resultados."
+        },
+        {
+          "titulo": "Check",
+          "texto": "Comparar resultados con objetivos, dar feedback y analizar por qué no se cumplió."
+        },
+        {
+          "titulo": "Act",
+          "texto": "Modificar o eliminar las causas de las desviaciones y volver a planificar."
+        }
+      ],
+      "pie": "La herramienta de la evaluación del proceso. Nunca termina: el Act lleva de nuevo al Plan. #pdca #mejoracontinua",
+      "fuente": { "pagina": 35 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Cómo se priorizan y analizan los problemas",
+      "slides": [
+        {
+          "titulo": "Priorizar por",
+          "items": [
+            "Magnitud",
+            "Severidad",
+            "Eficacia de la solución",
+            "Factibilidad de la intervención"
+          ]
+        },
+        {
+          "titulo": "Herramientas",
+          "items": [
+            "Diagrama de Pareto",
+            "Diagrama causa-efecto de Ishikawa",
+            "Técnica del grupo nominal y brainstorming"
+          ]
+        }
+      ],
+      "pie": "Después vienen las medidas correctoras, el rediseño del proceso con protocolos o vías clínicas y la monitorización con indicadores. #ishikawa #pareto",
+      "fuente": { "pagina": 36 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Las tres prioridades de la lista de espera quirúrgica",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["Prioridad", "Plazo", "Ejemplos"],
+            "filas": [
+              ["P-1", "Generalmente < 30 días", "Cáncer operable, isquemia crítica"],
+              ["P-2", "Demora posible con riesgo funcional", "Hernia compleja, cataratas limitantes"],
+              ["P-3", "Generalmente > 180 días", "Juanetes, varices leves"]
+            ]
+          }
+        },
+        {
+          "titulo": "El criterio de P-2",
+          "texto": "La espera no pone en peligro la vida, pero puede deteriorar la función o la calidad de vida, o complicar la cirugía futura."
+        }
+      ],
+      "pie": "La prioridad la marca el impacto del retraso en la salud, no la fecha de entrada. #listadeespera",
+      "fuente": { "pagina": 46 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Quién puede operarse en cirugía mayor ambulatoria",
+      "slides": [
+        {
+          "titulo": "Selección del paciente",
+          "items": [
+            "Sin contraindicaciones mayores: coagulopatías, trastorno psiquiátrico grave",
+            "Autónomo: camina y se alimenta",
+            "Entorno familiar y social adecuado",
+            "Cumple criterios de alta: constantes estables, dolor controlable, sin sangrado"
+          ]
+        },
+        {
+          "titulo": "Por qué compensa",
+          "items": [
+            "Reduce la lista de espera",
+            "Disminuye las estancias",
+            "Optimiza costes y humaniza la recuperación"
+          ]
+        }
+      ],
+      "pie": "La CMA exige seleccionar bien al paciente, la patología, los recursos humanos y las áreas estructurales. #cma #cirugiaambulatoria",
+      "fuente": { "pagina": 50 }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "Qué más cuenta para ordenar la lista de espera",
+      "slides": [
+        {
+          "items": [
+            "A igual prioridad, el orden cronológico de entrada",
+            "Eficiencia: agrupar cirugías similares, como jornadas de cataratas",
+            "Pacientes cerca del límite legal garantizado",
+            "Incentivar la cirugía mayor ambulatoria"
+          ]
+        },
+        {
+          "titulo": "Transparencia",
+          "texto": "Los servicios de salud autonómicos publican periódicamente sus listas: número de pacientes, tiempo medio y desglose por especialidad y hospital."
+        }
+      ],
+      "pie": "La lista de espera es un registro formal de pacientes con cirugía programada indicada. Gestionarla bien es cuestión de equidad. #leq",
+      "fuente": { "pagina": 47 }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "caso",
+      "gancho": "Llegó antes a la lista. ¿Se opera antes?",
+      "escenas": [
+        "Paciente A: juanete, en lista desde hace un año.",
+        "Paciente B: cáncer de colon operable, incluido la semana pasada.",
+        "Solo queda un hueco de quirófano este mes."
+      ],
+      "pregunta": "¿A quién se programa?",
+      "opciones": ["Al paciente A, por antigüedad", "Al paciente B, prioridad 1", "Se sortea"],
+      "c": 1,
+      "explicacion": "La lista no se ordena por llegada sino por gravedad e impacto del retraso. El cáncer operable es prioridad 1, generalmente menos de 30 días. El juanete es prioridad 3.",
+      "fuente": { "pagina": 46 }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "Funcionó en el ensayo. Falla en tu hospital.",
+      "escenas": [
+        "Una técnica logra excelentes resultados en un ensayo con pacientes seleccionados.",
+        "Aplicada a la población general del hospital, los resultados son peores."
+      ],
+      "pregunta": "¿Qué ha fallado?",
+      "opciones": ["La eficacia", "La efectividad", "La eficiencia"],
+      "c": 1,
+      "explicacion": "Eficacia es lograr el efecto en condiciones ideales, como un ensayo. Efectividad, en condiciones reales y en la población. Eficiencia mide los recursos empleados.",
+      "fuente": { "pagina": 5 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Hernia inguinal sin complicaciones. ¿Cirugía ambulatoria?",
+      "escenas": [
+        "Varón de 58 años, autónomo, con hernia inguinal programada.",
+        "Tiene una coagulopatía conocida."
+      ],
+      "pregunta": "¿Es candidato a CMA?",
+      "opciones": ["Sí, la hernia es de CMA", "No: la coagulopatía es contraindicación mayor", "Sí, si vive acompañado"],
+      "c": 1,
+      "explicacion": "Las coagulopatías y las alteraciones psiquiátricas graves son contraindicaciones mayores. Además debe ser autónomo, tener un entorno adecuado y cumplir los criterios de alta.",
+      "fuente": { "pagina": 50 }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "Ya implantaste la mejora. ¿Ahora qué?",
+      "escenas": [
+        "Un servicio detecta muchas suspensiones de quirófano y pone en marcha una medida.",
+        "Tres meses después compara las suspensiones con el objetivo fijado."
+      ],
+      "pregunta": "¿En qué fase del ciclo PDCA está?",
+      "opciones": ["Plan", "Do", "Check", "Act"],
+      "c": 2,
+      "explicacion": "Comparar resultados con objetivos y analizar las causas de no cumplimiento es Check. Después viene Act: corregir las causas de las desviaciones y volver a planificar.",
+      "fuente": { "pagina": 35 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Misma prioridad, dos pacientes, un quirófano.",
+      "escenas": [
+        "Dos pacientes con prioridad 2 y la misma indicación.",
+        "Uno entró en la lista en enero y otro en marzo."
+      ],
+      "pregunta": "¿Qué criterio desempata?",
+      "opciones": ["La fecha de entrada en la lista", "La edad", "El hospital de origen"],
+      "c": 0,
+      "explicacion": "A igualdad de prioridad clínica se respeta el orden cronológico. También pueden adelantarse los pacientes que se acercan al plazo legal garantizado.",
+      "fuente": { "pagina": 47 }
+    }
+  ]
+}

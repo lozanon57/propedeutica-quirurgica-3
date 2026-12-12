@@ -1,0 +1,389 @@
+{
+  "id": "q23",
+  "lite": true,
+  "n": 23,
+  "tema": "Tema 23",
+  "titulo": "Trauma musculoesquelético",
+  "subtitulo": "Hemorragia pélvica, fracturas abiertas, síndrome compartimental, aplastamiento y embolia grasa",
+  "bloque": "trauma",
+  "bloquesTemario": [
+    "Traumatismos"
+  ],
+  "fuente": "Trauma musculoesqueletico 2026.pdf",
+  "glosario": [],
+  "test": [
+    {
+      "q": "En la valoración inicial del politraumatizado según la secuencia XABCDE, el trauma musculoesquelético grave compromete sobre todo una letra concreta. ¿Cuál es y qué dos acciones exige según la clase?",
+      "o": [
+        "La A; asegurar la vía aérea e inmovilizar el cuello",
+        "La B; drenar el tórax y oxigenar",
+        "La C; detener la hemorragia y reponer la volemia",
+        "La E; desnudar al paciente y prevenir la hipotermia"
+      ],
+      "c": 2,
+      "e": [
+        "La vía aérea no es el problema principal de las fracturas de pelvis o de huesos largos.",
+        "La ventilación se ve afectada por el trauma torácico, no por el musculoesquelético.",
+        "La clase señala la C como letra afectada y resume la actuación en detener la hemorragia y reponer la volemia. El trauma musculoesquelético grave es un problema de la C: parar la hemorragia y reponer volemia.",
+        "La exposición permite ver las deformidades, pero no es la letra en la que se juega la vida en estas lesiones."
+      ],
+      "p": 11
+    },
+    {
+      "q": "Varón de 40 años con fractura cerrada diafisaria de fémur tras un accidente de tráfico. ¿Cuánta sangre puede perder en el foco de fractura según la comparación que se muestra en la clase?",
+      "o": [
+        "Hasta 1,5 litros",
+        "Unos 750 ml",
+        "Unos 300 ml",
+        "Más de 4 litros"
+      ],
+      "c": 0,
+      "e": [
+        "La clase compara la hemorragia de una fractura de fémur con una botella de 1,5 litros, suficiente para un shock de clase II-III. Una fractura de fémur puede sangrar 1,5 litros; una de húmero o tibia, unos 750 ml.",
+        "Es la cifra que la clase atribuye a las fracturas de húmero o de tibia, no a la de fémur.",
+        "Subestima la hemorragia; ni siquiera alcanza la cifra que se atribuye a húmero o tibia.",
+        "Sobrestima la pérdida de una fractura femoral aislada, que la clase sitúa en torno a 1,5 litros."
+      ],
+      "p": 22
+    },
+    {
+      "q": "Un estudiante debe definir el síndrome compartimental en el examen oral. ¿Qué definición recoge exactamente lo que explica la clase sobre este cuadro y el lugar donde puede producirse?",
+      "o": [
+        "Necrosis muscular por aplastamiento prolongado de una extremidad",
+        "Oclusión arterial traumática con isquemia distal de la extremidad",
+        "Entrada de grasa medular en la circulación tras una fractura",
+        "Aumento de presión en un compartimento aponeurótico, en cualquier músculo"
+      ],
+      "c": 3,
+      "e": [
+        "Describe el origen del síndrome de aplastamiento y la rabdomiólisis, una entidad distinta.",
+        "Es una lesión vascular, que puede coexistir, pero no define el síndrome compartimental.",
+        "Es la definición de embolia grasa.",
+        "La clase lo define como el aumento de presión dentro de un compartimento musculoesquelético, posible en cualquier músculo contenido en un espacio aponeurótico. Síndrome compartimental: aumento de presión dentro de un compartimento muscular cerrado por aponeurosis, en cualquier localización."
+      ],
+      "p": 34
+    },
+    {
+      "q": "Varón de 55 años rescatado tras quedar seis horas atrapado bajo unos escombros con ambas piernas comprimidas. ¿Qué proceso fisiopatológico produce el síndrome de aplastamiento según la clase?",
+      "o": [
+        "Embolia de grasa medular a pulmón, cerebro y piel",
+        "Hemorragia masiva por lesión de los plexos venosos",
+        "Rabdomiólisis con liberación de mioglobina, CK y potasio",
+        "Infección por anaerobios de los tejidos desvitalizados"
+      ],
+      "c": 2,
+      "e": [
+        "Es el mecanismo de la embolia grasa, propio de las fracturas de huesos largos.",
+        "Corresponde al sangrado de las fracturas de pelvis, no al aplastamiento.",
+        "La clase explica que el aplastamiento produce rabdomiólisis, con paso a la sangre de mioglobina, creatina quinasa y electrolitos como potasio y calcio. Aplastamiento = rabdomiólisis: mioglobina, CK y potasio en sangre, con daño renal y cardíaco.",
+        "Puede complicar heridas contaminadas, pero no es el mecanismo del síndrome."
+      ],
+      "p": 46
+    },
+    {
+      "q": "Mujer de 45 años atropellada. TA 80/50 mmHg, FC 125 lpm, FAST negativo y radiografía con fractura de pelvis en libro abierto. Tras iniciar la reposición de volemia, ¿cuál es la primera medida para controlar la hemorragia pélvica en urgencias?",
+      "o": [
+        "Realizar un packing preperitoneal urgente en quirófano",
+        "Colocar una faja pélvica, dispositivo de fijación no invasivo",
+        "Colocar un fijador externo pélvico en el box de urgencias",
+        "Esperar a la TC con contraste para planificar el tratamiento"
+      ],
+      "c": 1,
+      "e": [
+        "Es una técnica eficaz, pero quirúrgica; no es la primera medida en el box de urgencias.",
+        "La faja pélvica cierra el anillo, reduce el volumen pélvico y se aplica de inmediato en urgencias. Fractura de pelvis con shock: faja pélvica de inmediato; después fijación externa, packing preperitoneal o embolización.",
+        "Es una opción de estabilización posterior, más invasiva que la faja.",
+        "La paciente está inestable; no debe trasladarse a la TC sin controlar antes la hemorragia."
+      ],
+      "p": 14
+    },
+    {
+      "q": "Varón de 28 años, caída de moto, con fractura abierta de tibia y una herida de 4 cm con restos de tierra. Está estable hemodinámicamente. ¿Qué conducta en urgencias se ajusta a la clase?",
+      "o": [
+        "Lavado abundante de la herida en el box de urgencias y cierre primario",
+        "Esperar al traumatólogo sin antibiótico hasta el cultivo",
+        "Antibiótico oral y alta con revisión en consultas",
+        "Antibiótico intravenoso, cubrir con compresas estériles e inmovilizar"
+      ],
+      "c": 3,
+      "e": [
+        "La clase dice expresamente que no se lave en urgencias y no propone cierre primario.",
+        "Retrasar el antibiótico aumenta el riesgo de infección; debe darse por vía intravenosa desde el inicio.",
+        "Una fractura abierta requiere antibiótico intravenoso y valoración urgente por traumatología.",
+        "La clase pauta antibiótico intravenoso, retirada precoz de partículas, no lavar sino tapar con compresas estériles, inmovilizar y avisar al traumatólogo. Fractura abierta: antibiótico intravenoso, retirar la contaminación, no lavar en urgencias, tapar con compresas estériles, inmovilizar y avisar al traumatólogo."
+      ],
+      "p": 29
+    },
+    {
+      "q": "Mujer de 32 años con fractura de cúbito y radio inmovilizada con yeso circular hace 8 horas. Refiere dolor desproporcionado que no cede con analgesia y parestesias en los dedos. ¿Qué debe hacerse en primer lugar?",
+      "o": [
+        "Retirar el yeso, y si persiste el cuadro, fasciotomía",
+        "Elevar el brazo por encima del corazón y aumentar la analgesia",
+        "Pedir una arteriografía antes de decidir",
+        "Cambiar el yeso circular por otro con mejor almohadillado"
+      ],
+      "c": 0,
+      "e": [
+        "La clase indica primero quitar vendajes, yesos o férulas y, si no basta, hacer fasciotomías. Ante sospecha de síndrome compartimental: quitar vendajes y yesos y, si no basta, fasciotomía.",
+        "Retrasa el tratamiento y no elimina la compresión externa que lo está causando.",
+        "El diagnóstico es clínico y la arteriografía no aporta nada urgente.",
+        "Volver a colocar un yeso circular mantiene la compresión; hay que liberar el compartimento."
+      ],
+      "p": 41
+    },
+    {
+      "q": "En un paciente intubado y sedado con fractura de tibia no podemos valorar el dolor desproporcionado. ¿Qué valor de presión intracompartimental apoya el diagnóstico de síndrome compartimental según la clase?",
+      "o": [
+        "Mayor de 10 mmHg",
+        "Mayor de 20 mmHg",
+        "Mayor de 30 mmHg",
+        "Mayor de 70 mmHg"
+      ],
+      "c": 2,
+      "e": [
+        "Es una cifra demasiado baja que solo indicaría una presión algo elevada.",
+        "Es el umbral de hipertensión intracraneal, no el de síndrome compartimental.",
+        "La clase da como umbral diagnóstico una presión compartimental superior a 30 mmHg. Presión intracompartimental superior a 30 mmHg apoya el diagnóstico cuando la clínica no es valorable.",
+        "Está muy por encima del umbral; esperar a esa cifra retrasaría la fasciotomía."
+      ],
+      "p": 40
+    },
+    {
+      "q": "Varón de 60 años liberado tras 10 horas bajo un muro derrumbado. Orina oscura, CK de 45.000 U/l y potasio de 5,6 mEq/l. ¿Qué objetivo de tratamiento inicial plantea la clase?",
+      "o": [
+        "Fasciotomía de ambas piernas como primera medida",
+        "Diálisis inmediata antes de cualquier hidratación",
+        "Hidratar hasta lograr una diuresis de unos 100 ml/hora",
+        "Diuresis objetivo de 30 ml/hora con cristaloides"
+      ],
+      "c": 2,
+      "e": [
+        "La fasciotomía trata el síndrome compartimental; no es el objetivo inicial del aplastamiento.",
+        "La diálisis se reserva para cuando falla el tratamiento; no sustituye a la hidratación.",
+        "La clase pauta hidratación con objetivo de diuresis de 100 ml/hora, corrección electrolítica y diálisis si es necesario. Aplastamiento: hidratar para diuresis de 100 ml/h, corregir electrolitos y dializar si hace falta.",
+        "Es la diuresis de un adulto con perfusión normal; en la rabdomiólisis se busca un flujo mucho mayor."
+      ],
+      "p": 48
+    },
+    {
+      "q": "Mujer de 38 años sin fracturas a la que se practicó ayer una liposucción extensa de abdomen y muslos. A las 30 horas presenta disnea, somnolencia con confusión leve y petequias en la parte alta del tórax. ¿Cuál es el diagnóstico más probable?",
+      "o": [
+        "Tromboembolismo pulmonar por trombosis venosa profunda",
+        "Síndrome de embolia grasa tras lesión de tejidos blandos",
+        "Shock hipovolémico por sangrado de las cánulas",
+        "Reacción tóxica sistémica al anestésico local"
+      ],
+      "c": 1,
+      "e": [
+        "El tromboembolismo produce disnea, pero no explica las petequias ni la confusión como cuadro conjunto.",
+        "La tríada respiratoria, neurológica y cutánea a las 24-48 horas de una liposucción extensa encaja con el síndrome de embolia grasa sin necesidad de fractura. La embolia grasa no exige fractura; también aparece tras quemaduras y lesiones de tejidos blandos como la liposucción.",
+        "Un sangrado suficiente para causar shock daría taquicardia e hipotensión, no petequias en el tórax.",
+        "La toxicidad por anestésico local aparece durante o poco después de la infiltración, no a las 30 horas, y no produce exantema petequial."
+      ],
+      "p": 54
+    },
+    {
+      "q": "En un politraumatizado de 35 años con fractura cerrada de fémur, estable, ¿qué medida se ha asociado en la clase a una menor incidencia del síndrome de embolia grasa?",
+      "o": [
+        "Fijar la fractura en las primeras 24 horas",
+        "Corticoides profilácticos a dosis altas",
+        "Diferir la fijación al menos dos semanas",
+        "Heparina a dosis terapéuticas desde el ingreso"
+      ],
+      "c": 0,
+      "e": [
+        "La clase cita un estudio prospectivo en el que la fijación en 24 horas redujo el síndrome y la experiencia de un centro finlandés en el mismo sentido. La inmovilización rápida y la fijación precoz (24 h) de las fracturas de huesos largos reducen la embolia grasa.",
+        "No se presentan como medida preventiva en la clase.",
+        "Va en sentido contrario a lo que muestran los estudios citados.",
+        "Se usa para prevenir la trombosis, no la embolia grasa."
+      ],
+      "p": 58
+    },
+    {
+      "q": "En un síndrome de aplastamiento, la rabdomiólisis libera mioglobina y electrolitos a la sangre. Según el esquema de la clase, ¿cuáles son las dos complicaciones graves que derivan de ello?",
+      "o": [
+        "Embolia grasa y distrés respiratorio",
+        "Infección de partes blandas y sepsis",
+        "Hemorragia y coagulopatía de consumo",
+        "Fallo renal y arritmia cardíaca"
+      ],
+      "c": 3,
+      "e": [
+        "Son complicaciones de las fracturas de huesos largos, no de la rabdomiólisis.",
+        "Pueden aparecer en tejidos desvitalizados, pero no son las que recoge el esquema.",
+        "No son las complicaciones que la clase atribuye a la rabdomiólisis.",
+        "La mioglobinuria lesiona el riñón y la salida de potasio favorece las arritmias, como muestra el esquema. Rabdomiólisis: mioglobinuria con fallo renal e hiperpotasemia con riesgo de arritmia."
+      ],
+      "p": 47
+    },
+    {
+      "q": "La clase repasa las «5 P» del síndrome compartimental y separa los signos precoces de los tardíos. ¿Qué pareja corresponde a los signos tardíos según las diapositivas?",
+      "o": [
+        "Dolor desproporcionado y parestesias",
+        "Ausencia de pulso y parálisis",
+        "Palidez y parestesias",
+        "Parestesias y parálisis"
+      ],
+      "c": 1,
+      "e": [
+        "Son signos precoces según la clase; precisamente los que deben poner en alerta.",
+        "Las diapositivas señalan el pulso ausente y la parálisis como síntomas tardíos. En la clase, precoces: dolor, palidez y parestesias; tardíos: ausencia de pulso y parálisis.",
+        "La clase marca ambas como precoces.",
+        "Mezcla un signo precoz (parestesias) con uno tardío (parálisis)."
+      ],
+      "p": 39
+    },
+    {
+      "q": "Respecto al diagnóstico y al tratamiento del síndrome de embolia grasa tras una fractura de hueso largo, ¿cuál de las siguientes afirmaciones coincide con lo que se expone en la clase?",
+      "o": [
+        "La heparinización precoz es el tratamiento de elección",
+        "No hay tratamiento específico y las pruebas son inespecíficas",
+        "Los corticoides intravenosos revierten el cuadro",
+        "La resonancia cerebral normal excluye el diagnóstico"
+      ],
+      "c": 1,
+      "e": [
+        "No se presenta ningún tratamiento específico, y la heparina no lo es.",
+        "Las diapositivas dicen que no hay ningún tratamiento y que las pruebas son inespecíficas, por eso se insiste en prevenirla. Embolia grasa: diagnóstico clínico, pruebas inespecíficas, sin tratamiento específico; la clave es la fijación precoz.",
+        "No se ofrece ningún fármaco eficaz en la clase.",
+        "Las pruebas son inespecíficas, de modo que una prueba normal no descarta el cuadro."
+      ],
+      "p": 57
+    },
+    {
+      "q": "Varón de 70 kg con fractura cerrada de ambos fémures. FC 145 lpm, TA 80/45 mmHg, FR 36 rpm, diuresis casi nula y estado letárgico. Usando las cifras de pérdida de la clase, ¿en qué clase de shock hemorrágico se encuentra?",
+      "o": [
+        "Clase I, con pérdida menor de 750 ml",
+        "Clase II, con pérdida de 750-1.500 ml",
+        "Clase III, con pérdida de 1.500-2.000 ml",
+        "Clase IV, con pérdida de 2.000 ml o más"
+      ],
+      "c": 3,
+      "e": [
+        "La clase I tiene constantes normales; este paciente está hipotenso y letárgico.",
+        "La clase II mantiene la tensión arterial normal y solo produce ansiedad leve.",
+        "La clase III da hipotensión y confusión, pero no la diuresis insignificante ni el letargo de este paciente.",
+        "Dos fémures pueden sangrar hasta 3 litros, y FC >140, hipotensión, FR 35, diuresis insignificante y letargo corresponden a la clase IV. Cada fémur puede sangrar 1,5 litros: una fractura bilateral basta para un shock de clase IV (≥2.000 ml, >40 %)."
+      ],
+      "p": 23
+    }
+  ],
+  "cortas": [
+    {
+      "q": "La fractura de pelvis puede provocar una hemorragia que compromete la vida. Según las imágenes anatómicas de la clase, ¿de qué tres fuentes procede el sangrado? Responda en un máximo de veinte palabras.",
+      "r": "Sangrado arterial de ramas de la ilíaca interna, venoso de los plexos pélvicos y del hueso esponjoso fracturado.",
+      "k": [
+        [
+          "arterial"
+        ],
+        [
+          "venos"
+        ],
+        [
+          "hueso"
+        ]
+      ],
+      "e": "La clase plantea por qué una fractura de pelvis puede sangrar hasta comprometer la vida y responde con tres imágenes sucesivas. La primera muestra la red arterial de la pelvis, con la ilíaca interna y sus ramas glúteas, obturatriz y sacras; la segunda, los grandes plexos venosos pélvicos, de baja presión y difíciles de controlar; la tercera, el hueso esponjoso fracturado, con sus cavidades vasculares. Las tres fuentes sangran a la vez en el espacio retroperitoneal, lo que explica que el trauma musculoesquelético afecte sobre todo a la letra C de la secuencia XABCDE. De este conocimiento se derivan los métodos de control escalonados: faja pélvica, fijación externa, packing preperitoneal y angioembolización. Se considera acertada la respuesta que recoja las tres fuentes: arterial, venosa y ósea.",
+      "max": 24,
+      "p": 8
+    },
+    {
+      "q": "Toda fractura de un politraumatizado debe inmovilizarse cuanto antes. Según la clase, ¿por qué inmovilizamos las fracturas? Cite los tres motivos en un máximo de veinte palabras.",
+      "r": "Previene nuevas lesiones y sangrados, restaura o mantiene la perfusión y alivia el dolor.",
+      "k": [
+        [
+          "sangrad"
+        ],
+        [
+          "perfusion"
+        ],
+        [
+          "dolor"
+        ]
+      ],
+      "e": "La clase dedica dos diapositivas a justificar la inmovilización. En la primera explica que inmovilizar previene nuevas lesiones y sangrados, porque los fragmentos móviles desgarran vasos y partes blandas; restaura o mantiene la perfusión de la extremidad, al alinear el miembro y liberar los vasos acodados; y alivia el dolor, lo que además facilita la exploración y el traslado. En la segunda lo resume en tres verbos: disminuir el sangrado, disminuir el dolor y disminuir la lesión. La inmovilización forma parte también del tratamiento de las fracturas abiertas y, según la clase, la estabilización temprana de los huesos largos se asocia a menos embolia grasa. Se considera acertada la respuesta que recoja la reducción del sangrado, la conservación de la perfusión y el alivio del dolor.",
+      "max": 24,
+      "p": 30
+    },
+    {
+      "q": "El síndrome compartimental puede aparecer en contextos clínicos muy distintos. Enumere, en un máximo de veinte palabras, las cinco causas principales que recoge la clase.",
+      "r": "Fractura de tibia, cúbito y radio; vendajes o yesos apretados; quemaduras; ejercicio excesivo; reperfusión.",
+      "k": [
+        [
+          "tibia"
+        ],
+        [
+          "apretado"
+        ],
+        [
+          "quemadura"
+        ],
+        [
+          "ejercici"
+        ],
+        [
+          "reperfusion"
+        ]
+      ],
+      "e": "La clase define el síndrome compartimental como el aumento de la presión dentro de un compartimento musculoesquelético, que puede ocurrir en cualquier músculo contenido en un espacio aponeurótico. Las causas encajan en dos mecanismos: el aumento del contenido por sangrado o edema, como en las fracturas de tibia, cúbito y radio, las quemaduras, el ejercicio excesivo o la reperfusión tras una isquemia, y la disminución del tamaño del compartimento, como ocurre con los vendajes o yesos muy apretados. Conocerlas permite sospechar el cuadro en pacientes que no han sufrido una fractura, como el deportista o el quemado. Se considera acertada la respuesta que recoja las fracturas de tibia o antebrazo, los vendajes o yesos apretados, las quemaduras, el ejercicio excesivo y la reperfusión.",
+      "max": 24,
+      "p": 36
+    },
+    {
+      "q": "Tras una fractura de hueso largo puede aparecer un síndrome de embolia grasa. ¿En qué plazo suele presentarse y qué tres sistemas afecta clásicamente? Responda en un máximo de veinte palabras.",
+      "r": "Entre 24 y 48 horas tras el trauma, con afectación respiratoria, neurológica y dermatológica.",
+      "k": [
+        [
+          "48 hora"
+        ],
+        [
+          "respiratori"
+        ],
+        [
+          "neurologic"
+        ]
+      ],
+      "e": "La clase explica que la embolia grasa ocurre cuando la grasa entra en la circulación y puede producir o no manifestaciones clínicas. Generalmente sigue a fracturas de huesos largos y, con menos frecuencia, a quemaduras o lesiones de tejidos blandos como la liposucción. Los signos se presentan dentro de las 24 a 48 horas posteriores al traumatismo y afectan clásicamente a tres sistemas: el respiratorio, desde dificultad respiratoria hasta insuficiencia respiratoria fulminante; el neurológico, desde confusión leve transitoria y somnolencia hasta el coma; y el dermatológico, con una erupción petequial. Las pruebas complementarias son inespecíficas y no hay tratamiento específico. Se considera acertada la respuesta que recoja el plazo de 24 a 48 horas y la afectación respiratoria y neurológica, y suma valor que mencione la piel.",
+      "max": 24,
+      "p": 55
+    }
+  ],
+  "largas": [
+    {
+      "q": "Varón de 25 años con fractura cerrada de tibia inmovilizada con un yeso circular. Diez horas después refiere dolor intenso, que no cede con analgesia y es desproporcionado para la lesión. Exponga, en un máximo de 350 palabras, el síndrome compartimental: definición y localización, mecanismo, causas principales, clínica con los signos precoces y tardíos que destaca la clase, diagnóstico y tratamiento, y la consecuencia de reconocerlo tarde.",
+      "guia": "Escribe primero tu respuesta (máximo 350 palabras) y después compárala con la respuesta modelo y la rúbrica.",
+      "modelo": "El síndrome compartimental es el aumento de la presión dentro de un compartimento musculoesquelético. Puede producirse en cualquier músculo contenido en un espacio aponeurótico, aunque es típico de la pierna y del antebrazo. La fascia que envuelve el compartimento es poco distensible, de modo que la presión sube por dos mecanismos: el aumento del contenido, por sangrado o edema dentro del compartimento muscular, y la disminución del tamaño del compartimento, como ocurre bajo un vendaje o un yeso apretado. Cuando la presión supera la de perfusión capilar, el músculo y el nervio sufren isquemia. Las causas principales son las fracturas de tibia, cúbito y radio, los vendajes o yesos muy apretados, las quemaduras, el ejercicio excesivo y la reperfusión tras una isquemia. Este paciente reúne dos de ellas: la fractura de tibia y el yeso circular. La clínica se resume en las cinco P: dolor, palidez, pulso ausente, parestesias y parálisis. El síntoma guía es el dolor desproporcionado para la lesión, que no cede con analgesia, y las parestesias deben poner en alerta. El pulso ausente y la parálisis son signos tardíos: esperar a que aparezcan supone llegar tarde, y un pulso palpable no descarta el cuadro. El diagnóstico es clínico, basado en el dolor desproporcionado. Cuando la exploración no es fiable, como en el paciente intubado, sedado o con bajo nivel de conciencia, se recurre a la medición de la presión del compartimento con un dispositivo de aguja; una presión superior a 30 mmHg apoya el diagnóstico. El tratamiento consta de dos pasos que no deben retrasarse. Primero hay que retirar vendajes compresivos, yesos o férulas, abriendo el yeso en toda su longitud. Si el cuadro persiste, se realizan fasciotomías, que en la pierna se hacen con dos incisiones largas, una lateral y otra medial a la tibia, para descomprimir los cuatro compartimentos; las heridas se dejan abiertas y se cierran de forma diferida. Si se reconoce tarde, el síndrome compartimental conduce a necrosis muscular y nerviosa y puede acabar en la pérdida de la extremidad.",
+      "rubrica": [
+        {
+          "c": "Define el síndrome compartimental como aumento de presión dentro de un compartimento musculoesquelético, en cualquier músculo contenido en un espacio aponeurótico",
+          "p": 1.7
+        },
+        {
+          "c": "Explica los dos mecanismos: aumento de contenido por sangrado o edema y disminución del tamaño del compartimento",
+          "p": 1.7
+        },
+        {
+          "c": "Enumera las causas principales: fracturas de tibia y antebrazo, vendajes o yesos apretados, quemaduras, ejercicio excesivo y reperfusión",
+          "p": 0.8
+        },
+        {
+          "c": "Describe la clínica con el dolor desproporcionado y las parestesias como signos de alarma y el pulso ausente y la parálisis como signos tardíos",
+          "p": 1.7
+        },
+        {
+          "c": "Establece que el diagnóstico es clínico y que, si la exploración no es fiable, se mide la presión del compartimento, con un umbral superior a 30 mmHg",
+          "p": 1.7
+        },
+        {
+          "c": "Indica el tratamiento en dos pasos: retirar vendajes, yesos o férulas y, si persiste, fasciotomías",
+          "p": 1.7
+        },
+        {
+          "c": "Señala que el reconocimiento tardío puede acabar en la pérdida de la extremidad",
+          "p": 0.7
+        }
+      ],
+      "p": 34
+    }
+  ]
+}

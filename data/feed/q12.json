@@ -1,0 +1,403 @@
+{
+  "id": "q12",
+  "emoji": "🫀",
+  "bio": "Cuando falla la bomba. Swan-Ganz, drogas vasoactivas, asistencias mecánicas, sueros, coloides y hemoderivados.",
+  "historias": [
+    {
+      "titulo": "El shock cardiogénico, en dos cifras",
+      "dato": "< 1,8",
+      "texto": "Índice cardiaco menor de 1,8 l/min/m² y presión capilar pulmonar mayor de 18 mmHg, con hipotensión y mala perfusión periférica.",
+      "fuente": {
+        "pagina": 15
+      }
+    },
+    {
+      "titulo": "La causa más frecuente",
+      "texto": "El infarto agudo de miocardio. Sus complicaciones mecánicas, como la rotura del septo o del aparato mitral, son una urgencia quirúrgica.",
+      "fuente": {
+        "pagina": 19
+      }
+    },
+    {
+      "titulo": "La piel también se mide",
+      "dato": "0,75 °C",
+      "texto": "En sanos, la diferencia entre temperatura central y periférica no supera 0,75 °C. Un gradiente muy alto indica mala perfusión y peor pronóstico.",
+      "fuente": {
+        "pagina": 30
+      }
+    },
+    {
+      "titulo": "Una bomba no da más de lo que recibe",
+      "texto": "Primera premisa de la asistencia mecánica: el dispositivo nunca tiene problemas para vaciarse. Lo crucial es que se llene.",
+      "fuente": {
+        "pagina": 50
+      }
+    },
+    {
+      "titulo": "Lo que hay en una bolsa de sangre",
+      "dato": "450 ml",
+      "texto": "Una unidad de sangre total: 200 ml de hematíes y 250 ml de plasma, con anticoagulante CPDA-1 a base de citrato, fosfato, dextrosa y adenina.",
+      "fuente": {
+        "pagina": 68
+      }
+    },
+    {
+      "titulo": "Plasma fresco, con prisa",
+      "dato": "6 h",
+      "texto": "Se congela a -30 °C en las 6 horas siguientes a la donación y conserva todos los factores de coagulación. Si se tarda más, es solo plasma.",
+      "fuente": {
+        "pagina": 69
+      }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "concepto",
+      "titulo": "El círculo vicioso del corazón que falla",
+      "slides": [
+        {
+          "items": [
+            "Cae el gasto cardiaco y la presión arterial",
+            "Se riega peor el propio miocardio",
+            "El corazón se contrae peor",
+            "El gasto y la presión caen todavía más"
+          ]
+        },
+        {
+          "titulo": "Y la compensación empeora",
+          "texto": "Las resistencias sistémicas suben, aumenta la poscarga y el corazón tiene que vencer más presión. Si sube la PCP, aparece edema de pulmón e hipoxia."
+        }
+      ],
+      "pie": "En estadios leves, fármacos que mejoran la contracción. En los graves, un sistema mecánico que restituya el gasto. #shockcardiogenico",
+      "fuente": {
+        "pagina": 17
+      }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Neumotórax a tensión o taponamiento",
+      "slides": [
+        {
+          "tabla": {
+            "cols": [
+              "",
+              "Neumotórax a tensión",
+              "Taponamiento"
+            ],
+            "filas": [
+              [
+                "Yugulares",
+                "Distendidas",
+                "Distendidas"
+              ],
+              [
+                "Auscultación",
+                "Sin ruidos respiratorios",
+                "Tonos cardiacos apagados"
+              ],
+              [
+                "Otros signos",
+                "Hiperresonancia, tráquea desviada",
+                "Pulso paradójico, Kussmaul"
+              ]
+            ]
+          }
+        },
+        {
+          "titulo": "La tríada de Beck",
+          "texto": "Hipotensión, distensión yugular y tonos cardiacos apagados. El pulso paradójico es una caída de la sistólica de 10 mmHg o más en la inspiración."
+        }
+      ],
+      "pie": "Los dos bloquean el retorno y los dos necesitan tratamiento inmediato. El neumotórax a tensión, descompresión ya. #taponamiento #neumotorax",
+      "fuente": {
+        "pagina": 22
+      }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Qué mide un catéter de Swan-Ganz",
+      "slides": [
+        {
+          "items": [
+            "Presión venosa central",
+            "Presión de arteria pulmonar",
+            "Presión capilar pulmonar o de enclavamiento",
+            "Gasto cardiaco por termodilución",
+            "Resistencias vasculares sistémicas y pulmonares"
+          ]
+        },
+        {
+          "titulo": "Y además",
+          "texto": "Permite sacar sangre venosa mixta para calcular el consumo de oxígeno. El transporte de oxígeno depende del gasto, la hemoglobina y la saturación."
+        }
+      ],
+      "pie": "El resto de la monitorización básica: presión arterial invasiva por la radial o la humeral, ECG continuo y diuresis por sonda. #monitorizacion",
+      "fuente": {
+        "pagina": 25
+      }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Drogas vasoactivas: qué toca cada una",
+      "slides": [
+        {
+          "tabla": {
+            "cols": [
+              "Fármaco",
+              "Frecuencia y contractilidad",
+              "Poscarga"
+            ],
+            "filas": [
+              [
+                "Dopamina",
+                "Más frecuencia, más contracción",
+                "Sube o no cambia"
+              ],
+              [
+                "Dobutamina",
+                "Sobre todo contracción",
+                "No cambia o baja"
+              ],
+              [
+                "Isoproterenol",
+                "Ambas muy aumentadas",
+                "Baja"
+              ],
+              [
+                "Nitroprusiato",
+                "Contractilidad sin cambios",
+                "Baja mucho"
+              ],
+              [
+                "Nitroglicerina",
+                "Contractilidad sin cambios",
+                "Baja; sobre todo precarga"
+              ]
+            ]
+          }
+        },
+        {
+          "titulo": "Los que se reservan",
+          "texto": "Noradrenalina, solo en vasodilatación extrema. Adrenalina, para el shock anafiláctico y la parada. Isoproterenol, muy restringido por taquicardia y arritmias."
+        }
+      ],
+      "pie": "La dobutamina es el inotrópico por excelencia: beta-1 con gran efecto sobre la contracción. #farmacologia #inotropicos",
+      "fuente": {
+        "pagina": 38
+      }
+    },
+    {
+      "tipo": "numero",
+      "titulo": "Por cada litro perdido, tres de cristaloide",
+      "slides": [
+        {
+          "texto": "Alrededor del 75 % del cristaloide infundido pasa al espacio intersticial. Por eso hay que dar el triple de la volemia perdida."
+        },
+        {
+          "titulo": "Cuál elegir",
+          "items": [
+            "Primera opción: Ringer lactato",
+            "Si no hay, suero salino fisiológico",
+            "Nunca glucosado para expandir: actúa como agua libre"
+          ]
+        }
+      ],
+      "pie": "El Ringer lactato además alcaliniza: el hígado convierte el lactato en bicarbonato. #fluidoterapia #cristaloides",
+      "fuente": {
+        "pagina": 62
+      }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Cristaloides o coloides",
+      "slides": [
+        {
+          "tabla": {
+            "cols": [
+              "",
+              "Cristaloides",
+              "Coloides"
+            ],
+            "filas": [
+              [
+                "Peso molecular",
+                "Bajo, difunden",
+                "Más de 10.000"
+              ],
+              [
+                "A favor",
+                "Reponen también el intersticio",
+                "Expanden más rápido el vaso"
+              ],
+              [
+                "Ejemplos",
+                "Salino, Ringer lactato",
+                "Gelatinas, HES, dextranos, albúmina"
+              ]
+            ]
+          }
+        },
+        {
+          "titulo": "El veredicto",
+          "texto": "La mayoría de los estudios no han demostrado ventajas de los coloides sobre los cristaloides."
+        }
+      ],
+      "pie": "Dato de examen: el hidroxietilalmidón sube la amilasa en plasma y puede confundirse con una pancreatitis. #coloides",
+      "fuente": {
+        "pagina": 67
+      }
+    },
+    {
+      "tipo": "error",
+      "titulo": "Cosas que no hay que olvidar de los coloides",
+      "slides": [
+        {
+          "items": [
+            "El dextrano 40 expande casi el doble, pero dura unos 90 minutos",
+            "Los dextranos tienen la mayor tasa de reacciones adversas",
+            "La albúmina es el mejor expansor teórico, pero cara",
+            "La albúmina purificada no se usa para reponer la volemia inicial"
+          ]
+        },
+        {
+          "titulo": "Reacciones graves",
+          "texto": "Las soluciones coloides causan aproximadamente una reacción grave por cada 5.000 infusiones."
+        }
+      ],
+      "pie": "El dextrano, por otro lado, previene complicaciones tromboembólicas. #coloides #fluidoterapia",
+      "fuente": {
+        "pagina": 65
+      }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Complicaciones de la transfusión",
+      "slides": [
+        {
+          "titulo": "Inmunológicas",
+          "items": [
+            "Hemolítica inmediata por incompatibilidad ABO",
+            "Hemolítica tardía, días después",
+            "No hemolítica, por anticuerpos antileucocitarios"
+          ]
+        },
+        {
+          "titulo": "De la transfusión masiva",
+          "items": [
+            "Trombocitopenia",
+            "Hipocalcemia",
+            "Hipotermia"
+          ]
+        }
+      ],
+      "pie": "La hemolítica inmediata da fiebre, escalofríos y dolor torácico y lumbar en el paciente despierto; en el anestesiado, sangrado difuso en el campo. #transfusion",
+      "fuente": {
+        "pagina": 71
+      }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "Tu propia sangre, cuatro formas de devolvértela",
+      "slides": [
+        {
+          "items": [
+            "Autóloga recogida días o meses antes de una cirugía programada",
+            "Hemodilución perioperatoria",
+            "Intraoperatoria: se aspira del campo y se reinfunde",
+            "Postoperatoria: la que sale por los drenajes"
+          ]
+        },
+        {
+          "titulo": "No es inocua",
+          "texto": "La intraoperatoria puede dar hemólisis, trastornos de la coagulación y embolia gaseosa."
+        }
+      ],
+      "pie": "La hemodilución busca que, si hay sangrado, se pierda sobre todo plasma o su sustituto y no hematíes. #autotransfusion",
+      "fuente": {
+        "pagina": 73
+      }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "caso",
+      "gancho": "Dolor torácico, 35 lpm y extremidades frías.",
+      "escenas": [
+        "Varón de 62 años, fumador e hipertenso, con dolor torácico y disnea.",
+        "Obnubilado, ingurgitación yugular y crepitantes hasta campos medios.",
+        "ECG: bloqueo AV completo y elevación del ST en cara inferior."
+      ],
+      "pregunta": "¿Cuál es el diagnóstico?",
+      "opciones": [
+        "Shock séptico",
+        "Shock cardiogénico por infarto inferior",
+        "Shock hipovolémico",
+        "Neumotórax a tensión"
+      ],
+      "c": 1,
+      "explicacion": "Infarto inferior con disfunción biventricular, FEVI del 10 % y edema agudo de pulmón: shock cardiogénico. El plan incluyó ventilación mecánica, revascularización percutánea urgente y soporte circulatorio mecánico.",
+      "fuente": {
+        "pagina": 10
+      }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "Hipovolemia: glucosado al 5 % para llenar el vaso.",
+      "escenas": [
+        "Paciente hipotenso tras una hemorragia.",
+        "Alguien cuelga un suero glucosado al 5 % para reponer volumen."
+      ],
+      "pregunta": "¿Por qué es mala elección?",
+      "opciones": [
+        "Porque es hipertónico",
+        "Porque actúa como agua libre y no expande el plasma",
+        "Porque produce acidosis"
+      ],
+      "c": 1,
+      "explicacion": "El glucosado al 5 % se reparte enseguida entre espacio intravascular y extravascular: es agua libre. Para la reposición inicial se prefiere Ringer lactato o, si no hay, salino fisiológico.",
+      "fuente": {
+        "pagina": 62
+      }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Postoperatorio con amilasa alta. ¿Pancreatitis?",
+      "escenas": [
+        "Paciente operado que recibió varios litros de hidroxietilalmidón.",
+        "Al día siguiente, la amilasa sale elevada.",
+        "Abdomen sin dolor ni defensa."
+      ],
+      "pregunta": "¿Qué explica la amilasa?",
+      "opciones": [
+        "Pancreatitis postoperatoria",
+        "El propio HES, que eleva la amilasa",
+        "Insuficiencia renal aguda"
+      ],
+      "c": 1,
+      "explicacion": "El hidroxietilalmidón deriva de la amilopectina y eleva la amilasa plasmática. Hay que tenerlo en cuenta para no diagnosticar por error una pancreatitis.",
+      "fuente": {
+        "pagina": 64
+      }
+    },
+    {
+      "tipo": "mito",
+      "gancho": "Una asistencia ventricular bombea lo que haga falta.",
+      "escenas": [
+        "Paciente con un dispositivo de asistencia izquierda.",
+        "El flujo cae aunque se sube la velocidad de la bomba.",
+        "El ventrículo derecho funciona mal."
+      ],
+      "pregunta": "¿Por qué no aumenta el flujo?",
+      "opciones": [
+        "La bomba está rota",
+        "Una bomba no puede dar más flujo del que recibe",
+        "Falta anticoagulación"
+      ],
+      "c": 1,
+      "explicacion": "El llenado del dispositivo izquierdo depende del flujo derecho. Todas las bombas, naturales y artificiales, son interdependientes: si no llega sangre, no hay flujo que dar.",
+      "fuente": {
+        "pagina": 51
+      }
+    }
+  ]
+}

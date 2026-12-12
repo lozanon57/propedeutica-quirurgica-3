@@ -1,0 +1,377 @@
+{
+  "id": "q14",
+  "lite": true,
+  "n": 14,
+  "tema": "Tema 14",
+  "titulo": "Infecciones de piel y tejidos blandos",
+  "subtitulo": "Absceso, celulitis, fascitis necrotizante y gangrena gaseosa: diagnóstico y desbridamiento",
+  "bloque": "infeccion",
+  "bloquesTemario": [
+    "Infección quirúrgica"
+  ],
+  "fuente": "INFECCION PIEL Y TEJIDOS BLANDOS 2026.pdf",
+  "glosario": [],
+  "test": [
+    {
+      "q": "En la clase se distinguen dos formas clínicas de la infección quirúrgica local según la interacción entre microorganismo y huésped. ¿Qué característica define al absceso frente al flemón?",
+      "o": [
+        "Es un proceso difuso con predominio de la infiltración y la necrosis",
+        "Es una colección supurada delimitada por una pseudocápsula",
+        "Carece de pus y su exudado es rico en fibrina",
+        "Se extiende libremente por el tejido conjuntivo entre órganos"
+      ],
+      "c": 1,
+      "e": [
+        "Describe el flemón, con predominio de los fenómenos infiltrativos y la necrosis.",
+        "La pseudocápsula que delimita la colección de pus define el absceso. Absceso: colección de pus localizada y delimitada por pseudocápsula, que precisa drenaje; flemón: difuso y mal delimitado.",
+        "El exudado rico en fibrina y la ausencia de colección corresponden al flemón.",
+        "La difusión por el tejido conjuntivo entre órganos y tejidos es propia del flemón."
+      ],
+      "p": 15
+    },
+    {
+      "q": "Niño de 6 años con lesiones eritematosas pruriginosas alrededor de la nariz y la boca que supuran y se recubren de una costra amarillenta de color miel. Según la clase, ¿qué cuadro presenta?",
+      "o": [
+        "Ectima",
+        "Foliculitis",
+        "Erisipela",
+        "Impétigo"
+      ],
+      "c": 3,
+      "e": [
+        "El ectima es el impétigo profundo, con úlceras en sacabocados y costras gruesas de color amarronado.",
+        "La foliculitis es la infección del folículo piloso con lesiones de menos de 5 mm, con o sin pústulas.",
+        "La erisipela forma placas brillantes e induradas de bordes bien definidos, con fiebre alta.",
+        "La costra color miel es característica del impétigo. Costra amarillenta color miel en zonas expuestas: impétigo, por estreptococo del grupo A o Staphylococcus aureus."
+      ],
+      "p": 25
+    },
+    {
+      "q": "Mujer de 70 años con fiebre alta y escalofríos y una placa en la pierna brillante, elevada, indurada y dolorosa, de bordes geográficos bien definidos, con linfangitis. ¿Cuál es el agente causal señalado en la clase?",
+      "o": [
+        "Streptococcus betahemolítico del grupo A",
+        "Staphylococcus aureus resistente a meticilina",
+        "Pasteurella multocida",
+        "Clostridium perfringens"
+      ],
+      "c": 0,
+      "e": [
+        "La clase atribuye la erisipela al estreptococo betahemolítico del grupo A. Erisipela: placa de bordes bien definidos en cara o piernas, con fiebre alta, causada por estreptococo betahemolítico del grupo A.",
+        "El Staphylococcus aureus resistente a meticilina se relaciona con otras celulitis, no con la erisipela típica.",
+        "Pasteurella multocida se sospecha tras mordedura o arañazo de perro o gato.",
+        "Clostridium perfringens causa la gangrena gaseosa, con crepitación y mionecrosis."
+      ],
+      "p": 34
+    },
+    {
+      "q": "Ante una infección necrosante de partes blandas ya diagnosticada en un paciente con signos de sepsis, ¿cuál es, según la clase, el pilar del tratamiento cuyo retraso aumenta la mortalidad?",
+      "o": [
+        "Antibioterapia oral frente a grampositivos con seguimiento estrecho",
+        "Punción-aspiración diagnóstica y espera de cultivos",
+        "Drenaje percutáneo guiado por ecografía",
+        "Desbridamiento quirúrgico urgente y agresivo del tejido necrótico"
+      ],
+      "c": 3,
+      "e": [
+        "El tratamiento oral frente a grampositivos es apropiado en la infección leve, no en la necrosante.",
+        "La espera de cultivos no debe demorar la cirugía; las muestras se toman durante el desbridamiento.",
+        "Estas infecciones no se asocian a abscesos drenables, por lo que el drenaje percutáneo no controla el foco.",
+        "Es el pilar del tratamiento. Infección necrosante: desbridamiento quirúrgico urgente y agresivo; cada hora de retraso aumenta la mortalidad."
+      ],
+      "p": 52
+    },
+    {
+      "q": "Mujer de 38 años consulta por eritema, calor, dolor y edema de bordes mal delimitados en el dorso de la mano, 24 horas después de que la arañara su gato. Según la clase, ¿qué microorganismo debe sospecharse específicamente?",
+      "o": [
+        "Streptococcus pyogenes",
+        "Clostridium perfringens",
+        "Pasteurella multocida",
+        "Especies del grupo Vibrio"
+      ],
+      "c": 2,
+      "e": [
+        "Streptococcus pyogenes es causa frecuente de celulitis en general, pero el antecedente animal orienta a otro germen.",
+        "Clostridium perfringens produce gangrena gaseosa tras heridas profundas con tejidos desvitalizados.",
+        "Es la sospecha específica tras el contacto con perro o gato. Celulitis tras mordedura o arañazo de perro o gato: pensar en Pasteurella multocida.",
+        "Vibrio se cita como causa posible de fascitis necrosante, no de celulitis tras arañazo."
+      ],
+      "p": 33
+    },
+    {
+      "q": "Varón de 64 años, diabético y bebedor, con fiebre sin foco claro y dolor perineal y escrotal desproporcionado a unas lesiones cutáneas leves. La exploración quirúrgica muestra necrosis de la fascia con flora mixta. ¿Qué cuadro presenta?",
+      "o": [
+        "Fascitis necrotizante tipo I",
+        "Fascitis necrotizante tipo II estreptocócica",
+        "Gangrena sinergística de Meleney",
+        "Gangrena gaseosa clostridiana"
+      ],
+      "c": 0,
+      "e": [
+        "La tipo I, de flora mixta y más circunscrita a la fascia, es la más frecuente, cursa con dolor desproporcionado y fiebre sin claro origen, se asocia a diabetes y alcoholismo, y su forma perineal es la gangrena de Fournier. Fascitis necrotizante tipo I: flora mixta, diabéticos y alcohólicos, dolor desproporcionado; en el periné es la gangrena de Fournier.",
+        "La tipo II se debe a Streptococcus pyogenes, afecta a jóvenes sanos y destruye todo el espesor en pocas horas.",
+        "La gangrena de Meleney es subaguda y aparece sobre heridas quirúrgicas o colostomías.",
+        "La gangrena gaseosa es una mionecrosis."
+      ],
+      "p": 42
+    },
+    {
+      "q": "Varón sano de 22 años que, tras una varicela tratada con antiinflamatorios no esteroideos, presenta en pocas horas destrucción extensa de los tejidos blandos de un muslo, hipotensión y fallo multiorgánico. ¿Qué cuadro y agente son los más probables?",
+      "o": [
+        "Fascitis tipo I por flora mixta aerobia y anaerobia",
+        "Celulitis necrotizante por enterobacterias y Bacteroides",
+        "Gangrena sinergística de Meleney por Staphylococcus aureus",
+        "Fascitis necrotizante tipo II por Streptococcus pyogenes"
+      ],
+      "c": 3,
+      "e": [
+        "La tipo I es de flora mixta y aparece en diabéticos o alcohólicos.",
+        "La celulitis necrotizante se relaciona con cirugías como colecistectomía, colectomía o histerectomía.",
+        "La gangrena de Meleney es subaguda y posquirúrgica.",
+        "Edad, ausencia de comorbilidad, varicela, AINE y evolución en horas encajan con la tipo II. Joven sano, infección vírica o AINE y destrucción en horas: fascitis necrotizante tipo II por Streptococcus pyogenes."
+      ],
+      "p": 42
+    },
+    {
+      "q": "Varón de 35 años con fractura abierta de pierna y tejidos desvitalizados. A las 48 horas presenta edema con exudado espumoso, crepitación, bullas de contenido negruzco, taquicardia, anemia hemolítica y poca fiebre. Además del desbridamiento quirúrgico, ¿qué antibioterapia recoge la clase?",
+      "o": [
+        "Cloxacilina oral en monoterapia prolongada",
+        "Penicilina G, clindamicina y metronidazol",
+        "Vancomicina y daptomicina intravenosas",
+        "Amoxicilina-clavulánico oral"
+      ],
+      "c": 1,
+      "e": [
+        "La cloxacilina oral es insuficiente y no cubre bien los clostridios.",
+        "La clase indica penicilina G, clindamicina y metronidazol, con desbridamiento e incluso amputación. Gangrena gaseosa: Clostridium perfringens tras herida con tejido desvitalizado; penicilina G, clindamicina y metronidazol, más desbridamiento.",
+        "Vancomicina y daptomicina cubren grampositivos resistentes, pero no son la pauta recogida.",
+        "El tratamiento oral es propio de infecciones leves."
+      ],
+      "p": 46
+    },
+    {
+      "q": "Dos semanas después de una colostomía, una paciente presenta una lesión cutánea dolorosa alrededor del estoma con tres zonas concéntricas: un halo externo eritematoso, uno intermedio violáceo y una zona central negra de necrosis. ¿Qué diagnóstico sugiere esta morfología?",
+      "o": [
+        "Ectima (impétigo profundo)",
+        "Gangrena gaseosa clostridiana",
+        "Gangrena sinergística de Meleney",
+        "Ántrax por confluencia de forúnculos"
+      ],
+      "c": 2,
+      "e": [
+        "El ectima forma pequeñas úlceras en sacabocados con costra amarronada.",
+        "La gangrena gaseosa evoluciona en menos de 3 días con crepitación y exudado espumoso.",
+        "Los tres halos concéntricos sobre una colostomía son típicos, y el tratamiento exige extirpar el halo necrótico y el violáceo. Meleney: celulitis necrosante subaguda posquirúrgica con tres halos (eritema, cianosis, necrosis); se extirpan el negro y el violáceo.",
+        "El ántrax es la confluencia de varios forúnculos con drenaje por múltiples folículos."
+      ],
+      "p": 38
+    },
+    {
+      "q": "Mujer de 29 años, obesa y fumadora, con nódulos dolorosos recurrentes en ambas axilas e ingles desde hace meses, que se abscesifican y alternan con áreas de cicatrización. Según la clase, ¿cuál es el punto de partida de esta enfermedad?",
+      "o": [
+        "Infección primaria de las glándulas sudoríparas apocrinas",
+        "Colonización crónica por Staphylococcus aureus",
+        "Oclusión de la porción infundibular del folículo piloso",
+        "Infección estreptocócica del tejido celular subcutáneo"
+      ],
+      "c": 2,
+      "e": [
+        "La implicación de las glándulas sudoríparas es secundaria, no el origen.",
+        "La infección es un factor de riesgo, pero no la causa primaria.",
+        "La oclusión folicular inicia la enfermedad. Hidrosadenitis: enfermedad crónica por oclusión del infundíbulo folicular, no infecciosa en su origen; las glándulas sudoríparas se afectan de forma secundaria.",
+        "No es una celulitis estreptocócica; cursa con nódulos crónicos."
+      ],
+      "p": 30
+    },
+    {
+      "q": "En la clase se describen varias infecciones del folículo piloso. ¿Cómo se denomina la unión de varios forúnculos en una masa inflamatoria con drenaje purulento a través de varios folículos?",
+      "o": [
+        "Ántrax",
+        "Foliculitis",
+        "Ectima",
+        "Hidrosadenitis"
+      ],
+      "c": 0,
+      "e": [
+        "La masa inflamatoria que drena por varios folículos define el ántrax, frecuente tras episodios de foliculitis. Foliculitis (epidermis), forúnculo (hasta el subcutáneo) y ántrax (varios forúnculos confluentes).",
+        "La foliculitis es la forma más superficial y no forma una masa.",
+        "El ectima es un impétigo profundo ulcerado, no una lesión folicular.",
+        "La hidrosadenitis es una oclusión folicular crónica de axilas, ingles y periné, no la confluencia de forúnculos."
+      ],
+      "p": 28
+    },
+    {
+      "q": "Ante la sospecha de una infección necrosante de partes blandas en un paciente hemodinámicamente estable, ¿qué prueba de imagen señala la clase como la más sensible para valorar la afectación de la fascia?",
+      "o": [
+        "Radiografía simple de la zona",
+        "Ecografía de partes blandas",
+        "Tomografía computarizada sin contraste",
+        "Resonancia magnética con gadolinio"
+      ],
+      "c": 3,
+      "e": [
+        "La radiografía simple no aparece en la clase como prueba de elección.",
+        "La ecografía es útil para abscesos y drenajes, no para la fascia.",
+        "La tomografía se prefiere por disponibilidad o inestabilidad, pero no es la más sensible.",
+        "Para la afectación de la fascia, la resonancia con gadolinio es la prueba más sensible; la tomografía se prefiere en el paciente inestable."
+      ],
+      "p": 50
+    },
+    {
+      "q": "En la fascitis necrosante las lesiones cutáneas superficiales suelen ser leves y llevan a subestimar la gravedad. Según la clase, ¿cuál es el signo capital de esta infección en la exploración quirúrgica?",
+      "o": [
+        "Supuración franca y abundante de pus cremoso por la herida",
+        "Necrosis muscular con exudado espumoso",
+        "Separación del tejido celular subcutáneo de la fascia",
+        "Halo violáceo rodeando una escara necrótica central"
+      ],
+      "c": 2,
+      "e": [
+        "La clase insiste en que no existe supuración franca, y estas infecciones no se asocian a abscesos.",
+        "La necrosis muscular con exudado espumoso es propia de la gangrena gaseosa.",
+        "Es el signo capital. Fascitis necrosante: disección subcutánea que separa el tejido celular de la fascia, con drenaje seroso y sucio y sin pus franco.",
+        "El halo violáceo con necrosis central corresponde a la gangrena de Meleney."
+      ],
+      "p": 41
+    },
+    {
+      "q": "Paciente con fascitis estreptocócica que desarrolla síndrome de shock tóxico. Además del desbridamiento y de la penicilina, ¿qué tratamiento recoge la clase para neutralizar las toxinas estreptocócicas?",
+      "o": [
+        "Vancomicina e hidrocortisona a dosis altas",
+        "Clindamicina e inmunoglobulina intravenosa",
+        "Linezolid y plasmaféresis",
+        "Metronidazol y oxigenoterapia hiperbárica"
+      ],
+      "c": 1,
+      "e": [
+        "Ni la vancomicina ni los corticoides se recogen como tratamiento antitoxínico.",
+        "Clindamicina más inmunoglobulina intravenosa. Shock tóxico estreptocócico: clindamicina, que inhibe la síntesis de toxinas, más inmunoglobulina intravenosa, que las neutraliza.",
+        "Aunque el linezolid inhibe la síntesis proteica, la clase cita la clindamicina, y la plasmaféresis no figura.",
+        "El metronidazol cubre anaerobios, no actúa sobre las toxinas estreptocócicas, y la oxigenoterapia hiperbárica no se menciona."
+      ],
+      "p": 52
+    },
+    {
+      "q": "Varón de 58 años con necrosis del tejido graso profundo de la pared abdominal tras una colectomía, progresión rápida y gran afectación sistémica; en la exploración la fascia y el músculo están indemnes. Según la clase, ¿cuál es el tratamiento quirúrgico adecuado?",
+      "o": [
+        "Drenaje de la colección y cierre primario diferido de la herida",
+        "Fasciotomía y resección muscular amplia del compartimento",
+        "Extirpación del halo necrótico conservando el violáceo",
+        "Extirpar piel y subcutáneo afectados dejando la fascia expuesta"
+      ],
+      "c": 3,
+      "e": [
+        "No es un absceso drenable; las infecciones necrosantes no se asocian a abscesos.",
+        "La fascia y el músculo están indemnes, por lo que no deben resecarse.",
+        "Los halos corresponden a la gangrena de Meleney, en la que además se extirpan tanto el negro como el violáceo.",
+        "Se extirpa toda la piel y el tejido celular subcutáneo afectados, dejando expuestas las fascias. Celulitis necrotizante: necrosis grasa sin afectación fascial ni muscular; se extirpan piel y subcutáneo afectados dejando la fascia expuesta."
+      ],
+      "p": 37
+    }
+  ],
+  "cortas": [
+    {
+      "q": "La clase abre el tema con la definición de infección como punto de partida para clasificar las de piel y partes blandas. Defina, en un máximo de veinte palabras, qué es una infección.",
+      "r": "Presencia y multiplicación de un microorganismo en los tejidos del huésped, normalmente estériles",
+      "k": [
+        [
+          "microorganism"
+        ],
+        [
+          "tejid"
+        ]
+      ],
+      "e": "La clase define la infección como la presencia y multiplicación de un microorganismo en los tejidos del huésped u hospedador, y la amplía como el proceso causado por la invasión de tejidos, fluidos o cavidades del organismo normalmente estériles por microorganismos patógenos o potencialmente patógenos. La palabra clave es multiplicación: la mera presencia de bacterias en la piel, que forma parte de la flora normal, no es infección, del mismo modo que la contaminación de una herida no equivale a su infección. A partir de esta definición, las infecciones se clasifican por su evolución temporal, por el agente microbiológico y por su presentación sindrómica o localización, y las de partes blandas son las que afectan a tejidos blandos no parenquimatosos. Se considera acertada la respuesta que recoja la multiplicación de un microorganismo en los tejidos del huésped.",
+      "max": 24,
+      "p": 2
+    },
+    {
+      "q": "Entre las infecciones superficiales de partes blandas, la clase describe el ectima junto al impétigo. Describa, en un máximo de veinte palabras, qué es el ectima y cómo son sus lesiones.",
+      "r": "Impétigo profundo, forma ulcerativa: úlceras pequeñas purulentas en sacabocados con costras gruesas amarronadas y halo eritematoso",
+      "k": [
+        [
+          "impetig"
+        ],
+        [
+          "sacabocado"
+        ],
+        [
+          "costr"
+        ]
+      ],
+      "e": "El ectima es la forma ulcerativa del impétigo, por lo que también se denomina impétigo profundo. Comparte con él los agentes causales, el estreptococo del grupo A y Staphylococcus aureus, pero la infección no se queda en la epidermis, sino que alcanza la dermis y deja una úlcera. Las lesiones son úlceras pequeñas y purulentas, con bordes en sacabocados, cubiertas por costras gruesas de color amarronado y rodeadas de un halo eritematoso. Esta morfología lo distingue del impétigo, cuyas lesiones son superficiales, pruriginosas, supuran durante algunos días y se cubren de una costra amarillenta o de color miel. Ambas se clasifican entre las infecciones superficiales de partes blandas. Se considera acertada la respuesta que recoja que es un impétigo profundo o ulcerativo y la lesión en sacabocados con costra.",
+      "max": 24,
+      "p": 25
+    },
+    {
+      "q": "Las infecciones profundas de partes blandas son raras pero amenazan la vida. Enumere, en un máximo de veinte palabras, los rasgos que la clase utiliza para caracterizarlas.",
+      "r": "Necrosis tisular, sepsis con disfunción orgánica, ausencia de absceso y necesidad de tratamiento quirúrgico urgente",
+      "k": [
+        [
+          "necrosi"
+        ],
+        [
+          "sepsi"
+        ],
+        [
+          "urgent"
+        ]
+      ],
+      "e": "La clase define las infecciones profundas de partes blandas como infecciones localizadas en cualquiera de los compartimentos de la piel y los tejidos blandos, sea celulitis, fascitis o miositis, en las que se presenta necrosis tisular. Se acompañan de sepsis con disfunción de un sistema u órgano vital, aparecen en pacientes con infecciones insuficiente o inadecuadamente tratadas o con factores predisponentes, no se asocian a abscesos y precisan tratamiento quirúrgico urgente. Algunas formas, como las producidas por estreptococos betahemolíticos del grupo A o por Clostridium, evolucionan con rapidez y tienen una mortalidad del 12 al 50 %. Reconocer estos rasgos es lo que separa una celulitis banal, que se trata con antibiótico, de una infección que exige quirófano. Se considera acertada la respuesta que recoja la necrosis, la sepsis y la necesidad de cirugía urgente.",
+      "max": 24,
+      "p": 36
+    },
+    {
+      "q": "Una paciente con hidrosadenitis supurativa axilar de larga evolución no ha respondido a las medidas generales ni al tratamiento médico. Indique, en un máximo de veinte palabras, en qué consiste el tratamiento quirúrgico que recoge la clase.",
+      "r": "Drenaje y extirpación del área enferma, con cobertura mediante un colgajo locorregional o libre",
+      "k": [
+        [
+          "extirp"
+        ],
+        [
+          "colgaj"
+        ]
+      ],
+      "e": "La hidrosadenitis supurativa es una enfermedad crónica oclusiva del folículo pilosebáceo que afecta a las regiones axilar, inguinal, perineal y perianal; no es de causa infecciosa primaria, sino que parte de la oclusión de la porción infundibular del folículo. Su tratamiento es escalonado. Las medidas generales incluyen dejar de fumar, la depilación láser, evitar el calor y la humedad y perder peso. El tratamiento específico recurre a antibióticos, antiandrógenos, inmunosupresores, corticoides, ciclosporina, inhibidores del TNF alfa y retinoides. Cuando la enfermedad persiste, la cirugía consiste en el drenaje y la extirpación del área enferma, y el defecto resultante se cubre con un colgajo locorregional o libre. El simple drenaje de un nódulo alivia, pero no resuelve la enfermedad. Se considera acertada la respuesta que recoja la extirpación del área enferma y la cobertura con colgajo.",
+      "max": 24,
+      "p": 32
+    }
+  ],
+  "largas": [
+    {
+      "q": "Varón de 61 años, diabético y bebedor, con fiebre sin foco aparente y dolor perineal intenso y desproporcionado a unas lesiones cutáneas leves. Exponga, en un máximo de 350 palabras, la fascitis necrotizante: sus tipos y la microbiología de cada uno, los datos clínicos y el signo capital en la exploración quirúrgica, y los principios del tratamiento quirúrgico, antibiótico y del síndrome de shock tóxico.",
+      "guia": "Escribe primero tu respuesta (máximo 350 palabras) y después compárala con la respuesta modelo y la rúbrica.",
+      "modelo": "La fascitis necrotizante pertenece a las infecciones profundas de partes blandas, en las que hay necrosis tisular, se acompañan de sepsis con disfunción de órganos, no forman abscesos y precisan tratamiento quirúrgico urgente. Su mortalidad oscila entre el 12 y el 50 % en las formas rápidamente evolutivas. Se distinguen dos tipos. La fascitis tipo I, la más frecuente, está causada por flora mixta de bacilos gramnegativos, grampositivos y anaerobios y queda más circunscrita a la fascia. Aparece tras traumatismos, intervenciones quirúrgicas o de forma espontánea en las regiones perineal y cervical, se asocia a diabetes y alcoholismo y cursa con dolor mal localizado y desproporcionado y fiebre sin claro origen. La gangrena de Fournier es su forma perineal, como probablemente en este paciente. La fascitis tipo II o estreptocócica, por Streptococcus pyogenes, afecta a todo el espesor de los tejidos blandos y destruye los tejidos en pocas horas; aparece en pacientes jóvenes y sanos, tras infecciones víricas o abuso de AINE, con grave repercusión sistémica y síndrome de shock tóxico mediado por exotoxinas y proteína M. Clínicamente, las lesiones superficiales son leves, lo que lleva a subestimar la gravedad. El signo capital, en la exploración quirúrgica, es la disección subcutánea: la separación del tejido celular subcutáneo de la fascia, que queda destruida; el drenaje suele ser seroso y sucio, sin supuración franca. El tratamiento fundamental es el desbridamiento quirúrgico urgente, cuyo retraso aumenta la mortalidad. Debe ser agresivo, con toma de muestras y extirpación del tejido necrótico y del no necrótico con signos de trombosis, seguido de revisiones periódicas hasta eliminar el tejido inviable; pueden requerirse derivaciones digestivas o urinarias y amputaciones, y el cierre es por segunda intención con apósitos, aspiración, cierre diferido o injertos. La antibioterapia es parenteral y de amplio espectro: penicilina o cefalosporina con aminoglucósido y metronidazol o clindamicina, o como alternativa carbapenem o piperacilina-tazobactam, ajustada al antibiograma. El síndrome de shock tóxico se trata con clindamicina, que inhibe la síntesis proteica, e inmunoglobulina intravenosa para neutralizar las toxinas.",
+      "rubrica": [
+        {
+          "c": "Sitúa la fascitis entre las infecciones profundas de partes blandas con necrosis y sepsis que exigen cirugía urgente",
+          "p": 0.8
+        },
+        {
+          "c": "Describe la fascitis tipo I: flora mixta, la más frecuente, asociada a diabetes y alcoholismo, con la gangrena de Fournier como ejemplo perineal",
+          "p": 1.7
+        },
+        {
+          "c": "Describe la fascitis tipo II estreptocócica: Streptococcus pyogenes, jóvenes sanos, virasis y AINE, destrucción en horas y shock tóxico",
+          "p": 1.7
+        },
+        {
+          "c": "Reconoce que las lesiones superficiales leves y el dolor desproporcionado llevan a subestimar la gravedad",
+          "p": 0.8
+        },
+        {
+          "c": "Identifica el signo capital: separación del tejido celular subcutáneo de la fascia, con drenaje seroso y sin supuración franca",
+          "p": 1.7
+        },
+        {
+          "c": "Expone el desbridamiento quirúrgico urgente y agresivo, con toma de muestras, revisiones periódicas y cierre por segunda intención",
+          "p": 1.7
+        },
+        {
+          "c": "Detalla la antibioterapia de amplio espectro y el tratamiento del shock tóxico con clindamicina e inmunoglobulina intravenosa",
+          "p": 1.6
+        }
+      ],
+      "p": 42
+    }
+  ]
+}

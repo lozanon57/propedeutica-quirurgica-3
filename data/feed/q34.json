@@ -1,0 +1,380 @@
+{
+  "id": "q34",
+  "emoji": "🏥",
+  "bio": "Qué hay en un quirófano y qué pasa dentro: lista de verificación, tipos de anestesia, extubación, hoja quirúrgica, dolor y URPA.",
+  "historias": [
+    {
+      "titulo": "Para qué sirve el checklist",
+      "dato": "1/3",
+      "texto": "La lista de verificación quirúrgica tiene un objetivo concreto: reducir en un tercio las muertes y complicaciones operatorias.",
+      "fuente": {
+        "pagina": 15
+      }
+    },
+    {
+      "titulo": "El paciente también participa",
+      "texto": "En el checklist están cuatro: el paciente, la enfermera instrumentista, el anestesiólogo y el cirujano.",
+      "fuente": {
+        "pagina": 16
+      }
+    },
+    {
+      "titulo": "Con qué se duerme al paciente",
+      "texto": "La inducción de la anestesia general se hace con hipnóticos. Los dos de la clase: propofol y tiopental.",
+      "fuente": {
+        "pagina": 26
+      }
+    },
+    {
+      "titulo": "Nada de cuchilla",
+      "texto": "Si hay que quitar el vello, siempre con maquinilla eléctrica. Después, lavado con clorhexidina y campos y sábanas estériles.",
+      "fuente": {
+        "pagina": 48
+      }
+    },
+    {
+      "titulo": "El dolor no sirve para nada",
+      "texto": "El dolor postoperatorio no es útil: limita la movilidad y la respiración. Mejor dar el analgésico antes de que aparezca.",
+      "fuente": {
+        "pagina": 66
+      }
+    },
+    {
+      "titulo": "Cuánto se queda en la URPA",
+      "dato": "1-3 h",
+      "texto": "En la unidad de recuperación postanestésica el paciente tiene las mismas atenciones que en quirófano, hasta recuperar todas sus funciones.",
+      "fuente": {
+        "pagina": 69
+      }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "concepto",
+      "titulo": "Anestesia general: definición, componentes y fases",
+      "slides": [
+        {
+          "titulo": "Qué es",
+          "texto": "Reducción **reversible** de las funciones del sistema nervioso central, inducida con fármacos, con abolición completa de la percepción de todos los sentidos para poder operar."
+        },
+        {
+          "titulo": "Tres componentes",
+          "items": [
+            "Hipnosis",
+            "Analgesia",
+            "Relajación muscular"
+          ]
+        },
+        {
+          "titulo": "Tres fases",
+          "items": [
+            "Inducción",
+            "Mantenimiento",
+            "Recuperación"
+          ]
+        }
+      ],
+      "pie": "Tres y tres: componentes y fases. El objetivo de cualquier anestesia es que la cirugía resulte indolora y confortable. #anestesia",
+      "fuente": {
+        "pagina": 22
+      }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Lo que se monitoriza durante una anestesia general",
+      "slides": [
+        {
+          "items": [
+            "ECG",
+            "Tensión arterial",
+            "Oxigenación con pulsioxímetro",
+            "CO2 exhalado: capnografía",
+            "Temperatura"
+          ]
+        }
+      ],
+      "pie": "Cinco parámetros básicos. La capnografía es la que confirma que el tubo ventila de verdad la tráquea. #monitorizacion",
+      "fuente": {
+        "pagina": 24
+      }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "General, regional o local",
+      "slides": [
+        {
+          "tabla": {
+            "cols": [
+              "Tipo",
+              "Variantes"
+            ],
+            "filas": [
+              [
+                "General",
+                "Hipnosis, analgesia y relajación"
+              ],
+              [
+                "Regional neuroaxial",
+                "Epidural o intradural"
+              ],
+              [
+                "Regional troncular",
+                "Bloqueo de un tronco nervioso"
+              ],
+              [
+                "Local",
+                "Con o sin sedación"
+              ]
+            ]
+          }
+        },
+        {
+          "titulo": "Material de la general",
+          "texto": "Ventilación con mascarilla e intubación endotraqueal. Según la cirugía, además sonda nasogástrica y sonda vesical."
+        }
+      ],
+      "pie": "La clase las ordena así: general, locorregional y local con o sin sedación. #anestesia #regional",
+      "fuente": {
+        "pagina": 35
+      }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "Ésteres y amidas: el truco de las dos íes",
+      "slides": [
+        {
+          "tabla": {
+            "cols": [
+              "Grupo",
+              "Ejemplos"
+            ],
+            "filas": [
+              [
+                "Ésteres",
+                "Cocaína, procaína"
+              ],
+              [
+                "Amidas",
+                "Mepivacaína, bupivacaína, lidocaína"
+              ]
+            ]
+          }
+        },
+        {
+          "titulo": "Cómo distinguirlos",
+          "texto": "Las amidas llevan una «i» antes de «-caína»: mepivacaína, bupivacaína, lidocaína. Los ésteres, como la procaína o la cocaína, no."
+        },
+        {
+          "titulo": "Que pinche menos",
+          "items": [
+            "Aguja fina",
+            "Bicarbonato en la infiltración"
+          ]
+        }
+      ],
+      "pie": "Dos formas de reducir el dolor de la punción y la infiltración que se aplican en cualquier anestesia local. #anestesialocal",
+      "fuente": {
+        "pagina": 40
+      }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Cuándo y cómo se extuba",
+      "slides": [
+        {
+          "titulo": "Criterios",
+          "items": [
+            "Respiración espontánea",
+            "Reflejos de laringe y faringe recuperados",
+            "Contacto adecuado: abre los ojos",
+            "Estabilidad hemodinámica"
+          ]
+        },
+        {
+          "titulo": "Procedimiento",
+          "items": [
+            "Aspirar secreciones orofaríngeas y traqueobronquiales",
+            "Deshinchar el balón y retirar el tubo",
+            "Oxígeno por mascarilla",
+            "Comprobar respiración y contacto"
+          ]
+        }
+      ],
+      "pie": "La recuperación es de la hipnosis, de la relajación y de los reflejos; la analgesia, en cambio, debe persistir. #extubacion #viaaerea",
+      "fuente": {
+        "pagina": 54
+      }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Los ocho apartados de la hoja quirúrgica",
+      "slides": [
+        {
+          "items": [
+            "Posición y acceso",
+            "Hallazgos",
+            "Técnica",
+            "Drenajes y contaje de compresas",
+            "Cierre y muestra enviada a Anatomía Patológica"
+          ]
+        },
+        {
+          "titulo": "Tres posiciones de la clase",
+          "items": [
+            "Decúbito supino",
+            "Litotomía",
+            "Navaja o Jack Knife"
+          ]
+        }
+      ],
+      "pie": "La hoja quirúrgica es el relato de la operación: si no está escrito, para el siguiente que vea al paciente no ha pasado. #hojaquirurgica",
+      "fuente": {
+        "pagina": 56
+      }
+    },
+    {
+      "tipo": "error",
+      "titulo": "Preparar el campo: lo que no se hace",
+      "slides": [
+        {
+          "titulo": "Error",
+          "texto": "Rasurar con cuchilla."
+        },
+        {
+          "titulo": "Lo correcto",
+          "items": [
+            "Rasurar siempre con maquinilla eléctrica",
+            "Lavado con antiséptico: clorhexidina",
+            "Campos y sábanas estériles"
+          ]
+        },
+        {
+          "titulo": "Y el equipo",
+          "texto": "Pijama, gorro, calzas o calzado exclusivo, mascarilla y gafas. Estériles, tras el lavado quirúrgico de manos: bata y guantes."
+        }
+      ],
+      "pie": "La cuchilla deja microcortes en la piel donde crecen bacterias antes de la incisión. #asepsia #campoquirurgico",
+      "fuente": {
+        "pagina": 48
+      }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "El tratamiento postoperatorio en planta",
+      "slides": [
+        {
+          "items": [
+            "Fluidos, electrolitos y medicación",
+            "Dieta y actividad física",
+            "Cuidados de la herida y drenajes",
+            "Sonda nasogástrica y sonda vesical",
+            "Fisioterapia postoperatoria"
+          ]
+        }
+      ],
+      "pie": "Ocho apartados que se revisan cada día en la planta tras la cirugía. #postoperatorio",
+      "fuente": {
+        "pagina": 65
+      }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "Cinco ideas sobre el dolor postoperatorio",
+      "slides": [
+        {
+          "items": [
+            "No es útil",
+            "Limita la movilidad y la respiración",
+            "Varía mucho de un paciente a otro",
+            "Abdominal, torácica y traumatológica duelen especialmente",
+            "Mejor analgesia antes de que aparezca"
+          ]
+        }
+      ],
+      "pie": "Un paciente con dolor no respira hondo ni se levanta. Tratar el dolor es también prevenir complicaciones. #dolor #analgesia",
+      "fuente": {
+        "pagina": 66
+      }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "caso",
+      "gancho": "Respira solo. ¿Le quitamos ya el tubo?",
+      "escenas": [
+        "Final de una colectomía con anestesia general.",
+        "Respira de forma espontánea y está estable.",
+        "Pero no abre los ojos ni responde a órdenes."
+      ],
+      "pregunta": "¿Se puede extubar?",
+      "opciones": [
+        "Sí, respira espontáneamente",
+        "Todavía no: falta capacidad de contacto",
+        "Sí, si la saturación es buena"
+      ],
+      "c": 1,
+      "explicacion": "Hacen falta los cuatro criterios: respiración espontánea, reflejos de laringe y faringe, capacidad de contacto (abrir los ojos) y estabilidad hemodinámica. Aquí falta el contacto.",
+      "fuente": {
+        "pagina": 54
+      }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "¿Quién tiene que estar para hacer el checklist?",
+      "escenas": [
+        "Antes de empezar, el equipo se para a hacer la lista de verificación.",
+        "Alguien dice que es cosa del equipo quirúrgico y que no hace falta nadie más."
+      ],
+      "pregunta": "¿Quién falta en esa respuesta?",
+      "opciones": [
+        "El jefe de servicio",
+        "El celador",
+        "El paciente",
+        "El residente"
+      ],
+      "c": 2,
+      "explicacion": "Para el checklist están el paciente, la enfermera instrumentista, el anestesiólogo y el cirujano. El paciente, despierto, confirma quién es y qué le van a hacer.",
+      "fuente": {
+        "pagina": 16
+      }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Va a suturar una herida y el paciente teme el pinchazo.",
+      "escenas": [
+        "Herida en el antebrazo que requiere sutura con anestesia local.",
+        "El paciente pregunta si se puede hacer menos dolorosa la infiltración."
+      ],
+      "pregunta": "¿Qué ayuda según la clase?",
+      "opciones": [
+        "Aguja gruesa e inyección rápida",
+        "Aguja fina y bicarbonato",
+        "Cambiar a anestesia general"
+      ],
+      "c": 1,
+      "explicacion": "Para minimizar el dolor de la punción y la infiltración: aguja fina y bicarbonato.",
+      "fuente": {
+        "pagina": 40
+      }
+    },
+    {
+      "tipo": "mito",
+      "gancho": "Mejor esperar a que duela para dar el analgésico.",
+      "escenas": [
+        "Primer día tras una laparotomía.",
+        "La pauta dice analgesia solo si el paciente la pide."
+      ],
+      "pregunta": "¿Qué es lo preferible?",
+      "opciones": [
+        "Dar analgesia antes de que aparezca el dolor",
+        "Esperar: el dolor orienta sobre complicaciones",
+        "No tratar: el dolor abdominal es leve"
+      ],
+      "c": 0,
+      "explicacion": "El dolor postoperatorio no es útil, limita la movilidad y la respiración, y la cirugía abdominal es de las más dolorosas. Es preferible administrar el analgésico antes de que aparezca.",
+      "fuente": {
+        "pagina": 66
+      }
+    }
+  ]
+}

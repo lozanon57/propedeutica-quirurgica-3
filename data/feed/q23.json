@@ -1,0 +1,273 @@
+{
+  "id": "q23",
+  "emoji": "🦴",
+  "bio": "Pelvis que sangra, fractura abierta, síndrome compartimental, aplastamiento y embolia grasa: lo que se juega la vida o la extremidad.",
+  "historias": [
+    {
+      "titulo": "Dos cosas en juego",
+      "texto": "Reconocer y tratar tarde una lesión musculoesquelética puede acabar en una hemorragia que comprometa la vida o en la pérdida de la extremidad.",
+      "fuente": { "pagina": 5 }
+    },
+    {
+      "titulo": "Es un problema de la C",
+      "dato": "C",
+      "texto": "En el XABCDE, el trauma musculoesquelético grave afecta a la circulación. La respuesta tiene dos partes: detener la hemorragia y reponer la volemia.",
+      "fuente": { "pagina": 11 }
+    },
+    {
+      "titulo": "El enemigo de la fractura abierta",
+      "texto": "El gran problema de una fractura abierta es la infección. Por eso el antibiótico intravenoso va el primero.",
+      "fuente": { "pagina": 28 }
+    },
+    {
+      "titulo": "Dolor que no cuadra",
+      "texto": "El síndrome compartimental se diagnostica por clínica, con un dolor desproporcionado a la lesión, y midiendo la presión del compartimento.",
+      "fuente": { "pagina": 40 }
+    },
+    {
+      "titulo": "Aplastar es liberar",
+      "texto": "El síndrome de aplastamiento produce rabdomiólisis: el músculo roto libera mioglobina, CK, potasio y calcio, que dañan el riñón y el corazón.",
+      "fuente": { "pagina": 46 }
+    },
+    {
+      "titulo": "Embolia grasa: a las 24-48 horas",
+      "dato": "24-48 h",
+      "texto": "Los síntomas suelen aparecer en las 24 a 48 horas tras el trauma, casi siempre después de fracturas de huesos largos.",
+      "fuente": { "pagina": 55 }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "lista",
+      "titulo": "Cómo se para el sangrado de una pelvis rota",
+      "slides": [
+        {
+          "items": [
+            "Faja pélvica o dispositivo de fijación no invasivo",
+            "Fijación externa",
+            "Packing preperitoneal"
+          ]
+        },
+        {
+          "titulo": "La lógica",
+          "texto": "Cerrar el anillo reduce el volumen donde cabe la sangre y aproxima los fragmentos. Si sigue sangrando, se empaqueta el espacio preperitoneal."
+        }
+      ],
+      "pie": "Una fractura de pelvis puede comprometer la vida: se actúa en la C, antes de llegar a la D. #pelvis #hemorragia",
+      "fuente": { "pagina": 14 }
+    },
+    {
+      "tipo": "error",
+      "titulo": "Lavar una fractura abierta en urgencias",
+      "slides": [
+        {
+          "titulo": "Lo que pide la clase",
+          "items": [
+            "Antibiótico intravenoso",
+            "Retirar partículas y contaminación cuanto antes",
+            "No lavar en urgencias: solo tapar con compresas estériles",
+            "Inmovilizar",
+            "Avisar al traumatólogo"
+          ]
+        }
+      ],
+      "pie": "Se quitan los restos visibles, pero el lavado no se hace en el box: se cubre y se deja para el traumatólogo. #fracturaabierta #infeccion",
+      "fuente": { "pagina": 29 }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "Por qué se inmoviliza una fractura",
+      "slides": [
+        {
+          "items": [
+            "Previene nuevas lesiones y sangrados",
+            "Restaura o mantiene la perfusión",
+            "Alivia el dolor"
+          ]
+        },
+        {
+          "titulo": "Y algo más",
+          "texto": "En las fracturas de huesos largos, inmovilizar pronto y bien puede ser muy importante para evitar que pase grasa a la circulación."
+        }
+      ],
+      "pie": "Una férula bien puesta disminuye el sangrado, el dolor y la lesión. #inmovilizacion",
+      "fuente": { "pagina": 30 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Síndrome compartimental: más presión en una caja que no cede",
+      "slides": [
+        {
+          "titulo": "Qué es",
+          "texto": "El aumento de la presión dentro de un compartimento musculoesquelético. Puede ocurrir en cualquier músculo contenido en un espacio aponeurótico."
+        },
+        {
+          "titulo": "Dos mecanismos",
+          "items": [
+            "Más contenido: sangrado o edema dentro del compartimento",
+            "Menos continente: el compartimento se hace más pequeño"
+          ]
+        }
+      ],
+      "pie": "Un yeso apretado es el ejemplo clásico de compartimento que se reduce desde fuera. #sindromecompartimental",
+      "fuente": { "pagina": 35 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Cinco causas de síndrome compartimental",
+      "slides": [
+        {
+          "items": [
+            "Fracturas de tibia, cúbito y radio",
+            "Vendajes o yesos muy apretados",
+            "Quemaduras",
+            "Ejercicio excesivo",
+            "Reperfusión"
+          ]
+        },
+        {
+          "titulo": "Tratamiento",
+          "texto": "Primero, quitar vendajes compresivos, yesos o férulas. Si no basta, fasciotomías."
+        }
+      ],
+      "pie": "Ante un dolor desproporcionado bajo un yeso, lo primero es abrirlo. #fasciotomia",
+      "fuente": { "pagina": 36 }
+    },
+    {
+      "tipo": "numero",
+      "titulo": "Más de 30 mmHg en el compartimento",
+      "slides": [
+        {
+          "texto": "Además de la clínica, el diagnóstico se apoya en medir la presión del compartimento. La cifra de referencia de la clase es más de 30 mmHg."
+        },
+        {
+          "titulo": "Y el tratamiento",
+          "items": [
+            "Retirar vendajes, yesos o férulas",
+            "Fasciotomías"
+          ]
+        }
+      ],
+      "pie": "La clínica manda: dolor desproporcionado. La presión confirma. #compartimental",
+      "fuente": { "pagina": 40 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Aplastamiento: qué se libera y qué hacer",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["Consecuencia", "Respuesta"],
+            "filas": [
+              ["Mioglobinuria y fallo renal", "Hidratación con diuresis de 100 ml/h"],
+              ["Potasio y calcio alterados, arritmias", "Corregir los electrolitos"],
+              ["Riñón que no responde", "Diálisis"]
+            ]
+          }
+        },
+        {
+          "titulo": "Por qué tanta orina",
+          "texto": "La mioglobina liberada por la rabdomiólisis daña el riñón. Mantener una diuresis alta ayuda a eliminarla."
+        }
+      ],
+      "pie": "La cifra que hay que recordar del aplastamiento: diuresis de 100 ml/h. #rabdomiolisis #aplastamiento",
+      "fuente": { "pagina": 48 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Embolia grasa: pulmón, cerebro y piel",
+      "slides": [
+        {
+          "titulo": "La tríada",
+          "items": [
+            "Respiratoria: de dificultad leve a insuficiencia fulminante",
+            "Neurológica: de confusión transitoria a coma",
+            "Cutánea: erupción petequial"
+          ]
+        },
+        {
+          "titulo": "Diagnóstico y tratamiento",
+          "texto": "Las pruebas complementarias son inespecíficas y no hay tratamiento específico. La clave es prevenir."
+        },
+        {
+          "titulo": "Prevención",
+          "texto": "Inmovilizar pronto y fijar las fracturas de huesos largos en las primeras 24 horas redujo el síndrome de embolia grasa en un estudio prospectivo."
+        }
+      ],
+      "pie": "También puede verse tras quemaduras o lesiones de partes blandas como la liposucción, aunque con menos frecuencia. #emboliagrasa",
+      "fuente": { "pagina": 55 }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "caso",
+      "gancho": "Fractura abierta de tibia. El residente coge el suero para lavar.",
+      "escenas": [
+        "Motorista con el hueso asomando por una herida en la pierna, llena de tierra.",
+        "Estable. Pulsos distales presentes.",
+        "Alguien prepara litros de suero para irrigar en el box."
+      ],
+      "pregunta": "¿Qué es lo correcto en urgencias?",
+      "opciones": [
+        "Lavado abundante y sutura de la herida",
+        "Antibiótico i.v., retirar restos, tapar estéril e inmovilizar",
+        "Esperar al traumatólogo sin tocar nada"
+      ],
+      "c": 1,
+      "explicacion": "Antibiótico intravenoso, retirar partículas cuanto antes, no lavar en urgencias, tapar con compresas estériles, inmovilizar y avisar al traumatólogo. El riesgo principal es la infección.",
+      "fuente": { "pagina": 29 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Yeso recién puesto. Dolor que no cede con morfina.",
+      "escenas": [
+        "Fractura de cúbito y radio inmovilizada hace 6 horas.",
+        "Dolor intenso, desproporcionado a la lesión.",
+        "La presión medida en el compartimento es de 38 mmHg."
+      ],
+      "pregunta": "¿Primer paso?",
+      "opciones": [
+        "Subir la analgesia y revisar mañana",
+        "Retirar el yeso y valorar fasciotomía",
+        "Elevar el brazo y añadir otro vendaje"
+      ],
+      "c": 1,
+      "explicacion": "Dolor desproporcionado y presión mayor de 30 mmHg: síndrome compartimental. Se retiran yesos y vendajes y, si persiste, fasciotomías.",
+      "fuente": { "pagina": 41 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Atrapado 8 horas bajo un muro. Orina oscura.",
+      "escenas": [
+        "Rescatado tras un derrumbe con las piernas aplastadas.",
+        "La orina es de color oscuro y la CK está muy elevada."
+      ],
+      "pregunta": "¿Qué complicaciones hay que prevenir?",
+      "opciones": [
+        "Embolia grasa e hipotermia",
+        "Fallo renal y arritmias",
+        "Infección y tétanos únicamente"
+      ],
+      "c": 1,
+      "explicacion": "Rabdomiólisis: la mioglobinuria daña el riñón y el potasio altera el ritmo cardíaco. Hidratación para una diuresis de 100 ml/h, corregir electrolitos y diálisis si hace falta.",
+      "fuente": { "pagina": 47 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Fractura de pierna. Al día y medio, se ahoga y se confunde.",
+      "escenas": [
+        "Varón de 21 años, accidente de moto con fractura de un hueso largo de la pierna.",
+        "A las 36 horas: disnea, confusión mental y rash cutáneo."
+      ],
+      "pregunta": "¿Cuál es la sospecha?",
+      "opciones": [
+        "Embolia grasa",
+        "Síndrome de aplastamiento",
+        "TCE no diagnosticado"
+      ],
+      "c": 0,
+      "explicacion": "Clínica respiratoria, neurológica y petequial en las 24-48 horas tras la fractura de un hueso largo: embolia grasa. No tiene tratamiento específico; se previene con la fijación precoz.",
+      "fuente": { "pagina": 52 }
+    }
+  ]
+}

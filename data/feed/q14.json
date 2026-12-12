@@ -1,0 +1,262 @@
+{
+  "id": "q14",
+  "emoji": "🩹",
+  "bio": "De la foliculitis a la gangrena gaseosa: absceso o flemón, superficial o profunda, y cuándo el bisturí no puede esperar.",
+  "historias": [
+    {
+      "titulo": "Casi todas son leves",
+      "texto": "La mayoría de las infecciones de partes blandas son leves. Pero hay que vigilar las necrosantes: raras, amenazan la vida y exigen diagnóstico y cirugía precoces.",
+      "fuente": { "pagina": 10 }
+    },
+    {
+      "titulo": "Absceso: hay que drenarlo",
+      "texto": "Colección de pus delimitada por una pseudocápsula, con un centro necrótico sin aporte sanguíneo. El antibiótico no llega bien dentro: precisa drenaje quirúrgico.",
+      "fuente": { "pagina": 15 }
+    },
+    {
+      "titulo": "Costra color miel",
+      "texto": "El impétigo lo causan el estreptococo del grupo A y S. aureus. Lesiones que pican, supuran y dejan una costra amarillenta. El ectima es su forma ulcerativa profunda.",
+      "fuente": { "pagina": 25 }
+    },
+    {
+      "titulo": "La hidrosadenitis no es una infección",
+      "texto": "Es una oclusión crónica del folículo piloso en axilas, ingles, periné y región perianal. La afectación de las glándulas sudoríparas es secundaria.",
+      "fuente": { "pagina": 30 }
+    },
+    {
+      "titulo": "Mortalidad de las necrosantes",
+      "dato": "12-50 %",
+      "texto": "Las formas por estreptococo beta-hemolítico del grupo A y por Clostridium evolucionan muy rápido, con una mortalidad del 12 al 50 %.",
+      "fuente": { "pagina": 36 }
+    },
+    {
+      "titulo": "Menos de 3 días",
+      "dato": "< 3 días",
+      "texto": "La gangrena gaseosa tiene un curso agudo, de menos de 3 días, casi siempre tras un traumatismo o una herida profunda con tejidos desvitalizados.",
+      "fuente": { "pagina": 46 }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "comparacion",
+      "titulo": "Absceso o flemón",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["", "Absceso", "Flemón"],
+            "filas": [
+              ["Extensión", "Localizado, limitado", "Difuso, mal delimitado"],
+              ["Contenido", "Pus", "Necrosis e infiltración"],
+              ["Al palpar", "Fluctuación", "Empastamiento"],
+              ["Tratamiento", "Drenaje y antibiótico", "Antibiótico"]
+            ]
+          }
+        },
+        {
+          "titulo": "Cómo pueden acabar",
+          "texto": "El absceso puede fistulizar, reabsorberse o diseminarse hasta la sepsis. El flemón puede dar trombosis venosa séptica y sepsis."
+        }
+      ],
+      "pie": "Fluctuación es pus que se puede drenar; empastamiento, tejido infiltrado sin colección. #absceso #flemon",
+      "fuente": { "pagina": 17 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Folículo infectado: tres grados",
+      "slides": [
+        {
+          "items": [
+            "Foliculitis: pus en la epidermis, lesiones de menos de 5 mm",
+            "Forúnculo: el pus baja de la dermis al tejido subcutáneo",
+            "Ántrax: varios forúnculos unidos que drenan por varios folículos"
+          ]
+        },
+        {
+          "titulo": "El germen",
+          "texto": "En la foliculitis, Staphylococcus aureus. No precisa tratamiento."
+        }
+      ],
+      "pie": "La misma infección del folículo, cada vez más profunda. #foliculitis #antrax",
+      "fuente": { "pagina": 27 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Erisipela: la celulitis con bordes",
+      "slides": [
+        {
+          "titulo": "Cómo se ve",
+          "items": [
+            "En la cara o en las piernas",
+            "Placas brillantes, elevadas, induradas y dolorosas",
+            "Bordes geográficos bien definidos",
+            "Fiebre alta, escalofríos, linfangitis o adenopatías"
+          ]
+        },
+        {
+          "titulo": "Quién la causa",
+          "texto": "El estreptococo beta-hemolítico del grupo A. La celulitis no grave, en cambio, tiene bordes mal delimitados."
+        }
+      ],
+      "pie": "Si hay mordedura o arañazo de perro o gato, piensa en Pasteurella multocida. #erisipela #celulitis",
+      "fuente": { "pagina": 34 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Fascitis necrotizante tipo I y tipo II",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["", "Tipo I", "Tipo II"],
+            "filas": [
+              ["Germen", "Flora mixta", "Streptococcus pyogenes"],
+              ["Frecuencia", "La más frecuente", "Menos frecuente"],
+              ["Paciente", "Diabetes, alcoholismo", "Joven y sano, AINE, virasis"],
+              ["Ejemplo", "Gangrena de Fournier", "Fascitis estreptocócica"]
+            ]
+          }
+        },
+        {
+          "titulo": "El tipo II",
+          "texto": "Destruye todo el espesor de los tejidos blandos en pocas horas y puede dar un síndrome de shock tóxico por exotoxinas y proteína M."
+        }
+      ],
+      "pie": "El tipo I da dolor mal localizado y desproporcionado, y fiebre sin foco claro. #fascitis #fournier",
+      "fuente": { "pagina": 42 }
+    },
+    {
+      "tipo": "error",
+      "titulo": "Fiarse de la piel en una fascitis",
+      "slides": [
+        {
+          "texto": "En la fascitis necrosante las lesiones superficiales son leves, y eso lleva a **subestimar la gravedad**."
+        },
+        {
+          "titulo": "Lo que la delata",
+          "texto": "La disección subcutánea: el tejido celular se separa de una fascia destruida. El drenaje es seroso y sucio, sin supuración franca."
+        }
+      ],
+      "pie": "Aparece tras traumatismos o cirugía, o espontánea sobre todo en periné y cuello. #fascitis #necrosante",
+      "fuente": { "pagina": 41 }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "Tres halos de la gangrena de Meleney",
+      "slides": [
+        {
+          "items": [
+            "Fuera, eritema: halo inflamatorio",
+            "En medio, cianosis: halo violáceo",
+            "En el centro, necrosis: halo negro"
+          ]
+        },
+        {
+          "titulo": "Cuándo y qué hacer",
+          "texto": "Celulitis necrosante subaguda que aparece una o dos semanas después de una cirugía, en heridas, colostomías o úlceras. Hay que extirpar el halo negro y el violáceo."
+        }
+      ],
+      "pie": "Es una gangrena sinérgica bacteriana progresiva: varios gérmenes que juntos hacen más daño. #meleney",
+      "fuente": { "pagina": 38 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Gangrena gaseosa: lo que ves y lo que haces",
+      "slides": [
+        {
+          "titulo": "Signos",
+          "items": [
+            "Crepitación subcutánea y equimosis",
+            "Bullas con exudado negruzco",
+            "Piel necrótica e indolora",
+            "Taquicardia, anemia hemolítica y fallo renal, con poca fiebre"
+          ]
+        },
+        {
+          "titulo": "Tratamiento",
+          "items": [
+            "Penicilina G, clindamicina y metronidazol",
+            "Desbridamiento quirúrgico, incluso amputación"
+          ]
+        }
+      ],
+      "pie": "Es una mionecrosis por la exotoxina de Clostridium, sobre todo C. perfringens. La infección de partes blandas más grave. #gangrenagaseosa #clostridium",
+      "fuente": { "pagina": 47 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Desbridar pronto o perder al paciente",
+      "slides": [
+        {
+          "titulo": "Desbridamiento urgente",
+          "items": [
+            "Retrasarlo aumenta la mortalidad",
+            "Agresivo: tejido necrótico y el que muestra trombosis",
+            "Tomar muestras",
+            "Revisiones periódicas hasta quitar todo lo inviable"
+          ]
+        },
+        {
+          "titulo": "Si hay shock tóxico",
+          "texto": "Clindamicina, que inhibe la síntesis de proteínas, e inmunoglobulina intravenosa para neutralizar las toxinas estreptocócicas."
+        }
+      ],
+      "pie": "El cierre suele ser por segunda intención, con apósitos, aspiración, cierre diferido o injertos. #desbridamiento #necrosante",
+      "fuente": { "pagina": 52 }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "caso",
+      "gancho": "Dolor perineal que no cuadra con lo que se ve",
+      "escenas": [
+        "Varón de 60 años, diabético y bebedor.",
+        "Fiebre sin foco y un dolor perineal desproporcionado.",
+        "La piel apenas está enrojecida. Al explorar, el tejido se despega de la fascia."
+      ],
+      "pregunta": "¿Qué sospechas?",
+      "opciones": ["Celulitis no grave", "Fascitis necrotizante tipo I", "Hidrosadenitis"],
+      "c": 1,
+      "explicacion": "Fascitis necrotizante tipo I: flora mixta, asociada a diabetes y alcoholismo; en el periné es la gangrena de Fournier. La piel engaña: lo que manda es la disección subcutánea. Desbridamiento urgente.",
+      "fuente": { "pagina": 42 }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "Nódulo rojo, doloroso y que fluctúa",
+      "escenas": [
+        "Lesión en el muslo con halo inflamatorio.",
+        "Al palparla, se nota líquido dentro."
+      ],
+      "pregunta": "¿Cuál es el tratamiento principal?",
+      "opciones": ["Antibiótico oral solo", "Drenaje", "Antiinflamatorios y esperar"],
+      "c": 1,
+      "explicacion": "Un nódulo eritematoso y fluctuante es un absceso. El tratamiento principal es el drenaje. Si es de un solo germen, el más frecuente es S. aureus.",
+      "fuente": { "pagina": 18 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Herida sucia en la pierna y piel que cruje",
+      "escenas": [
+        "Trabajador con una herida profunda y tejido desvitalizado hace dos días.",
+        "Edema, exudado espumoso y crepitación al palpar.",
+        "Taquicardia y apenas fiebre."
+      ],
+      "pregunta": "¿Qué necesita?",
+      "opciones": ["Curas locales y vigilancia", "Antibiótico y desbridamiento urgente", "Drenar un absceso"],
+      "c": 1,
+      "explicacion": "Gangrena gaseosa: mionecrosis por Clostridium tras herida profunda. Penicilina G, clindamicina y metronidazol, y desbridamiento quirúrgico, que puede llegar a la amputación.",
+      "fuente": { "pagina": 46 }
+    },
+    {
+      "tipo": "mito",
+      "gancho": "Joven y sano: no puede ser grave",
+      "escenas": [
+        "Chico de 25 años con un cuadro viral que toma AINE.",
+        "En horas, el dolor de la pierna empeora y entra en shock."
+      ],
+      "pregunta": "¿Qué cuadro encaja?",
+      "opciones": ["Erisipela", "Fascitis necrotizante tipo II", "Forúnculo"],
+      "c": 1,
+      "explicacion": "La fascitis tipo II, por Streptococcus pyogenes, afecta a jóvenes sanos, se asocia a infecciones víricas y abuso de AINE, destruye tejidos en horas y puede dar shock tóxico.",
+      "fuente": { "pagina": 42 }
+    }
+  ]
+}

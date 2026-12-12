@@ -1,0 +1,364 @@
+{
+  "id": "q10",
+  "emoji": "🩸",
+  "bio": "Cuánta sangre se ha perdido, de dónde sale y qué hay que preguntar antes de operar. Transfusión y shock hipovolémico.",
+  "historias": [
+    {
+      "titulo": "Cuánta sangre tienes",
+      "dato": "7 %",
+      "texto": "El volumen circulante de un adulto es el 7 % de su peso corporal. En una persona de 70 kg, unos 4,9 litros: casi 5.",
+      "fuente": {
+        "pagina": 4
+      }
+    },
+    {
+      "titulo": "Hemorragia, en una frase",
+      "texto": "Es la salida de la sangre del sistema vascular. Se clasifica por su origen, por el lugar adonde va y por la cantidad perdida.",
+      "fuente": {
+        "pagina": 4
+      }
+    },
+    {
+      "titulo": "Lo que no es normal",
+      "texto": "Sangrado de encías frecuente, hemartros o hematomas musculares. Si aparecen en la anamnesis, hay que pensar en un trastorno de la coagulación.",
+      "fuente": {
+        "pagina": 25
+      }
+    },
+    {
+      "titulo": "Tres pruebas básicas",
+      "texto": "Para valorar la hemostasia antes de operar: recuento de plaquetas, tiempo de protrombina y tiempo parcial de tromboplastina activada.",
+      "fuente": {
+        "pagina": 28
+      }
+    },
+    {
+      "titulo": "El riesgo infeccioso es mínimo",
+      "dato": "1/2.000.000",
+      "texto": "Es el riesgo de transmisión del VIH con una transfusión. También pueden transmitirse las hepatitis B y C.",
+      "fuente": {
+        "pagina": 40
+      }
+    },
+    {
+      "titulo": "Qué se busca al tratar el shock",
+      "texto": "Tres objetivos: asegurar el aporte de oxígeno a los tejidos, corregir la hipovolemia y mejorar el gasto cardiaco.",
+      "fuente": {
+        "pagina": 77
+      }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "comparacion",
+      "titulo": "Los cuatro grados de hemorragia",
+      "slides": [
+        {
+          "titulo": "Según el volumen perdido",
+          "tabla": {
+            "cols": [
+              "Grado",
+              "Pérdida",
+              "En un adulto de 70 kg"
+            ],
+            "filas": [
+              [
+                "I",
+                "Hasta el 15 %",
+                "Hasta 750 ml"
+              ],
+              [
+                "II",
+                "15-30 %",
+                "750-1.500 ml"
+              ],
+              [
+                "III",
+                "30-40 %",
+                "1.500-2.000 ml"
+              ],
+              [
+                "IV",
+                "Más del 40 %",
+                "Más de 2.000 ml"
+              ]
+            ]
+          }
+        },
+        {
+          "titulo": "De dónde salen las cifras",
+          "texto": "Todo parte de un volumen circulante de unos 5 litros. Si recuerdas los porcentajes, los mililitros salen solos."
+        }
+      ],
+      "pie": "La tabla que más se pregunta del tema. Apréndete los cortes: 15, 30 y 40 %. #hemorragia #grados",
+      "fuente": {
+        "pagina": 9
+      }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Por dónde va la sangre",
+      "slides": [
+        {
+          "titulo": "Según el lugar",
+          "items": [
+            "Externa: sale por una herida",
+            "Interna: queda dentro, sin salida al exterior",
+            "Exteriorizada: interna, pero sale por un orificio natural"
+          ]
+        },
+        {
+          "titulo": "Según el origen",
+          "items": [
+            "Arterial",
+            "Venosa",
+            "Capilar"
+          ]
+        }
+      ],
+      "pie": "Una hemorragia digestiva que sale como melena no es externa: es interna exteriorizada. #hemorragia",
+      "fuente": {
+        "pagina": 7
+      }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Quién necesita pruebas de coagulación antes de operar",
+      "slides": [
+        {
+          "tabla": {
+            "cols": [
+              "Historia de sangrado",
+              "Cirugía",
+              "Qué pedir"
+            ],
+            "filas": [
+              [
+                "Negativa",
+                "Menor",
+                "Nada"
+              ],
+              [
+                "Negativa",
+                "Mayor",
+                "Plaquetas y coagulación"
+              ],
+              [
+                "Sospechosa",
+                "Cualquiera",
+                "Estudio por Hematología"
+              ]
+            ]
+          }
+        },
+        {
+          "titulo": "Ejemplos de cirugía menor",
+          "texto": "Exéresis de un quiste sebáceo o una biopsia cutánea. Con historia negativa, no hacen falta pruebas de coagulación."
+        }
+      ],
+      "pie": "La anamnesis va primero: antecedentes personales y familiares de sangrado y fármacos. La analítica depende de lo que salga ahí. #preoperatorio",
+      "fuente": {
+        "pagina": 32
+      }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Siete causas adquiridas de sangrado en el operado",
+      "slides": [
+        {
+          "items": [
+            "Déficit de vitamina K",
+            "Anticoagulantes",
+            "Hepatopatía e insuficiencia renal",
+            "Trombocitopenia y trombocitopatía",
+            "Hipotermia"
+          ]
+        },
+        {
+          "titulo": "La que se olvida",
+          "texto": "La hipotermia. En un paciente frío las enzimas de la coagulación funcionan peor, aunque la analítica esté hecha a 37 °C."
+        }
+      ],
+      "pie": "Ninguna es rara en una planta de cirugía: anticoagulados, cirróticos, pacientes en diálisis o politraumatizados que llegan fríos. #coagulacion",
+      "fuente": {
+        "pagina": 29
+      }
+    },
+    {
+      "tipo": "error",
+      "titulo": "Pensar que transfundir no tiene riesgos",
+      "slides": [
+        {
+          "titulo": "Infecciosos",
+          "items": [
+            "VIH: 1 de cada 2.000.000",
+            "Hepatitis B y C"
+          ]
+        },
+        {
+          "titulo": "No infecciosos",
+          "items": [
+            "Hemólisis aguda por incompatibilidad ABO: 1 de cada 15.000",
+            "Lesión pulmonar aguda asociada a transfusión, TRALI",
+            "Inmunomodulación"
+          ]
+        }
+      ],
+      "pie": "La transfusión salva vidas, pero no es gratis: tiene riesgos infecciosos y no infecciosos que hay que poner en la balanza. #transfusion",
+      "fuente": {
+        "pagina": 41
+      }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Por qué el shock hipovolémico da piel pálida y fría",
+      "slides": [
+        {
+          "titulo": "El estímulo",
+          "texto": "La hipovolemia dispara un estímulo adrenérgico que contrae los vasos esplácnicos y cutáneos para mantener la sangre en cerebro y corazón."
+        },
+        {
+          "titulo": "Lo que se ve",
+          "texto": "Piel pálida y fría por la vasoconstricción cutánea, y sudorosa porque el simpático activa las glándulas sudoríparas."
+        }
+      ],
+      "pie": "El cuerpo sacrifica piel e intestino para salvar cerebro y corazón. #shock #hipovolemia",
+      "fuente": {
+        "pagina": 74
+      }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Hipovolemia sin perder sangre",
+      "slides": [
+        {
+          "items": [
+            "Pérdidas plasmáticas: grandes quemados",
+            "Pérdidas de agua: deshidratación, diabetes insípida, Addison",
+            "Pérdidas digestivas: vómitos, diarrea, fístulas",
+            "Tercer espacio: pancreatitis, peritonitis, obstrucción intestinal"
+          ]
+        },
+        {
+          "titulo": "El mecanismo del tercer espacio",
+          "texto": "Aumenta la permeabilidad capilar, el líquido se extravasa al espacio extravascular y forma edemas. El volumen sigue en el cuerpo, pero no circula."
+        }
+      ],
+      "pie": "El shock hipovolémico puede ser hemorrágico o no hemorrágico. Una pancreatitis grave puede vaciar el lecho vascular sin una gota de sangre fuera. #shockhipovolemico",
+      "fuente": {
+        "pagina": 71
+      }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "Cómo se reconoce el shock hipovolémico",
+      "slides": [
+        {
+          "titulo": "Lo que cuenta",
+          "items": [
+            "Sed",
+            "Decaimiento",
+            "Mareo",
+            "Sensación de fatiga"
+          ]
+        },
+        {
+          "titulo": "Lo que ves",
+          "items": [
+            "Piel fría, sudorosa, pálida, con livideces",
+            "Taquicardia y pulso débil y filiforme",
+            "Taquipnea e hipotensión",
+            "Oliguria y confusión mental"
+          ]
+        }
+      ],
+      "pie": "La confusión y la oliguria hablan de cerebro y riñón mal perfundidos. #shock #exploracion",
+      "fuente": {
+        "pagina": 76
+      }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "caso",
+      "gancho": "Dos puñaladas en el costado izquierdo.",
+      "escenas": [
+        "Varón de 20 años, heridas por arma blanca en el sexto espacio intercostal izquierdo.",
+        "Taquicárdico e hipotenso.",
+        "La radiografía muestra sangre en la cavidad pleural."
+      ],
+      "pregunta": "¿Cómo se llama ese hallazgo?",
+      "opciones": [
+        "Hemoptisis",
+        "Hemotórax",
+        "Neumotórax",
+        "Derrame pleural"
+      ],
+      "c": 1,
+      "explicacion": "La sangre en la cavidad pleural es un hemotórax. La hemoptisis es sangre expulsada con la tos. En este caso, el tubo de tórax drenó 1.500 ml y el paciente fue a toracotomía anterolateral izquierda.",
+      "fuente": {
+        "pagina": 17
+      }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "Joven, sano y va a una biopsia cutánea. ¿Coagulación?",
+      "escenas": [
+        "Mujer de 30 años, sin antecedentes personales ni familiares de sangrado.",
+        "No toma ninguna medicación.",
+        "Le van a quitar un quiste sebáceo."
+      ],
+      "pregunta": "¿Qué pruebas de coagulación necesita?",
+      "opciones": [
+        "Ninguna",
+        "Plaquetas, TP y TPTa",
+        "Estudio por Hematología"
+      ],
+      "c": 0,
+      "explicacion": "Con historia negativa de sangrado y cirugía menor no hacen falta pruebas de coagulación. Si la cirugía fuera mayor, plaquetas y coagulación; si la historia fuera sospechosa, Hematología.",
+      "fuente": {
+        "pagina": 32
+      }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Una pérdida de 1.700 ml en un adulto de 70 kg.",
+      "escenas": [
+        "Accidente de moto con fractura abierta de fémur.",
+        "Calculáis que ha perdido unos 1.700 ml de sangre."
+      ],
+      "pregunta": "¿Qué grado de hemorragia es?",
+      "opciones": [
+        "Grado I",
+        "Grado II",
+        "Grado III",
+        "Grado IV"
+      ],
+      "c": 2,
+      "explicacion": "El grado III corresponde a una pérdida del 30-40 % del volumen, unos 1.500-2.000 ml en un adulto de 70 kg. El grado II llega hasta 1.500 ml y el IV pasa de 2.000.",
+      "fuente": {
+        "pagina": 9
+      }
+    },
+    {
+      "tipo": "mito",
+      "gancho": "Sin sangrado no hay shock hipovolémico.",
+      "escenas": [
+        "Mujer de 65 años con dolor abdominal intenso irradiado a la espalda.",
+        "Amilasa y lipasa muy elevadas.",
+        "Pálida, sudorosa e hipotensa."
+      ],
+      "pregunta": "¿Puede ser un shock hipovolémico?",
+      "opciones": [
+        "No, no ha sangrado",
+        "Sí, por extravasación de líquido al tercer espacio",
+        "No, solo puede ser séptico"
+      ],
+      "c": 1,
+      "explicacion": "La pancreatitis aumenta la permeabilidad capilar y el líquido sale al espacio extravascular. Es una causa de shock hipovolémico no hemorrágico.",
+      "fuente": {
+        "pagina": 71
+      }
+    }
+  ]
+}

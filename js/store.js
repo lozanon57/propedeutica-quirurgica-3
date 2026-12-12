@@ -74,10 +74,10 @@ export function summary(cls, audio) {
   const largasDone = Object.values(largas).filter((v) => v.score != null).length;
   const audioDone = Object.keys(heard).length;
   const parts = [
-    testOk / cls.test.length,
-    cortasOk / cls.cortas.length,
-    largasDone / cls.largas.length,
-    audioDone / Math.max(1, audio.length),
+    testOk / Math.max(1, cls.test.length),
+    cortasOk / Math.max(1, cls.cortas.length),
+    largasDone / Math.max(1, cls.largas.length),
+    ...(audio?.length ? [audioDone / audio.length] : []),
   ];
   const pct = Math.round((parts.reduce((a, b) => a + b, 0) / parts.length) * 100);
   return { testDone, testOk, cortasDone, cortasOk, largasDone, audioDone, pct };

@@ -13,7 +13,10 @@ const CONF = [
 ];
 
 export function allCards(data) {
-  return data.classes.flatMap((c) => srs.cardsFor(c, store.get(c.id, "test"), store.get(c.id, "fallos")));
+  return data.classes.flatMap((c) => [
+    ...srs.cardsFor(c, store.get(c.id, "test"), store.get(c.id, "fallos")),
+    ...srs.socialCards(c, data.feed?.[c.id], store.get(c.id, "reels"), store.get(c.id, "saved")),
+  ]);
 }
 
 /** Lo que hay que repasar hoy, para la tarjeta de inicio y la cabecera del repaso. */

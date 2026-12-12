@@ -1,0 +1,389 @@
+{
+  "id": "q20",
+  "lite": true,
+  "n": 20,
+  "tema": "Tema 20",
+  "titulo": "Trauma penetrante",
+  "subtitulo": "Heridas por arma blanca y de fuego, balística, orificios y asta de toro",
+  "bloque": "trauma",
+  "bloquesTemario": [
+    "Traumatismos"
+  ],
+  "fuente": "trauma penetrante.pdf",
+  "glosario": [],
+  "test": [
+    {
+      "q": "En un servicio de urgencias de un hospital español se revisan los traumatismos penetrantes atendidos durante un año. Según la clase, ¿qué causa de traumatismo penetrante cabe esperar que sea la más frecuente en nuestro medio?",
+      "o": [
+        "Heridas por arma de fuego de caza",
+        "Heridas por asta de toro",
+        "Heridas por arma blanca",
+        "Heridas por empalamiento accidental"
+      ],
+      "c": 2,
+      "e": [
+        "Las armas largas de caza son las armas de fuego más implicadas en nuestro medio, pero las heridas por arma de fuego son mucho menos frecuentes que las de arma blanca.",
+        "Las cornadas son un problema característico en España, pero suponen unos 20 a 25 lesionados graves al año, muy lejos de las heridas por arma blanca.",
+        "La clase afirma que las heridas por arma blanca son la causa de traumatismo penetrante más frecuente en nuestro medio, y lo repite en los mensajes finales. En nuestro medio, la causa más frecuente de traumatismo penetrante es el arma blanca; pueden ser heridas múltiples y asociarse a lesiones contusas.",
+        "Los empalamientos son raros y la clase no los presenta como causa principal."
+      ],
+      "p": 3
+    },
+    {
+      "q": "Varón de 50 años agredido con un hacha de leña poco afilada. Presenta una herida en el antebrazo con bordes irregulares, contundidos y gran componente de aplastamiento. Según la clasificación de las heridas por arma blanca de la clase, ¿de qué tipo es?",
+      "o": [
+        "Herida punzante",
+        "Herida inciso-contusa",
+        "Herida incisa",
+        "Herida inciso-punzante"
+      ],
+      "c": 1,
+      "e": [
+        "La producen instrumentos con punta y sin filo, como agujas o punzones; dejan un orificio pequeño, no una herida contusa amplia.",
+        "La produce el filo poco afilado de un instrumento pesado, y el ejemplo típico de la clase es el «hachazo». Punzante = punta sin filo (punzón); incisa = filo (cuchillo); inciso-punzante = punta con filo (puñalada); inciso-contusa = filo poco afilado de instrumento pesado (hachazo).",
+        "La produce el filo de un instrumento cortante, como el cuchillo jamonero; los bordes son limpios, sin componente contuso.",
+        "La produce la punta de un instrumento con filo; es la «puñalada» típica."
+      ],
+      "p": 5
+    },
+    {
+      "q": "Varón de 27 años, hemodinámicamente estable y sin peritonismo, con una herida por arma blanca de 2 cm en el flanco abdominal anterior. Se explora la herida bajo anestesia local y asepsia: la fascia anterior está atravesada, pero la posterior y el peritoneo están íntegros. ¿Qué conclusión es correcta?",
+      "o": [
+        "La herida es penetrante y requiere laparotomía exploradora",
+        "Debe completarse el estudio con laparoscopia obligatoria",
+        "La herida es penetrante, pero puede tratarse sin cirugía",
+        "La herida no es penetrante y permite un alta precoz"
+      ],
+      "c": 3,
+      "e": [
+        "La clase exige la penetración de la fascia anterior, de la posterior y del peritoneo para considerar penetrante la herida; aquí no se cumple.",
+        "La laparoscopia se reserva para la sospecha de lesión gastrointestinal o diafragmática, que aquí no existe.",
+        "La herida no es penetrante, ya que la fascia posterior y el peritoneo están intactos.",
+        "Si la exploración es negativa permite un alta precoz, reduce la estancia, evita la radiación del TC y el riesgo de una cirugía innecesaria. Una herida abdominal solo es penetrante si atraviesa la fascia anterior, la posterior y el peritoneo; si la exploración local es negativa, permite el alta precoz."
+      ],
+      "p": 8
+    },
+    {
+      "q": "Las heridas por arma de fuego son lesiones de alta energía con gran capacidad destructiva. Según la fórmula de la energía cinética que se recoge en la clase, ¿qué factor del proyectil aumenta más su energía?",
+      "o": [
+        "La velocidad, porque la energía aumenta con su cuadrado",
+        "La masa, porque la energía aumenta con su cuadrado",
+        "El calibre, porque determina la forma del orificio de salida",
+        "La forma de la bala, porque determina la trayectoria"
+      ],
+      "c": 0,
+      "e": [
+        "La energía crece con el cuadrado de la velocidad, y por eso hoy se aumenta con pólvoras más eficaces y cañones más largos, que dan mayor velocidad de salida. EC = ½ mv²: la velocidad del proyectil es el determinante principal de la energía y de la destrucción tisular.",
+        "La masa influye de forma lineal, no al cuadrado; aumentar el calibre fue el primer recurso histórico, pero es menos eficaz.",
+        "El calibre se relaciona con la masa de la bala y con el tamaño del orificio de entrada, pero no es el factor que más aumenta la energía.",
+        "La forma del proyectil puede influir en su comportamiento, pero no figura en la fórmula de la energía cinética."
+      ],
+      "p": 14
+    },
+    {
+      "q": "Mujer de 31 años con una herida por arma blanca en el sexto espacio intercostal derecho, línea axilar anterior. Está estable, eupneica y con murmullo vesicular conservado. Según la clase, ¿cuál es la conducta inicial adecuada?",
+      "o": [
+        "Explorar la herida bajo anestesia local para ver si es penetrante",
+        "Dar el alta si la radiografía de tórax es normal, sin más estudio",
+        "Radiografía de tórax con eco FAST o TC, y valorar lesión abdominal",
+        "Laparotomía exploradora inmediata por herida toracoabdominal"
+      ],
+      "c": 2,
+      "e": [
+        "La clase es tajante: la exploración local de la herida nunca está indicada en las heridas torácicas.",
+        "Una radiografía normal no basta en una herida por debajo del quinto espacio intercostal, porque puede haber lesión de vísceras abdominales.",
+        "Se hace radiografía de tórax con eco FAST (cardiac box) o TC con contraste, y se considera la afectación abdominal porque el diafragma desciende más de 5 cm en espiración y desde el quinto espacio puede haber lesión intraabdominal. Herida torácica penetrante estable: no explorar la herida; radiografía de tórax ± eco FAST o TC; desde el quinto espacio intercostal pensar también en lesión abdominal.",
+        "La laparotomía inmediata no está indicada en una paciente estable sin peritonismo ni hallazgos de imagen."
+      ],
+      "p": 10
+    },
+    {
+      "q": "En el paciente estable con herida por arma blanca en el tronco, la exploración local de la herida tiene limitaciones. Dejando aparte las heridas torácicas, ¿en qué situación considera la clase que esta exploración no es posible, y no solo difícil?",
+      "o": [
+        "En el paciente con obesidad importante",
+        "En la herida con hematoma de pared asociado",
+        "En el paciente intoxicado y agitado",
+        "En la herida localizada en la región posterior"
+      ],
+      "c": 3,
+      "e": [
+        "La clase incluye la obesidad entre las circunstancias que dificultan la exploración, pero no la impiden.",
+        "El hematoma de pared complica la valoración de las capas, pero según la clase es una dificultad, no una imposibilidad.",
+        "El paciente intoxicado y agitado también figura entre los casos difíciles, no entre los imposibles.",
+        "La clase señala que la exploración local no es posible en las lesiones posteriores, a diferencia de las otras situaciones, que solo la dificultan. La exploración local es difícil en obesos, con hematomas o en pacientes intoxicados y agitados, no es posible en las heridas posteriores y nunca se hace en las torácicas."
+      ],
+      "p": 8
+    },
+    {
+      "q": "Varón de 38 años que llega a urgencias con un cuchillo clavado en el hipocondrio izquierdo. Está consciente, con TA 125/80 mmHg y FC 90 lpm. Sus acompañantes preguntan por qué no se le ha retirado ya el arma. Según la clase, ¿cuál es la conducta correcta?",
+      "o": [
+        "Retirarlo en urgencias y explorar el trayecto con el dedo",
+        "Retirarlo en urgencias tras realizar una TC con contraste",
+        "Retirarlo en quirófano, bajo control quirúrgico",
+        "Dejarlo colocado y mantener observación clínica 24 horas"
+      ],
+      "c": 2,
+      "e": [
+        "Retirar el arma fuera del quirófano expone a una hemorragia incontrolable; la exploración digital del trayecto no está indicada.",
+        "La TC puede ayudar a planificar, pero no cambia el principio de que la extracción debe hacerse bajo control quirúrgico.",
+        "La extracción debe realizarse bajo control quirúrgico, y en tórax y abdomen puede hacerse por laparoscopia o toracoscopia, porque no siempre hay lesión visceral. El arma blanca in situ se extrae siempre bajo control quirúrgico (a veces por laparoscopia o toracoscopia), nunca en urgencias.",
+        "El arma no se deja indefinidamente; es indicación quirúrgica urgente."
+      ],
+      "p": 9
+    },
+    {
+      "q": "La evisceración tras una herida abdominal por arma blanca se considera habitualmente una indicación de laparotomía inmediata. Según la clase, ¿qué matiz existe respecto a la salida de epiplón?",
+      "o": [
+        "Es más discutida, porque hasta un 30 % no tiene lesiones intraabdominales",
+        "Obliga a laparotomía porque la lesión visceral es casi constante",
+        "Contraindica la laparoscopia y obliga a reintroducir el epiplón",
+        "Permite el alta tras reintroducirlo si la eco FAST es negativa"
+      ],
+      "c": 0,
+      "e": [
+        "La clase señala que la salida de epiplón es más controvertida, porque algunos grupos han encontrado hasta un 30 % de pacientes sin lesiones intraabdominales. Evisceración = laparotomía inmediata por consenso; la salida aislada de epiplón es más discutida (hasta un 30 % sin lesiones).",
+        "Es el razonamiento clásico, pero la clase lo matiza; precisamente la ausencia de lesiones en una parte de los pacientes alimenta la controversia.",
+        "La clase no lo afirma; además, reintroducir el epiplón en urgencias no está indicado.",
+        "La eco FAST tiene una alta tasa de falsos negativos en el trauma penetrante y no es fiable para descartar lesiones; no permite el alta."
+      ],
+      "p": 9
+    },
+    {
+      "q": "En un hospital con todos los recursos se valora a un paciente estable con una herida abdominal penetrante por arma blanca. Según la clase, ¿qué afirmación sobre las pruebas diagnósticas es correcta?",
+      "o": [
+        "La eco FAST es la técnica de elección para descartar lesiones intraabdominales",
+        "La exploración física seriada carece de valor en el trauma penetrante",
+        "La laparoscopia está indicada de rutina en toda herida penetrante",
+        "La TC con contraste intravenoso es la técnica de elección, con un VPN del 100 %"
+      ],
+      "c": 3,
+      "e": [
+        "La clase señala que la eco FAST, propuesta para cribar hemoperitoneo, tiene una alta tasa de falsos negativos y no es fiable para diagnosticar lesiones intraabdominales.",
+        "Al contrario, la exploración clínica seriada es uno de los pilares del manejo del paciente estable.",
+        "La laparoscopia exploradora se indica cuando se sospecha lesión gastrointestinal o diafragmática, no de forma sistemática.",
+        "La TC con contraste intravenoso, con un valor predictivo negativo del 100 %, es la técnica de elección en centros con elevados recursos. Herida abdominal penetrante estable: exploración seriada, TC con contraste (VPN 100 %) como técnica de elección y laparoscopia si se sospecha lesión GI o diafragmática; la eco FAST no es fiable."
+      ],
+      "p": 11
+    },
+    {
+      "q": "Varón de 33 años con una herida por arma blanca en la región glútea derecha. Está estable (TA 118/72 mmHg, FC 96 lpm) y la TC con contraste muestra extravasación activa de contraste de una rama arterial profunda, sin lesión visceral. ¿Qué opción terapéutica es la más adecuada según la clase?",
+      "o": [
+        "Exploración quirúrgica abierta de la región glútea",
+        "Angioembolización",
+        "Compresión externa y observación sin más medidas",
+        "Ligadura de la arteria ilíaca interna por vía abdominal"
+      ],
+      "c": 1,
+      "e": [
+        "La cirugía abierta en una región de difícil acceso es más agresiva y menos eficaz en un paciente estable con un sangrado localizado.",
+        "La clase indica la angioembolización en lesiones con sangrado activo y la considera especialmente útil en lesiones vasculares de difícil acceso, como el retroperitoneo, la región paravertebral o la glútea. Angioembolización: sangrado activo en víscera sólida y lesiones vasculares de difícil acceso (retroperitoneo, paravertebral, glútea) en el paciente estable.",
+        "Con extravasación activa de contraste no basta con observar; hay un sangrado que tratar.",
+        "Es una medida agresiva e innecesaria cuando la embolización selectiva controla el sangrado."
+      ],
+      "p": 12
+    },
+    {
+      "q": "Un varón de 30 años sufre una cornada en el muslo durante un festejo taurino popular. Según la clase, ¿qué principio general se aplica a todas las heridas por asta de toro?",
+      "o": [
+        "Se consideran infectadas: antitetánica, antibiótico amplio y desbridamiento",
+        "Se consideran limpias y admiten cierre primario sin antibioterapia",
+        "Precisan antibiótico solo si la herida mide más de 10 cm",
+        "Precisan antitetánica, pero debe evitarse el antibiótico empírico"
+      ],
+      "c": 0,
+      "e": [
+        "La clase afirma que siempre se consideran infectadas, y que precisan profilaxis antitetánica, antibioterapia de amplio espectro y, a menudo, desbridamiento quirúrgico. Toda herida por asta de toro se considera infectada: profilaxis antitetánica, antibiótico de amplio espectro y desbridamiento quirúrgico frecuente.",
+        "Es lo contrario; la contaminación masiva impide considerarlas limpias.",
+        "La clase no fija ningún umbral de longitud; todas se consideran infectadas.",
+        "El antibiótico de amplio espectro forma parte del tratamiento estándar, junto con la profilaxis antitetánica."
+      ],
+      "p": 21
+    },
+    {
+      "q": "Varón de 25 años herido de bala en el muslo. En la cara anterior presenta un orificio pequeño y redondeado, de diámetro similar al calibre de la bala; en la cara posterior, una herida mayor, irregular y de aspecto estrellado. ¿Qué interpretación es correcta según la clase?",
+      "o": [
+        "El orificio pequeño es de salida, porque el proyectil pierde energía al atravesar",
+        "Son dos orificios de entrada, porque tienen aspecto distinto",
+        "El orificio pequeño indica un disparo a quemarropa",
+        "El orificio estrellado y mayor es el de salida"
+      ],
+      "c": 3,
+      "e": [
+        "La clase indica lo contrario: el orificio de entrada es igual o menor que el calibre, y el de salida es mayor.",
+        "La diferencia de tamaño y forma es justamente la que distingue la entrada de la salida; no indica dos disparos.",
+        "El disparo a quemarropa se caracteriza por quemaduras con tatuaje de pólvora, y en él la entrada es algo mayor que el proyectil.",
+        "El orificio de salida es mayor que el de entrada, habitualmente estrellado, y mucho mayor si el proyectil ha tenido acción explosiva. Entrada: igual o menor que el calibre; salida: mayor y estrellada. Para el trayecto, orificios más balas deben sumar un número par."
+      ],
+      "p": 16
+    },
+    {
+      "q": "Varón de 22 años con una herida por arma de fuego en sedal en la pantorrilla izquierda, con orificios de entrada y salida limpios. A las 6 horas refiere dolor desproporcionado, la pantorrilla está tensa y el dolor aumenta con la extensión pasiva del pie. ¿Qué complicación sospechar y cómo tratarla?",
+      "o": [
+        "Trombosis venosa profunda; anticoagulación",
+        "Síndrome compartimental por hematoma; fasciotomía",
+        "Infección por gas; desbridamiento y oxígeno hiperbárico",
+        "Lesión nerviosa por la onda de choque; observación"
+      ],
+      "c": 1,
+      "e": [
+        "La trombosis venosa no explica un cuadro tan precoz de dolor con tensión y empeoramiento a la extensión pasiva.",
+        "En los sedales de la pantorrilla puede formarse un hematoma en un estuche aponeurótico inextensible que causa un síndrome compartimental, que se trata con fasciotomía. Herida en sedal: generalmente tratamiento conservador, salvo penetración en cavidad, sospecha de lesión vascular o síndrome compartimental (fasciotomía).",
+        "La infección por gas no aparece a las pocas horas en una herida limpia y no es lo que describe la clase.",
+        "Una lesión nerviosa no produce pantorrilla tensa ni dolor a la extensión pasiva; observar retrasaría un tratamiento urgente."
+      ],
+      "p": 18
+    },
+    {
+      "q": "Al comparar el manejo de las heridas abdominales por arma de fuego con el de las heridas por arma blanca en el paciente estable, ¿qué afirmación es correcta según la clase?",
+      "o": [
+        "Las heridas por arma de fuego se tratan con exploración local de la herida",
+        "El manejo no operatorio es la norma en las heridas por arma de fuego",
+        "El manejo no operatorio de las heridas por arma de fuego no suele estar indicado",
+        "En las heridas por arma de fuego el trayecto es siempre recto y predecible"
+      ],
+      "c": 2,
+      "e": [
+        "La exploración local de la herida se describe para el arma blanca abdominal anterior, no para el arma de fuego.",
+        "Es lo contrario; el manejo no operatorio en el arma de fuego solo se ha mostrado seguro en algunas series de casos.",
+        "Aunque algunas series lo consideran seguro, la clase indica que el manejo no operatorio de las lesiones por arma de fuego no suele estar indicado. En las heridas por arma de fuego el trayecto es impredecible y el manejo no operatorio no suele estar indicado; la mayoría acaban en cirugía.",
+        "La clase advierte de cambios bruscos de dirección al chocar con estructuras de mayor resistencia, como las óseas."
+      ],
+      "p": 19
+    },
+    {
+      "q": "Varón de 45 años volteado por un toro en un encierro. La piel del periné y de la región inguinal está íntegra, sin heridas, pero presenta dolor intenso, tumefacción creciente y taquicardia progresiva. Según la clase, ¿qué tipo de lesión debe sospecharse?",
+      "o": [
+        "Herida despistante, porque la lesión está lejos del punto de impacto",
+        "Contusión superficial sin riesgo, al no existir solución de continuidad",
+        "Cornada típica con un único trayecto y escasa destrucción",
+        "Cornada envainada o cerrada, con posibles lesiones internas graves"
+      ],
+      "c": 3,
+      "e": [
+        "La herida despistante está a distancia de la puerta de entrada o queda eclipsada por otra más aparatosa; aquí no hay puerta de entrada.",
+        "La piel íntegra no descarta lesiones graves; la tumefacción creciente y la taquicardia sugieren hemorragia profunda.",
+        "La cornada típica rompe la piel y tiene varios trayectos en abanico; no es el caso.",
+        "La cornada envainada o cerrada mantiene la piel íntegra pero afecta a planos profundos, puede pasar desapercibida y asocia lesiones internas muy graves. Cornada envainada: piel íntegra con lesiones profundas graves que pueden pasar inadvertidas; la integridad cutánea no tranquiliza."
+      ],
+      "p": 24
+    }
+  ],
+  "cortas": [
+    {
+      "q": "Varón con una herida por arma de fuego disparada a quemarropa. ¿Qué hallazgo cutáneo característico produce este tipo de disparo y a qué se debe? Responda en un máximo de veinte palabras.",
+      "r": "Quemadura con tatuaje característico, por impregnación de partículas de pólvora en la piel.",
+      "k": [
+        [
+          "quemadur"
+        ],
+        [
+          "tatuaj"
+        ],
+        [
+          "polvor"
+        ]
+      ],
+      "e": "Cuando el disparo se hace a quemarropa, la boca del arma está tan cerca de la piel que, además del proyectil, alcanzan al paciente los gases calientes y las partículas de pólvora que salen con él. Los gases producen una quemadura en torno al orificio de entrada, y las partículas de pólvora se incrustan en la piel y dejan un tatuaje característico, que no desaparece al limpiar la herida. El hallazgo tiene interés clínico y médico-legal, porque informa de la distancia del disparo. La clase añade que en estos disparos es frecuente la lesión visceral o de un paquete vascular, y que ante la evidencia de esas lesiones se debe intervenir. Se considera acertada la respuesta que recoja la quemadura y el tatuaje por impregnación de partículas de pólvora.",
+      "max": 24,
+      "p": 17
+    },
+    {
+      "q": "¿Qué es una herida por arma de fuego «en sedal» y cuál es su tratamiento habitual cuando no hay complicaciones? Responda en un máximo de veinte palabras.",
+      "r": "Túnel limpio con orificio de entrada y salida; desinfectar los orificios, elevar la región y reposo.",
+      "k": [
+        [
+          "entrad"
+        ],
+        [
+          "salid"
+        ],
+        [
+          "desinfectar"
+        ],
+        [
+          "repos"
+        ]
+      ],
+      "e": "La herida en sedal se produce cuando la bala atraviesa el organismo y deja una herida limpia en túnel, con poca destrucción tisular y con un orificio de entrada y otro de salida. Como la energía transferida a los tejidos es limitada, en general no precisa tratamiento quirúrgico específico: basta desinfectar los orificios, colocar la región elevada y mantener reposo. La cirugía se reserva para situaciones concretas: cuando el trayecto es penetrante en una cavidad visceral, cuando se sospecha lesión de un paquete vascular, hay sangrado abundante o una gran tumefacción por hematoma, o cuando aparece un síndrome compartimental. Se considera acertada la respuesta que recoja el trayecto en túnel con orificio de entrada y de salida y el tratamiento con desinfección de los orificios, elevación y reposo.",
+      "max": 24,
+      "p": 18
+    },
+    {
+      "q": "En el manejo básico de las heridas penetrantes, ¿en qué situaciones indica la clase la profilaxis antibiótica? Responda en un máximo de veinte palabras.",
+      "r": "Heridas contaminadas, penetrantes en mucosa o en cavidad torácica o abdominal, y con afectación de hueso, tendones o estructuras nobles.",
+      "k": [
+        [
+          "contaminada"
+        ],
+        [
+          "mucos"
+        ],
+        [
+          "cavidad"
+        ],
+        [
+          "hueso"
+        ]
+      ],
+      "e": "La clase distingue entre profilaxis y tratamiento antibiótico. La profilaxis se administra cuando la herida, aunque todavía no esté infectada, tiene un riesgo alto de infectarse: si está contaminada, si penetra en una mucosa o en la cavidad torácica o abdominal, o si afecta a hueso, tendones u otras estructuras nobles, cuya infección tiene consecuencias graves. El tratamiento antibiótico, en cambio, se reserva para las heridas ya infectadas, con gran destrucción tisular o suciedad, o con vertido gastrointestinal. A ambos se suman el lavado, el desbridamiento de cuerpos extraños y tejido desvitalizado y la profilaxis antitetánica. Se considera acertada la respuesta que recoja la contaminación, la penetración en mucosa o en cavidad y la afectación de hueso, tendones o estructuras nobles.",
+      "max": 24,
+      "p": 13
+    },
+    {
+      "q": "En las heridas por asta de toro el pronóstico depende de la localización anatómica. ¿Cuál es la localización más frecuente, con su porcentaje, y qué estructura se lesiona típicamente en la región inguinal? Responda en un máximo de veinte palabras.",
+      "r": "La extremidad inferior (65 %), más a menudo la derecha; en la región inguinal, los vasos femorales.",
+      "k": [
+        [
+          "extremidad inferior"
+        ],
+        [
+          "65"
+        ],
+        [
+          "femorale"
+        ]
+      ],
+      "e": "Según la clase, las heridas por asta de toro se localizan sobre todo en la extremidad inferior, en torno al 65 % de los casos, con mayor frecuencia en el lado derecho. Le siguen la región inguinal, en torno al 10 %, donde el peligro es la lesión de los vasos femorales, con riesgo de hemorragia grave; la región perineal o el empalamiento, en torno al 7 %, con lesión escrotal y del aparato esfinteriano; y la lesión intestinal, en torno al 10 %. Conocer esta distribución ayuda a anticipar las lesiones graves en una cornada y a priorizar su exploración, porque el pronóstico depende de la localización y de las lesiones asociadas. Se considera acertada la respuesta que recoja la extremidad inferior con el 65 % y los vasos femorales en la región inguinal.",
+      "max": 24,
+      "p": 21
+    }
+  ],
+  "largas": [
+    {
+      "q": "Varón de 30 años que llega a urgencias con una herida por arma blanca en el abdomen tras una reyerta. Exponga, en un máximo de 350 palabras, el manejo de las heridas por arma blanca: sus características biomecánicas, la decisión inicial según la situación hemodinámica, el estudio del paciente estable con herida abdominal o torácica, las indicaciones quirúrgicas urgentes y el papel del manejo no operatorio y de la angioembolización.",
+      "guia": "Escribe primero tu respuesta (máximo 350 palabras) y después compárala con la respuesta modelo y la rúbrica.",
+      "modelo": "Las heridas por arma blanca son el traumatismo penetrante más frecuente en nuestro medio. Son lesiones de baja energía, con trayectorias rectas y predecibles, de modo que la probabilidad de lesión depende de la región anatómica. Pueden ser múltiples y asociarse a traumatismos cerrados, por lo que exigen una exploración completa, y una herida de entrada pequeña puede ocultar lesiones graves. El manejo sigue los principios del ATLS, y la primera pregunta es si el paciente está hemodinámicamente estable. Si está inestable, hay que localizar el sangrado con la exploración física, la E-FAST y los tubos de drenaje torácico, y controlarlo quirúrgicamente. Si está estable, la pregunta es si tiene una lesión que precise tratamiento quirúrgico. En el abdomen, la exploración local de la herida, bajo anestesia local y asepsia, solo la considera penetrante si atraviesa la fascia anterior, la posterior y el peritoneo; si es negativa permite un alta precoz y evita la radiación del TC y la cirugía innecesaria. Es difícil en obesos, con hematomas o en intoxicados agitados, y no es posible en heridas posteriores. Se completa con exploración clínica seriada. La E-FAST tiene una alta tasa de falsos negativos; el TC con contraste intravenoso, con un valor predictivo negativo del 100 %, es la técnica de elección en centros con recursos, y la laparoscopia se indica si se sospecha lesión gastrointestinal o diafragmática. En el tórax nunca se explora la herida: se descartan lesiones de riesgo vital inminente y se realiza radiografía con E-FAST o TC; desde el quinto espacio intercostal puede haber lesión abdominal. Son indicaciones quirúrgicas urgentes la inestabilidad hemodinámica, la evisceración, el arma in situ, que se extrae bajo control quirúrgico, la sospecha de lesión de víscera hueca o de víscera sólida no tratable sin cirugía y el empeoramiento o la aparición de peritonismo durante el seguimiento. Fuera de ellas, el manejo no operatorio es seguro en centros con todos los medios, y la angioembolización está indicada en víscera sólida con sangrado activo y en lesiones vasculares de difícil acceso. La herida se lava y desbrida, con profilaxis antitetánica.",
+      "rubrica": [
+        {
+          "c": "Características: causa penetrante más frecuente, baja energía, trayectoria predecible, posibles heridas múltiples y lesiones ocultas",
+          "p": 1.7
+        },
+        {
+          "c": "Decisión inicial por la estabilidad hemodinámica; en el inestable, localizar y controlar el sangrado",
+          "p": 1.7
+        },
+        {
+          "c": "Exploración local de la herida: criterio de penetración, utilidad y limitaciones",
+          "p": 1.7
+        },
+        {
+          "c": "Pruebas en el abdomen del paciente estable: exploración seriada, E-FAST poco fiable, TC de elección y laparoscopia",
+          "p": 1.7
+        },
+        {
+          "c": "Particularidades de la herida torácica: no explorarla y sospechar lesión abdominal desde el quinto espacio intercostal",
+          "p": 0.8
+        },
+        {
+          "c": "Indicaciones quirúrgicas urgentes",
+          "p": 1.7
+        },
+        {
+          "c": "Manejo no operatorio en centros con medios y angioembolización",
+          "p": 0.7
+        }
+      ],
+      "p": 7
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "id": "q15",
+  "emoji": "🔥",
+  "bio": "Profundidad, extensión y las tres amenazas del gran quemado: volumen, vía aérea y monóxido de carbono. Eléctricas y químicas, aparte.",
+  "historias": [
+    {
+      "titulo": "Casi siempre, en casa",
+      "dato": "70 %",
+      "texto": "Más del 70 % de las quemaduras se producen en accidentes domésticos. Los agentes son tres: térmicos, químicos y eléctricos.",
+      "fuente": { "pagina": 3 }
+    },
+    {
+      "titulo": "La profundidad, por su aspecto",
+      "texto": "Primer grado: solo epidermis. Segundo superficial: ampollas, exudado y mucho dolor. Segundo profundo: escara seca, blanco céreo. Tercero: oscuro como cuero y no duele.",
+      "fuente": { "pagina": 10 }
+    },
+    {
+      "titulo": "La extensión, con la regla de los 9",
+      "texto": "La regla de los 9 de Wallace estima el porcentaje de superficie corporal quemada. El primer grado no entra en la cuenta.",
+      "fuente": { "pagina": 12 }
+    },
+    {
+      "titulo": "Qué es un gran quemado",
+      "dato": "> 20 %",
+      "texto": "Más del 20 % de superficie corporal con quemaduras de segundo o tercer grado. Ahí empiezan los problemas hemodinámicos y respiratorios.",
+      "fuente": { "pagina": 15 }
+    },
+    {
+      "titulo": "La saturación miente",
+      "texto": "En un incendio en lugar cerrado, asume intoxicación por CO. El pulsioxímetro puede marcar normal: pide gasometría arterial y da oxígeno al 100 %.",
+      "fuente": { "pagina": 23 }
+    },
+    {
+      "titulo": "Las eléctricas engañan",
+      "texto": "Suelen ser más graves de lo que parece en la superficie: la corriente viaja por vasos, músculos y nervios. ECG a todos y vigilar el riñón.",
+      "fuente": { "pagina": 50 }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "comparacion",
+      "titulo": "Cuatro profundidades, cuatro aspectos",
+      "slides": [
+        {
+          "titulo": "Mírala antes de tocarla",
+          "tabla": {
+            "cols": ["Grado", "Cómo se ve", "¿Duele?"],
+            "filas": [
+              ["Primero", "Solo epidermis, eritema", "Sí"],
+              ["Segundo superficial", "Edema, ampollas, exudado", "Mucho"],
+              ["Segundo profundo", "Escara seca, blanco céreo", "Menos"],
+              ["Tercero", "Oscuro, como cuero", "No"]
+            ]
+          }
+        },
+        {
+          "titulo": "Por qué importa",
+          "texto": "La profundidad sirve para tres cosas: medir la gravedad, decidir el tratamiento local y predecir el resultado funcional y estético."
+        }
+      ],
+      "pie": "Lo que más confunde en el examen: la quemadura que no duele no es la leve, es la de espesor total, porque ya no quedan terminaciones nerviosas. #quemaduras #exploración",
+      "fuente": { "pagina": 8 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Cinco signos que hacen sospechar inhalación",
+      "slides": [
+        {
+          "titulo": "Busca en la cara y la voz",
+          "items": [
+            "Esputo carbonáceo",
+            "Quemaduras faciales o en el cuello",
+            "Pelo, pestañas y cejas chamuscadas",
+            "Orofaringe inflamada",
+            "Voz ronca y estridor"
+          ]
+        },
+        {
+          "titulo": "Y recuerda el reloj",
+          "texto": "El edema y la necrosis de la mucosa pueden obstruir la vía aérea superior hasta pasadas 24 horas. Que respire bien al llegar no garantiza que siga así."
+        }
+      ],
+      "pie": "La lesión por inhalación es lo que convierte una quemadura grave en una urgencia de vía aérea. #víaaérea #granquemado",
+      "fuente": { "pagina": 21 }
+    },
+    {
+      "tipo": "numero",
+      "titulo": "De 4 horas a 40 minutos",
+      "slides": [
+        {
+          "titulo": "Vida media del CO",
+          "items": [
+            "Respirando aire ambiente: unas 4 horas",
+            "Con oxígeno al 100 %: 40-50 minutos"
+          ]
+        },
+        {
+          "texto": "El monóxido desplaza al oxígeno de la hemoglobina. Sospéchalo ante cefalea, confusión o coma, y no te fíes de una saturación normal."
+        }
+      ],
+      "pie": "El oxígeno al 100 % no es un detalle: acorta la eliminación del CO a una quinta parte. #monóxido #urgencias",
+      "fuente": { "pagina": 23 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Cuánto suero y cómo saber si basta",
+      "slides": [
+        {
+          "titulo": "La fórmula de la clase",
+          "texto": "**2 ml × kg × % de superficie quemada / 16** = ml de suero por hora en las primeras horas. Solo cuenta el segundo y el tercer grado."
+        },
+        {
+          "titulo": "Ejemplo",
+          "texto": "70 kg con un 45 % quemado: 2 × 70 × 45 = 6.300; entre 16, unos 400 ml/h."
+        },
+        {
+          "titulo": "El objetivo",
+          "texto": "Diuresis de 30-50 ml/h, medida con sonda vesical. La orina es la que dice si la reposición es suficiente."
+        }
+      ],
+      "pie": "Por qué hace falta tanto volumen: la lesión libera sustancias vasoactivas, aumenta la permeabilidad capilar y el plasma se va al edema. #shock #fluidoterapia",
+      "fuente": { "pagina": 60 }
+    },
+    {
+      "tipo": "error",
+      "titulo": "Tres cosas que no se hacen en una quemadura de segundo grado",
+      "slides": [
+        {
+          "items": [
+            "Romper las ampollas o aplicar antisépticos",
+            "Poner compresas frías",
+            "Arrancar la ropa que está pegada a la piel"
+          ]
+        },
+        {
+          "titulo": "Lo que sí",
+          "texto": "Quitar el resto de la ropa, cubrir con paños limpios y actualizar la vacunación antitetánica."
+        }
+      ],
+      "pie": "Los cuidados locales del segundo grado superficial, tal como los da la clase. #curas",
+      "fuente": { "pagina": 27 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Ácido o álcali: cuál es peor",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["", "Ácidos", "Álcalis"],
+            "filas": [
+              ["Necrosis", "Por coagulación", "Por licuefacción"],
+              ["Penetración", "Se frena", "Más profunda"],
+              ["Gravedad", "Menor", "Mayor"]
+            ]
+          }
+        },
+        {
+          "titulo": "Tratamiento",
+          "texto": "Cepillar el producto y lavar con mucha agua tibia 20-30 minutos; en los ojos, hasta 8 horas. Los neutralizantes no son mejores que el agua."
+        }
+      ],
+      "pie": "Solo un 3 % de las quemaduras son químicas, pero causan el 30 % de las muertes por quemadura. #químicas",
+      "fuente": { "pagina": 34 }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "Por qué la víctima se queda pegada al cable",
+      "slides": [
+        {
+          "texto": "La corriente estimula los músculos y los tetaniza: la mano no puede soltar el conductor. Si el trayecto cruza el corazón, puede provocar fibrilación ventricular."
+        },
+        {
+          "titulo": "El trayecto",
+          "texto": "La electricidad sigue el camino de menor resistencia: vasos, músculos y nervios conducen bien; hueso y piel, mal. Por eso el daño profundo supera al que se ve."
+        }
+      ],
+      "pie": "Un 10 % muere en los primeros minutos por fibrilación ventricular. Antes de tocar a la víctima, corta la corriente o aíslate. #eléctricas",
+      "fuente": { "pagina": 43 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Cuándo derivar a un centro de quemados",
+      "slides": [
+        {
+          "items": [
+            "Segundo o tercer grado en más del 10 % de superficie",
+            "Cara, ojos, orejas, manos, pies, genitales, periné o grandes articulaciones",
+            "Tercer grado de cualquier tamaño",
+            "Eléctricas o químicas significativas, o lesión por inhalación"
+          ]
+        },
+        {
+          "titulo": "Y además",
+          "items": [
+            "Quemaduras graves con otras lesiones",
+            "Pacientes con enfermedades graves de base",
+            "Niños en centros sin personal o equipo adecuado"
+          ]
+        }
+      ],
+      "pie": "Ojo al umbral: para hablar de gran quemado la clase usa el 20 %, pero para derivar basta el 10 %. #derivación",
+      "fuente": { "pagina": 51 }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "caso",
+      "gancho": "Saltó de un primer piso en llamas. Habla con voz normal.",
+      "escenas": [
+        "Varón de 29 años. Su ropa ardía; los testigos apagaron el fuego.",
+        "Consciente y agitado. Quemaduras extensas en cabeza y parte superior del cuerpo.",
+        "La voz es normal y satura bien."
+      ],
+      "pregunta": "¿Qué hay que asumir de entrada?",
+      "opciones": ["Que no hay riesgo respiratorio", "Inhalación e intoxicación por CO", "Solo una quemadura cutánea"],
+      "c": 1,
+      "explicacion": "Incendio en lugar cerrado y quemaduras faciales: hay que sospechar lesión por inhalación e intoxicación por CO. La saturación puede ser normal y no es real; gasometría y oxígeno al 100 %.",
+      "fuente": { "pagina": 58 }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "La quemadura que no duele, ¿es la más leve?",
+      "escenas": [
+        "Una zona oscura, acartonada, como cuero.",
+        "La pinchas y el paciente no nota nada."
+      ],
+      "pregunta": "¿Qué profundidad es?",
+      "opciones": ["Primer grado", "Segundo grado superficial", "Tercer grado"],
+      "c": 2,
+      "explicacion": "El tercer grado destruye las terminaciones nerviosas: no duele. El segundo grado superficial, con ampollas y exudado, es el que más duele.",
+      "fuente": { "pagina": 11 }
+    },
+    {
+      "tipo": "mito",
+      "gancho": "Para un ácido, un neutralizante. ¿Verdad?",
+      "escenas": [
+        "Llega un trabajador con una salpicadura química en el antebrazo.",
+        "Alguien propone neutralizar el producto antes de lavar."
+      ],
+      "pregunta": "¿Qué es lo correcto?",
+      "opciones": ["Neutralizar primero", "Cepillar y lavar con mucha agua", "Cubrir y esperar"],
+      "c": 1,
+      "explicacion": "Se cepilla el producto y se irriga con abundante agua tibia 20-30 minutos. Los agentes neutralizantes no son superiores al agua.",
+      "fuente": { "pagina": 37 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Un electricista con una marca pequeña en la mano.",
+      "escenas": [
+        "Contacto con alta tensión. Perdió el conocimiento unos segundos.",
+        "En la piel solo se ven las marcas de entrada y salida."
+      ],
+      "pregunta": "¿Qué necesita además de curar la piel?",
+      "opciones": ["Alta con analgesia", "ECG, monitorización y vigilar el riñón", "Solo vacuna antitetánica"],
+      "c": 1,
+      "explicacion": "ECG a todos; monitorización prolongada si hubo alto voltaje, pérdida de conocimiento o arritmia, y control de la función renal. El daño profundo supera al visible.",
+      "fuente": { "pagina": 47 }
+    }
+  ]
+}

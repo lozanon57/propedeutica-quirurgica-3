@@ -1,0 +1,271 @@
+{
+  "id": "q03",
+  "emoji": "🧼",
+  "bio": "El reloj de Friedrich, la anestesia local, limpiar frente a desinfectar frente a esterilizar, y cómo explorar una herida antes de cerrarla.",
+  "historias": [
+    {
+      "titulo": "El objetivo",
+      "texto": "Cicatrización rápida, sin complicaciones ni secuelas: controlar la hemorragia y recuperar la función y la estética, respetando la asepsia.",
+      "fuente": { "pagina": 3 }
+    },
+    {
+      "titulo": "El intervalo libre",
+      "dato": "6 h",
+      "texto": "Durante unas horas los gérmenes contaminan la herida pero aún no la infectan. En ese plazo se pueden extirpar junto con el tejido contundido.",
+      "fuente": { "pagina": 9 }
+    },
+    {
+      "titulo": "Cuándo aparece la infección",
+      "dato": "Día 4",
+      "texto": "A partir del cuarto día: dolor, enrojecimiento y exudado. Se retiran suturas, se drena, se desbrida y se cierra de forma diferida.",
+      "fuente": { "pagina": 6 }
+    },
+    {
+      "titulo": "Herida limpia y reciente",
+      "texto": "No lleva antibiótico de entrada. Se reserva para heridas sucias, contaminadas, con cuerpos extraños, mordeduras o más de 6 h de evolución.",
+      "fuente": { "pagina": 20 }
+    },
+    {
+      "titulo": "Lo primero en quirófano",
+      "texto": "El lavado quirúrgico de manos: solución hidroalcohólica, solución jabonosa o cepillo con clorhexidina jabonosa.",
+      "fuente": { "pagina": 36 }
+    },
+    {
+      "titulo": "Cortar a favor de Langer",
+      "texto": "Las líneas de Langer son las de mínima tensión y coinciden con las de expresión facial. Las incisiones se orientan paralelas a ellas.",
+      "fuente": { "pagina": 49 }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "sabias",
+      "titulo": "El experimento de Friedrich, con ratas y tierra",
+      "slides": [
+        {
+          "titulo": "El diseño",
+          "texto": "Herida en el muslo de ratas, contaminada con tierra. Un lote sin tratar moría por infección grave."
+        },
+        {
+          "titulo": "La maniobra",
+          "texto": "En otro lote se extirpaba la zona contaminada, cortando en tejido sano a **2 mm** de la lesión."
+        },
+        {
+          "titulo": "El resultado",
+          "texto": "Las ratas tratadas en las primeras **6 horas** vivían. Las tratadas después morían en su mayoría, como las no intervenidas."
+        }
+      ],
+      "pie": "De aquí salen el intervalo libre de 6 horas y la maniobra de Friedrich. #friedrich #heridas",
+      "fuente": { "pagina": 8 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Antes o después de las seis horas",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["", "Antes de 6 h", "Después de 6 h"],
+            "filas": [
+              ["La herida está", "Contaminada", "Infectada"],
+              ["Qué se hace", "Maniobra de Friedrich y sutura", "Se deja abierta"],
+              ["Cicatriza por", "Primera intención", "Segunda intención"],
+              ["Antibiótico", "Valorar", "Sí"]
+            ]
+          }
+        }
+      ],
+      "pie": "Pasado el intervalo, los gérmenes han profundizado y ya no se pueden extirpar: el organismo tiene que defenderse por sí mismo. #friedrich",
+      "fuente": { "pagina": 10 }
+    },
+    {
+      "tipo": "error",
+      "titulo": "Las seis horas no son un número exacto",
+      "slides": [
+        {
+          "items": [
+            "Cuero cabelludo y cara, muy vascularizados: hasta 24 h o más",
+            "Mordeduras graves: infectadas incluso antes de 6 h; no se suturan",
+            "Con antibióticos, la escisión con sutura primaria admite un plazo mucho mayor"
+          ]
+        }
+      ],
+      "pie": "El error típico es aplicar las 6 horas igual a una herida de la cara que a una mordedura. #intervalolibre",
+      "fuente": { "pagina": 11 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Los principios de Halsted",
+      "slides": [
+        {
+          "items": [
+            "Analgesia",
+            "Antisepsia",
+            "Hemostasia y desbridamiento",
+            "Restauración anatómica",
+            "Drenajes, apósitos y profilaxis antiinfecciosa"
+          ]
+        }
+      ],
+      "pie": "Es el orden lógico del tratamiento de una herida. #halsted",
+      "fuente": { "pagina": 21 }
+    },
+    {
+      "tipo": "numero",
+      "titulo": "Cuánto dura cada anestésico local",
+      "slides": [
+        {
+          "titulo": "Duración de acción",
+          "tabla": {
+            "cols": ["Fármaco", "Duración"],
+            "filas": [
+              ["Procaína", "45-60 min"],
+              ["Mepivacaína", "1-3 h"],
+              ["Bupivacaína", "4-5 h"]
+            ]
+          }
+        },
+        {
+          "titulo": "Con adrenalina",
+          "texto": "Disminuye el sangrado y permite subir la dosis máxima. No en partes acras ni en cardiopatía isquémica. Y paciencia: hay que dejar trabajar al fármaco."
+        }
+      ],
+      "pie": "Analgesia quita el dolor sin perder la conciencia; anestesia es la pérdida total de la percepción sensorial. #anestesialocal",
+      "fuente": { "pagina": 24 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Limpiar, desinfectar, antisepsia, esterilizar",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["Proceso", "Qué elimina", "Dónde"],
+            "filas": [
+              ["Limpieza", "Materia orgánica", "Objetos y superficies"],
+              ["Desinfección", "Patógenos, no esporas", "Solo objetos inanimados"],
+              ["Antisepsia", "Microorganismos", "Piel y tejidos vivos"],
+              ["Esterilización", "Toda forma de vida, con esporas", "Instrumental y material"]
+            ]
+          }
+        },
+        {
+          "titulo": "Ejemplos",
+          "texto": "Desinfectantes: cloro, aldehídos (glutaraldehído, formaldehído), fenoles. Antisépticos: yodados, clorhexidina, alcohol etílico."
+        }
+      ],
+      "pie": "La limpieza va primero: la materia orgánica que queda puede inactivar la desinfección. #asepsia #esterilizacion",
+      "fuente": { "pagina": 27 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Semmelweis y las manos de la Primera Clínica",
+      "slides": [
+        {
+          "titulo": "La pregunta",
+          "texto": "En la Primera Clínica, atendida por médicos y estudiantes, la fiebre del parto mataba más del doble que en la Segunda, atendida por matronas."
+        },
+        {
+          "titulo": "La pista",
+          "texto": "Un colega murió tras cortarse en una autopsia, con hallazgos parecidos a los de las parturientas. Los médicos iban de los cadáveres a los partos sin lavarse."
+        },
+        {
+          "titulo": "La medida",
+          "texto": "En 1847 impuso el lavado de manos con **cal clorada**. En pocos meses la mortalidad de la Primera Clínica se igualó a la de la Segunda."
+        }
+      ],
+      "pie": "La comunidad científica lo tomó por loco. Después llegarían Lister con el fenol en 1865 y Von Bergman con el autoclave en 1880. #semmelweis",
+      "fuente": { "pagina": 30 }
+    },
+    {
+      "tipo": "error",
+      "titulo": "Errores de antisepsia que no hay que cometer",
+      "slides": [
+        {
+          "items": [
+            "Desinfectar instrumental con antisépticos",
+            "Usar agua oxigenada en la herida quirúrgica",
+            "Rasurar por rutina el campo quirúrgico"
+          ]
+        },
+        {
+          "titulo": "Lo correcto",
+          "texto": "Si hay que quitar pelo, maquinilla eléctrica en las 6 horas previas a la incisión."
+        }
+      ],
+      "pie": "Los desinfectantes son demasiado tóxicos para tejido vivo; los antisépticos no bastan para el instrumental. #antisepsia",
+      "fuente": { "pagina": 39 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Qué medicación preguntar antes de tratar una herida",
+      "slides": [
+        {
+          "items": [
+            "Antiagregantes: suspender una semana",
+            "Sintrom: suspender 2 días antes y pasar a HBPM",
+            "Betabloqueantes: potencian la toxicidad del anestésico local",
+            "IMAO, tricíclicos o fenotiacinas: evitar adrenalina"
+          ]
+        },
+        {
+          "titulo": "Y además",
+          "texto": "Antecedentes de cicatrices hipertróficas o queloides, y alergias a anestésicos locales, antibióticos, yodo o metales."
+        }
+      ],
+      "pie": "Los betabloqueantes reducen el flujo hepático, y con él la eliminación del anestésico. #anamnesis",
+      "fuente": { "pagina": 47 }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "caso",
+      "gancho": "Herida en la pierna con tierra, 10 horas después.",
+      "escenas": [
+        "Agricultor que se corta en el campo y llega a urgencias por la noche.",
+        "Han pasado 10 horas. La herida está sucia de tierra."
+      ],
+      "pregunta": "¿Qué actitud sigue la clase?",
+      "opciones": ["Maniobra de Friedrich y sutura primaria", "Dejarla abierta, segunda intención y antibiótico", "Sutura sin antibiótico"],
+      "c": 1,
+      "explicacion": "Pasadas 6 horas la herida se considera infectada: los gérmenes han penetrado. Se deja abierta para que cicatrice por segunda intención, con antibiótico.",
+      "fuente": { "pagina": 10 }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "Herida del cuero cabelludo de 9 horas. ¿Se puede cerrar?",
+      "escenas": [
+        "Caída en casa. Herida limpia en el cuero cabelludo.",
+        "Consulta a las 9 horas."
+      ],
+      "pregunta": "¿Qué ocurre con el intervalo libre aquí?",
+      "opciones": ["Se acorta a menos de 6 h", "Se prolonga hasta 24 h o más", "No existe en la cabeza"],
+      "c": 1,
+      "explicacion": "En cuero cabelludo y cara, regiones muy vascularizadas, el plazo libre se prolonga hasta 24 horas o más. En las mordeduras graves ocurre lo contrario.",
+      "fuente": { "pagina": 11 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Corte en un dedo y una jeringa con adrenalina.",
+      "escenas": [
+        "Herida en la cara palmar del índice que hay que suturar.",
+        "Se prepara anestesia local con vasoconstrictor para que sangre menos."
+      ],
+      "pregunta": "¿Es adecuado?",
+      "opciones": ["Sí, reduce el sangrado", "No, la adrenalina no se usa en partes acras", "Sí, siempre que sea bupivacaína"],
+      "c": 1,
+      "explicacion": "La adrenalina disminuye el sangrado y permite aumentar la dosis, pero no se pone en partes acras como los dedos, ni en pacientes con cardiopatía isquémica.",
+      "fuente": { "pagina": 24 }
+    },
+    {
+      "tipo": "mito",
+      "gancho": "Desinfección y esterilización son lo mismo.",
+      "escenas": [
+        "Un instrumento sale de la solución de glutaraldehído.",
+        "Alguien dice que ya está estéril."
+      ],
+      "pregunta": "¿Qué no garantiza la desinfección?",
+      "opciones": ["Eliminar las esporas", "Eliminar los patógenos vegetativos", "Actuar sobre objetos inanimados"],
+      "c": 0,
+      "explicacion": "La desinfección destruye los patógenos salvo las formas de resistencia, las esporas. Solo la esterilización elimina toda forma de vida microbiana, esporas incluidas.",
+      "fuente": { "pagina": 35 }
+    }
+  ]
+}

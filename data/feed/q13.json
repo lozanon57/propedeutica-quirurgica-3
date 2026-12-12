@@ -1,0 +1,263 @@
+{
+  "id": "q13",
+  "emoji": "🦠",
+  "bio": "Infección del sitio quirúrgico: plazos, clasificación por profundidad, fiebre postoperatoria, grados de contaminación y profilaxis bien hecha.",
+  "historias": [
+    {
+      "titulo": "30 días o un año",
+      "dato": "30 días",
+      "texto": "La infección del sitio quirúrgico aparece en o cerca de la incisión dentro de los 30 días. Si se implantó material protésico, el plazo se alarga a un año.",
+      "fuente": { "pagina": 2 }
+    },
+    {
+      "titulo": "Nosocomial a partir de 48 horas",
+      "dato": "48 h",
+      "texto": "Una infección que no estaba presente ni incubándose al ingreso y aparece más de 48 horas después se considera nosocomial. Las más frecuentes: respiratoria, quirúrgica, urinaria y de catéter.",
+      "fuente": { "pagina": 3 }
+    },
+    {
+      "titulo": "Antes, la mitad; hoy, muy pocos",
+      "dato": "1-5 %",
+      "texto": "Antes del control de la infección, la mortalidad de la cirugía abdominal y las amputaciones rondaba el 50 %. En el siglo XXI la infección afecta al 1-5 % de los pacientes quirúrgicos.",
+      "fuente": { "pagina": 15 }
+    },
+    {
+      "titulo": "El umbral bacteriano",
+      "dato": "10⁵ UFC",
+      "texto": "La contaminación de la herida es inevitable. La infección exige superar unas 10⁵ unidades formadoras de colonias por cm²: la carga bacteriana es el evento decisivo.",
+      "fuente": { "pagina": 33 }
+    },
+    {
+      "titulo": "Lo que cuesta cada infección",
+      "dato": "11 días",
+      "texto": "Cada infección del sitio quirúrgico añade 11 días de ingreso y un coste medio de 4.000 euros a la hospitalización.",
+      "fuente": { "pagina": 41 }
+    },
+    {
+      "titulo": "La mitad se puede evitar",
+      "dato": "50 %",
+      "texto": "El 50 % de las infecciones del sitio quirúrgico son evitables. Por eso es crucial identificar el riesgo y reducirlo al mínimo.",
+      "fuente": { "pagina": 45 }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "concepto",
+      "titulo": "Superficial, profunda u órgano-espacio",
+      "slides": [
+        {
+          "titulo": "Incisión",
+          "items": [
+            "Superficial: piel y tejido subcutáneo",
+            "Profunda: plano fascial y músculo",
+            "Entre las dos, el 80 % de las infecciones"
+          ]
+        },
+        {
+          "titulo": "Órgano o espacio",
+          "texto": "Afecta a cualquier estructura manipulada distinta de la incisión. Predominan los síntomas del órgano implicado: íleo, insuficiencia respiratoria o alteración sensorial."
+        }
+      ],
+      "pie": "La clasificación se hace por profundidad, y la clínica cambia con ella: cuanto más hondo, menos se ve en la piel. #isq #clasificacion",
+      "fuente": { "pagina": 16 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Los cuatro grados de contaminación de la cirugía",
+      "slides": [
+        {
+          "titulo": "Clasificación del National Research Council",
+          "tabla": {
+            "cols": ["Tipo", "Qué la define", "Infección"],
+            "filas": [
+              ["Limpia", "Electiva, sin entrar en cavidades", "1-5 %"],
+              ["Limpia-contaminada", "Entrada controlada en cavidades", "5-15 %"],
+              ["Contaminada", "Inflamación no purulenta, vertido, trauma < 4 h", "15-40 %"],
+              ["Sucia", "Pus, perforación previa, trauma > 4 h", "> 40 %"]
+            ]
+          }
+        },
+        {
+          "titulo": "Su límite",
+          "texto": "Es la más usada en clínica, pero solo contempla los factores bacterianos. No tiene en cuenta el estado del paciente ni la técnica."
+        }
+      ],
+      "pie": "La frontera del traumatismo penetrante está en las 4 horas: antes es contaminada; después, sucia. #contaminacion #examen",
+      "fuente": { "pagina": 40 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Seis medidas para todos los quirófanos",
+      "slides": [
+        {
+          "titulo": "Lo recomendado en cualquier procedimiento",
+          "items": [
+            "Ducha preoperatoria del paciente",
+            "Lavado de manos del equipo quirúrgico",
+            "Profilaxis antibiótica",
+            "No eliminar el vello, o hacerlo con maquinilla eléctrica",
+            "Antisepsia de la piel con soluciones alcohólicas"
+          ]
+        },
+        {
+          "titulo": "Y la sexta",
+          "texto": "Mantener la **normotermia, la normovolemia y la normoglucemia** durante la cirugía."
+        }
+      ],
+      "pie": "Es la selección de medidas con mayor grado de evidencia que hizo la Asociación Española de Cirujanos. #prevencion #isq",
+      "fuente": { "pagina": 55 }
+    },
+    {
+      "tipo": "numero",
+      "titulo": "Profilaxis: entre 15 y 45 minutos antes",
+      "slides": [
+        {
+          "titulo": "Cuándo",
+          "items": [
+            "Primera dosis: 15-45 minutos antes de la incisión",
+            "Vancomicina o fluorquinolonas: 60-120 minutos antes",
+            "Suspender antes de las 24 horas tras la cirugía"
+          ]
+        },
+        {
+          "titulo": "Dosis extra, solo si",
+          "items": [
+            "La cirugía se alarga más de lo previsto (3-4 horas)",
+            "Se pierden más de 1-2 litros de sangre",
+            "Algo acorta la vida media del antibiótico, como un gran quemado"
+          ]
+        }
+      ],
+      "pie": "La vancomicina y las quinolonas van antes porque necesitan infusión lenta para evitar intolerancias. #profilaxis #antibioticos",
+      "fuente": { "pagina": 58 }
+    },
+    {
+      "tipo": "error",
+      "titulo": "Fiebre el primer día: no es para antibiótico",
+      "slides": [
+        {
+          "titulo": "Primeras 24 horas",
+          "texto": "La mayoría de las fiebres se resuelven solas. Una causa típica son las atelectasias: el dolor impide respirar hondo. Toca **observar y tratar el dolor**, no dar antibiótico."
+        },
+        {
+          "titulo": "Y la definición",
+          "texto": "Fiebre postoperatoria es una temperatura de 38 °C o más en dos tomas seguidas separadas 6 horas, excluyendo el día de la cirugía."
+        }
+      ],
+      "pie": "La infección de herida, en cambio, aparece típicamente hacia el 4.º o 5.º día. El momento de la fiebre orienta la causa. #fiebre #postoperatorio",
+      "fuente": { "pagina": 27 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Cuándo puedes ahorrarte la profilaxis",
+      "slides": [
+        {
+          "titulo": "Solo si se cumplen todos",
+          "items": [
+            "Cirugía limpia de menos de 2 horas",
+            "Sin transfusión ni material protésico",
+            "Sin inmunosupresión, obesidad ni enfermedad crónica",
+            "Sin infección activa en otro lugar"
+          ]
+        }
+      ],
+      "pie": "Con que falle un criterio, la profilaxis vuelve a estar indicada. Está para cuando la infección es probable o sería catastrófica, como en una prótesis. #profilaxis",
+      "fuente": { "pagina": 57 }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "De dónde vienen los gérmenes de la herida",
+      "slides": [
+        {
+          "titulo": "Casi siempre, de la piel",
+          "texto": "La mayoría de las infecciones nacen de la flora cutánea, así que dominan los cocos grampositivos: Staphylococcus epidermidis, Staphylococcus aureus y Enterococcus."
+        },
+        {
+          "titulo": "Según dónde cortes",
+          "items": [
+            "Infrainguinal o intracavitaria: E. coli y Klebsiella",
+            "Colon, aparato genital femenino y faringe: anaerobios"
+          ]
+        }
+      ],
+      "pie": "S. aureus coloniza la nariz, la piel o las mucosas del 30 % de las personas sanas y es el germen más frecuente en la infección quirúrgica. #microbiologia",
+      "fuente": { "pagina": 38 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Cómo se trata una infección de herida",
+      "slides": [
+        {
+          "items": [
+            "Identificar el germen",
+            "Controlar la fuente: abrir la herida o drenar",
+            "Antibiótico empírico inmediato",
+            "Desescalar en cuanto se pueda",
+            "Cuidado local de la herida"
+          ]
+        },
+        {
+          "titulo": "El drenaje",
+          "texto": "El control de la fuente puede ser percutáneo, laparoscópico o con cirugía abierta, según dónde esté la colección."
+        }
+      ],
+      "pie": "El antibiótico no sustituye al drenaje: sin control de la fuente, la infección no se resuelve. #tratamiento #isq",
+      "fuente": { "pagina": 60 }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "caso",
+      "gancho": "Fiebre al cuarto día de una sigmoidectomía",
+      "escenas": [
+        "Paciente de 47 años en tratamiento con corticoides y metotrexato. Sigmoidectomía laparoscópica de más de 3 horas.",
+        "Cuarto día: 38,5 °C. Heridas limpias, sin eritema ni supuración. Abdomen blando.",
+        "Leucocitos 14.500 y PCR 170. Radiografía de tórax y orina, normales."
+      ],
+      "pregunta": "¿Qué infección hay que buscar ahora?",
+      "opciones": ["Infección superficial de la incisión", "Infección de órgano-espacio", "Atelectasia sin más"],
+      "c": 1,
+      "explicacion": "Las heridas están limpias y se han descartado foco respiratorio y urinario. Tras cirugía de colon en un paciente inmunodeprimido, toca buscar una infección de órgano-espacio, como una colección o un absceso intraabdominal.",
+      "fuente": { "pagina": 65 }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "Herida roja a las 24 horas. ¿Demasiado pronto?",
+      "escenas": [
+        "Primer día tras una cirugía abdominal.",
+        "La herida está tensa, muy dolorosa y el paciente empeora deprisa."
+      ],
+      "pregunta": "¿Qué gérmenes pueden dar una infección tan precoz?",
+      "opciones": ["S. epidermidis", "Streptococcus pyogenes o Clostridium perfringens", "Enterococcus"],
+      "c": 1,
+      "explicacion": "La infección de herida aparece típicamente al 4.º o 5.º día, pero las formas necrotizantes por Streptococcus pyogenes o Clostridium perfringens pueden aparecer en las primeras 24 horas.",
+      "fuente": { "pagina": 21 }
+    },
+    {
+      "tipo": "mito",
+      "gancho": "Rasurar bien la piel previene la infección",
+      "escenas": [
+        "Un paciente va a operarse de una hernia.",
+        "Alguien propone rasurar la zona con cuchilla la noche anterior."
+      ],
+      "pregunta": "¿Qué es lo recomendado?",
+      "opciones": ["Rasurar con cuchilla la víspera", "No quitar el vello, o con maquinilla eléctrica", "Depilar una semana antes"],
+      "c": 1,
+      "explicacion": "Se recomienda no eliminar el vello o hacerlo con maquinilla eléctrica, la mañana de la cirugía. El rasurado con cuchilla daña la piel.",
+      "fuente": { "pagina": 55 }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "Herida de bala de hace 6 horas. ¿Qué cirugía es?",
+      "escenas": [
+        "Traumatismo penetrante abdominal.",
+        "Llega a quirófano 6 horas después de la lesión."
+      ],
+      "pregunta": "¿Cómo se clasifica por grado de contaminación?",
+      "opciones": ["Limpia-contaminada", "Contaminada", "Sucia"],
+      "c": 2,
+      "explicacion": "El traumatismo penetrante de más de 4 horas es cirugía sucia, con una tasa de infección superior al 40 %. Si fuera de menos de 4 horas, sería contaminada.",
+      "fuente": { "pagina": 40 }
+    }
+  ]
+}

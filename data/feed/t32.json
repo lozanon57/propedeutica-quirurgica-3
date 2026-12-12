@@ -1,0 +1,302 @@
+{
+  "id": "t32",
+  "emoji": "🤖",
+  "bio": "Robots, inteligencia artificial y autonomía en el quirófano: qué está demostrado, qué es promesa y quién responde si falla.",
+  "historias": [
+    {
+      "titulo": "Cuatro etapas, cuatro preguntas",
+      "texto": "Surgery 1.0: ¿puedo resecar? 2.0: ¿puedo reconstruir? 3.0: ¿puedo llegar con menos destrozo? 4.0: ¿puedo hacerlo igual siempre? Hoy el problema es la variabilidad.",
+      "fuente": { "pagina": 4 }
+    },
+    {
+      "titulo": "El robot no decide: repite",
+      "texto": "Un robot quirúrgico reproduce lo que hacen las manos del cirujano, sentado en una consola a unos metros del paciente.",
+      "fuente": { "pagina": 5 }
+    },
+    {
+      "titulo": "Siempre alguien junto al paciente",
+      "texto": "El cirujano está en la consola, de espaldas a la mesa. Por eso hace falta un ayudante a pie de paciente durante toda la operación.",
+      "fuente": { "pagina": 6 }
+    },
+    {
+      "titulo": "La IA copia a quien la enseñó",
+      "texto": "Un modelo supervisado no sabe medicina: reproduce el criterio de quien etiquetó sus ejemplos. Con sus aciertos y con sus sesgos.",
+      "fuente": { "pagina": 10 }
+    },
+    {
+      "titulo": "Lo que la ayuda te quita",
+      "dato": "−6 puntos",
+      "texto": "Tras tres meses con IA en colonoscopia, los mismos endoscopistas explorando sin ella detectaban menos adenomas: del 28,4 % al 22,4 %.",
+      "fuente": { "pagina": 15 }
+    },
+    {
+      "titulo": "Operados por un robot autónomo",
+      "dato": "0",
+      "texto": "Todo robot que opera pacientes hoy está en los niveles 0-1 de autonomía. Pacientes operados de forma autónoma en el mundo: cero.",
+      "fuente": { "pagina": 16 }
+    },
+    {
+      "titulo": "Quién responde si falla",
+      "texto": "Con los robots actuales, teleoperados, responde el cirujano. Íntegramente. Usar un robot no reparte la responsabilidad con nadie.",
+      "fuente": { "pagina": 17 }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "comparacion",
+      "titulo": "Lo que el robot aporta y lo que no ha demostrado",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["Aporta", "No ha demostrado"],
+            "filas": [
+              ["Visión 3D aumentada", "Que el paciente viva más"],
+              ["Muñeca articulada en la punta", "Que el cáncer recidive menos"],
+              ["Filtrado del temblor", "Menos complicaciones en general"],
+              ["Mejor acceso a la pelvis estrecha", "Que siempre compense su coste"]
+            ]
+          }
+        },
+        {
+          "titulo": "La frase correcta",
+          "texto": "No es que la robótica sea superior a la laparoscopia. Tiene **ventajas dependientes del procedimiento** y ningún impacto demostrado en supervivencia."
+        }
+      ],
+      "pie": "Es una herramienta mejor para el mismo cirujano. No es un cirujano mejor. #robotica #cirugia",
+      "fuente": { "pagina": 9 }
+    },
+    {
+      "tipo": "numero",
+      "titulo": "Tres ensayos aleatorizados de robótica que hay que conocer",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["Ensayo", "Resultado", "Lectura"],
+            "filas": [
+              ["ROLARR, recto, 471", "Conversión 8,1 % frente a 12,2 %, p = 0,16", "Negativo"],
+              ["REAL, recto, 1.240", "Margen + 4,0 % frente a 7,2 %", "Positivo, centros de alto volumen"],
+              ["LAP-01, próstata, 782", "Continencia a 3 meses 54 % frente a 46 %", "Positivo, paciente ciego"]
+            ]
+          }
+        },
+        {
+          "titulo": "El patrón",
+          "texto": "Beneficios reales, concretos y precoces. Ninguno de los tres demuestra una mejor supervivencia."
+        }
+      ],
+      "pie": "8,1 % frente a 12,2 % parece una diferencia, pero sin significación no demuestra nada. Mira siempre el intervalo de confianza. #ensayosclinicos",
+      "fuente": { "pagina": 9 }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "El mismo ensayo, negativo y positivo a la vez",
+      "slides": [
+        {
+          "texto": "En ROLARR los cirujanos eran expertos en laparoscopia, pero en robótica aún estaban aprendiendo. Al ajustar por su experiencia robótica, la odds ratio de conversión pasa a 0,40 (p = 0,039): significativa y a favor del robot."
+        },
+        {
+          "titulo": "Por qué pasa",
+          "texto": "La pastilla del primer paciente de un ensayo de fármacos es igual que la del último. En cirugía, **la intervención cambia mientras el ensayo ocurre**, porque el cirujano aprende."
+        }
+      ],
+      "pie": "Un ensayo quirúrgico puede estar midiendo la curva de aprendizaje y no la tecnología. Antes de juzgar, pregunta cuánta experiencia tenían. #curvadeaprendizaje",
+      "fuente": { "pagina": 9 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Tres formas de aprender que tiene una máquina",
+      "slides": [
+        {
+          "titulo": "Supervisado",
+          "texto": "Ejemplos etiquetados por un humano: miles de imágenes marcadas como pólipo o no pólipo. Es casi toda la IA médica que existe."
+        },
+        {
+          "titulo": "No supervisado",
+          "texto": "Datos sin etiquetar para que el modelo encuentre la estructura por sí mismo. Sirve para generar hipótesis más que para decidir."
+        },
+        {
+          "titulo": "Por refuerzo",
+          "texto": "Ensayo y error con una recompensa. Es el de los robots que aprenden a moverse, y se entrena en simulador, no en pacientes."
+        }
+      ],
+      "pie": "Si quien etiquetó era mediocre, la IA será mediocre. Si todas las etiquetas vienen de un hospital, funcionará en ese hospital. #inteligenciaartificial",
+      "fuente": { "pagina": 10 }
+    },
+    {
+      "tipo": "numero",
+      "titulo": "Más pólipos encontrados no es menos cáncer",
+      "slides": [
+        {
+          "titulo": "Detección de adenomas (ADR)",
+          "items": [
+            "Sin IA: 36,7 %",
+            "Con IA: 44,7 %, riesgo relativo 1,21",
+            "Neoplasia avanzada: sin diferencia significativa"
+          ]
+        },
+        {
+          "titulo": "Qué está pasando",
+          "texto": "La IA encuentra sobre todo adenomas pequeños, que en su mayoría no habrían progresado. No encuentra más la lesión que acaba en cáncer. Es un **endpoint intermedio**."
+        }
+      ],
+      "pie": "La IA en colonoscopia es lo que más evidencia tiene de toda la IA médica, y aun así mejora lo fácil de medir, no lo que importa. #colonoscopia #ia",
+      "fuente": { "pagina": 14 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Lo que la IA ya hace dentro del quirófano",
+      "slides": [
+        {
+          "items": [
+            "Planificar: reconstrucción 3D del tumor a partir del TAC",
+            "Navegar: superponer en la imagen real lo que no se debe cortar",
+            "Zonas Go y No-Go: dónde es seguro disecar en la colecistectomía",
+            "Reconocer en qué fase de la operación se está"
+          ]
+        },
+        {
+          "titulo": "El matiz",
+          "texto": "Todo esto está en fase de prueba de concepto. Ningún ensayo aleatorizado ha demostrado que un modelo de IA quirúrgica mejore el resultado en pacientes operados."
+        }
+      ],
+      "pie": "Se validan comparando con lo que anotaría un cirujano experto. Eso mide imitación, no beneficio para el paciente. #quirofano #ia",
+      "fuente": { "pagina": 13 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "La escala de autonomía de Yang",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["Nivel", "Quién decide"],
+            "filas": [
+              ["0. Teleoperación", "El cirujano dirige todo"],
+              ["1. Asistencia", "El cirujano, con ayudas como filtro de temblor"],
+              ["2. Autonomía de tarea", "El robot ejecuta una tarea que el cirujano inicia"],
+              ["3. Condicional", "El sistema propone, el cirujano aprueba"],
+              ["4. Alta", "El sistema decide bajo supervisión"],
+              ["5. Completa", "El sistema"]
+            ]
+          }
+        },
+        {
+          "titulo": "Dónde estamos",
+          "texto": "da Vinci, Hugo, Versius o hinotori: niveles 0-1. Los niveles 3-4 solo existen en tejido duro, como hueso, porque es rígido y sigue donde estaba en la imagen previa."
+        }
+      ],
+      "pie": "Que un robot sea sofisticado no lo hace autónomo. Si cada movimiento lo dirige el cirujano, es nivel 0 o 1. #autonomia #robotica",
+      "fuente": { "pagina": 16 }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "Un robot opera solo: la letra pequeña",
+      "slides": [
+        {
+          "titulo": "STAR (2022)",
+          "texto": "Anastomosis intestinal autónoma en cerdos vivos. Más constante que cirujanos expertos en el espaciado y la profundidad de los puntos."
+        },
+        {
+          "titulo": "SRT-H (2025)",
+          "texto": "Clipó y seccionó conducto y arteria císticos en ocho vesículas. Eran vesículas de cerdo y **ex vivo**, sobre una mesa."
+        },
+        {
+          "titulo": "Lo que falta",
+          "texto": "Animal vivo, cadáver humano, primero en humanos supervisado y ensayo clínico. El salto que falta no es de algoritmo: es de validación."
+        }
+      ],
+      "pie": "Ante un titular de «un robot opera solo», pregunta en qué especie y si estaba vivo. #autonomia",
+      "fuente": { "pagina": 16 }
+    },
+    {
+      "tipo": "error",
+      "titulo": "Tres frases sobre tecnología que no se deben decir",
+      "slides": [
+        {
+          "items": [
+            "«Con robot el cáncer vuelve menos»",
+            "«La IA sabe medicina»",
+            "«El robot opera solo»"
+          ]
+        },
+        {
+          "titulo": "Lo que sí",
+          "items": [
+            "Aporta cosas concretas, no una mejora general",
+            "Copia el criterio de quien etiquetó sus datos",
+            "Ningún robot decide nada; responde el cirujano"
+          ]
+        }
+      ],
+      "pie": "La pregunta que sirve para cualquier aparato nuevo: vale, ¿y eso qué mejora exactamente? #pensamientocritico",
+      "fuente": { "pagina": 18 }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "mito",
+      "gancho": "ROLARR fue negativo. Entonces el robot no sirve.",
+      "escenas": [
+        "Ensayo aleatorizado en cáncer de recto: robot frente a laparoscopia.",
+        "Los cirujanos llevaban muchos casos de laparoscopia y pocos de robot.",
+        "Sin ajustar, la conversión no difiere de forma significativa."
+      ],
+      "pregunta": "¿Qué conclusión es la correcta?",
+      "opciones": ["El robot es inútil", "El ensayo pudo medir la curva de aprendizaje", "El robot es superior en supervivencia"],
+      "c": 1,
+      "explicacion": "Al ajustar por experiencia robótica, el mismo ensayo da una odds ratio de 0,40, significativa. En cirugía la intervención cambia durante el ensayo porque el cirujano aprende. Y ningún ensayo ha mostrado más supervivencia.",
+      "fuente": { "pagina": 9 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "El servicio de digestivo instala IA en las colonoscopias.",
+      "escenas": [
+        "Seis meses después, la tasa de detección de adenomas ha subido.",
+        "La gerencia anuncia que así se evitarán muchos cánceres de colon."
+      ],
+      "pregunta": "¿Qué está demostrado?",
+      "opciones": ["Que detecta más adenomas, no más neoplasia avanzada", "Que reduce la mortalidad por cáncer de colon", "Nada: no hay ensayos"],
+      "c": 0,
+      "explicacion": "Hay muchos ensayos: la ADR sube con un riesgo relativo de 1,21. Pero la neoplasia avanzada no cambia de forma significativa. Son sobre todo adenomas pequeños: un endpoint intermedio.",
+      "fuente": { "pagina": 14 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Un día el sistema de IA no arranca.",
+      "escenas": [
+        "Un endoscopista lleva tres meses usando detección de pólipos asistida.",
+        "Hoy explora sin ella y encuentra menos adenomas que antes de tenerla."
+      ],
+      "pregunta": "¿Cómo se llama el fenómeno y qué tipo de evidencia lo apoya?",
+      "opciones": ["Sesgo algorítmico, ensayo aleatorizado", "Curva de aprendizaje, metaanálisis", "Deskilling, estudio observacional"],
+      "c": 2,
+      "explicacion": "Es el deskilling, la pérdida de competencia por delegar en la máquina. La ADR sin ayuda cayó del 28,4 % al 22,4 %, pero el estudio es observacional y retrospectivo: no demuestra causalidad.",
+      "fuente": { "pagina": 15 }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "«Un robot extirpa una vesícula sin ayuda humana».",
+      "escenas": [
+        "Lees el titular en la prensa.",
+        "En el artículo: vesículas de cerdo, fuera del animal, sobre una mesa. Ocho casos."
+      ],
+      "pregunta": "¿Qué significa para tus pacientes hoy?",
+      "opciones": ["Que ya se puede ofrecer cirugía autónoma", "Nada aún: falta toda la validación en vivo y en humanos", "Que el robot es nivel 5 de autonomía"],
+      "c": 1,
+      "explicacion": "Es SRT-H: autonomía a nivel de paso, ex vivo. Faltan animal vivo, cadáver, primer uso supervisado en humanos y ensayo clínico. En tejido blando no hay ningún paciente operado de forma autónoma.",
+      "fuente": { "pagina": 16 }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "Lesión durante una cirugía robótica. ¿De quién es la culpa?",
+      "escenas": [
+        "Prostatectomía con un robot teleoperado de última generación.",
+        "Durante la disección se lesiona una estructura vecina."
+      ],
+      "pregunta": "¿Quién responde?",
+      "opciones": ["El fabricante del robot", "El hospital que lo compró", "El cirujano", "Nadie, es un riesgo del aparato"],
+      "c": 2,
+      "explicacion": "Con robots de nivel 0-1 el robot no decide nada: repite lo que hace el cirujano. Por eso el que responde es el cirujano, íntegramente.",
+      "fuente": { "pagina": 17 }
+    }
+  ]
+}

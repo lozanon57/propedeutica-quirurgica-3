@@ -1,0 +1,329 @@
+{
+  "id": "q19",
+  "emoji": "🚑",
+  "bio": "La hora de oro y el orden que salva vidas: XABCDE del ATLS, monitorización, pruebas iniciales y triaje en incidentes con múltiples víctimas.",
+  "historias": [
+    {
+      "titulo": "Qué es un politraumatizado",
+      "texto": "Dos o más lesiones traumáticas graves en distintas regiones del cuerpo, y al menos una con potencial de causar la muerte o la pérdida de función de un órgano.",
+      "fuente": {
+        "pagina": 3
+      }
+    },
+    {
+      "titulo": "La hora de oro",
+      "texto": "El ATLS se centra en el segundo pico de mortalidad: la primera hora, en la que una atención ordenada puede cambiar el desenlace.",
+      "fuente": {
+        "pagina": 5
+      }
+    },
+    {
+      "titulo": "El origen del ATLS",
+      "dato": "1977",
+      "texto": "Una frase de 1977: si sobre el terreno, con medios limitados, se atiende mejor que a la entrada de urgencias, algo no funciona en el sistema y hay que cambiarlo.",
+      "fuente": {
+        "pagina": 6
+      }
+    },
+    {
+      "titulo": "Si habla, respira",
+      "texto": "Pregúntale cómo se llama y qué le ha pasado. Si puede hablar, no suele haber compromiso inmediato de la vía aérea.",
+      "fuente": {
+        "pagina": 17
+      }
+    },
+    {
+      "titulo": "Oxígeno para todos",
+      "texto": "Todo traumatizado debe recibir oxígeno suplementario. Ventilar bien exige que funcionen pulmones, pared torácica y diafragma.",
+      "fuente": {
+        "pagina": 26
+      }
+    },
+    {
+      "titulo": "Desvestir y volver a tapar",
+      "texto": "Se desnuda al paciente para explorarlo entero y luego se le cubre. Prevenir la hipotermia es tan importante como el resto del reconocimiento primario.",
+      "fuente": {
+        "pagina": 37
+      }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "lista",
+      "titulo": "Qué mata primero al politraumatizado",
+      "slides": [
+        {
+          "titulo": "Por este orden",
+          "items": [
+            "Hemorragia externa exanguinante",
+            "Pérdida de la vía aérea",
+            "Pérdida de la capacidad ventilatoria",
+            "Pérdida de sangre circulante",
+            "Déficit neurológico"
+          ]
+        },
+        {
+          "titulo": "La lógica",
+          "texto": "Las lesiones con compromiso vital matan en periodos de tiempo reproducibles. Se tratan en el orden en que matan."
+        }
+      ],
+      "pie": "Ese orden es justo la secuencia XABCDE: primero lo que mata antes. #atls #politrauma",
+      "fuente": {
+        "pagina": 11
+      }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "XABCDE en una tabla",
+      "slides": [
+        {
+          "tabla": {
+            "cols": [
+              "Letra",
+              "Qué evalúas"
+            ],
+            "filas": [
+              [
+                "X",
+                "Hemorragia externa exanguinante"
+              ],
+              [
+                "A",
+                "Vía aérea con control cervical"
+              ],
+              [
+                "B",
+                "Ventilación"
+              ],
+              [
+                "C",
+                "Circulación y shock"
+              ],
+              [
+                "D",
+                "Estado neurológico: pupilas y Glasgow"
+              ],
+              [
+                "E",
+                "Exposición evitando la hipotermia"
+              ]
+            ]
+          }
+        }
+      ],
+      "pie": "El ATLS da un lenguaje común: todo el equipo sabe qué toca en cada momento. #xabcde #atls",
+      "fuente": {
+        "pagina": 14
+      }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "La vía aérea, escalón a escalón",
+      "slides": [
+        {
+          "items": [
+            "Si habla, no suele haber compromiso inmediato",
+            "Si no: aspirar la boca y buscar cuerpos extraños",
+            "Elevar la mandíbula protegiendo la columna cervical",
+            "Inconsciente: cánula orofaríngea"
+          ]
+        },
+        {
+          "titulo": "Vía aérea definitiva",
+          "texto": "En el TCE grave con Glasgow bajo, intubación orotraqueal. La cricotiroidotomía es una necesidad muy infrecuente."
+        }
+      ],
+      "pie": "Cada paso de la A se hace con el cuello protegido: hasta que se demuestre lo contrario, la columna cervical está lesionada. #viaaerea",
+      "fuente": {
+        "pagina": 23
+      }
+    },
+    {
+      "tipo": "error",
+      "titulo": "Buscar otra causa a un shock postraumático",
+      "slides": [
+        {
+          "texto": "La taquicardia y la hipotensión tras un traumatismo son **de origen hemorrágico hasta que se demuestre lo contrario**."
+        },
+        {
+          "titulo": "Dónde se esconde la sangre",
+          "items": [
+            "Tórax",
+            "Abdomen",
+            "Pelvis y retroperitoneo",
+            "Huesos largos"
+          ]
+        }
+      ],
+      "pie": "Dos tareas a la vez: detener la hemorragia y reponer la volemia. #shock #hemorragia",
+      "fuente": {
+        "pagina": 31
+      }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Reponer la volemia: lo primero",
+      "slides": [
+        {
+          "titulo": "Accesos",
+          "texto": "Dos vías venosas periféricas con catéteres cortos y de grueso calibre."
+        },
+        {
+          "titulo": "Y saca sangre para",
+          "items": [
+            "Grupo y pruebas cruzadas",
+            "Hemograma, coagulación y bioquímica",
+            "Gases y lactato",
+            "Prueba de embarazo"
+          ]
+        }
+      ],
+      "pie": "Cortos y gruesos: el flujo por un catéter depende de su calibre y su longitud. #volemia #accesos",
+      "fuente": {
+        "pagina": 32
+      }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "Sonda gástrica por la boca si hay fractura de base de cráneo",
+      "slides": [
+        {
+          "texto": "La sonda gástrica reduce la distensión del estómago y el riesgo de broncoaspiración. Si se sospecha fractura de la base del cráneo, se introduce **por vía oral**."
+        },
+        {
+          "titulo": "Junto con",
+          "items": [
+            "Monitorización ECG",
+            "Constantes y pulsioxímetro",
+            "Sonda vesical"
+          ]
+        }
+      ],
+      "pie": "Por la nariz, una sonda podría entrar en el cráneo a través de la fractura. #sondagastrica #tce",
+      "fuente": {
+        "pagina": 40
+      }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Tres pruebas en la sala de reanimación",
+      "slides": [
+        {
+          "items": [
+            "Radiografía de tórax",
+            "Radiografía de pelvis",
+            "Ecografía FAST"
+          ]
+        },
+        {
+          "titulo": "Lo demás, con estabilidad",
+          "texto": "TC, radiografías de columna y extremidades, angiografía: son estudios especiales que exigen que el paciente esté hemodinámicamente estable."
+        }
+      ],
+      "pie": "Y no se omiten las radiografías esenciales en la embarazada. #fast #pruebas",
+      "fuente": {
+        "pagina": 42
+      }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Incidente con múltiples víctimas: tres ideas",
+      "slides": [
+        {
+          "items": [
+            "Al inicio hay desproporción entre recursos y necesidades",
+            "El objetivo es el mejor resultado para el mayor número posible",
+            "La clave es clasificar bien a las víctimas"
+          ]
+        },
+        {
+          "titulo": "Un ejemplo cercano",
+          "texto": "El 11 de marzo de 2004, los atentados en cuatro trenes de cercanías de Madrid causaron 192 muertos y 1.856 heridos."
+        }
+      ],
+      "pie": "El triaje no busca salvar a cada víctima a toda costa, sino repartir bien los recursos que hay. #triaje #imv",
+      "fuente": {
+        "pagina": 54
+      }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "caso",
+      "gancho": "Moto contra coche. Sangra a chorro por el muslo y no habla.",
+      "escenas": [
+        "Motorista inconsciente en el suelo.",
+        "Hemorragia pulsátil masiva por una herida en el muslo.",
+        "Respira con ronquido."
+      ],
+      "pregunta": "¿Qué haces primero?",
+      "opciones": [
+        "Abrir la vía aérea",
+        "Controlar la hemorragia externa",
+        "Valorar las pupilas"
+      ],
+      "c": 1,
+      "explicacion": "La hemorragia externa exanguinante es lo primero que mata, antes que la pérdida de la vía aérea. Por eso la secuencia empieza por la X.",
+      "fuente": {
+        "pagina": 13
+      }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "Taquicardia e hipotensión tras un accidente. ¿Será el dolor?",
+      "escenas": [
+        "Varón tras un accidente de tráfico, sin sangrado externo.",
+        "Pulso rápido y tensión baja."
+      ],
+      "pregunta": "¿Qué hay que asumir?",
+      "opciones": [
+        "Que es por dolor y ansiedad",
+        "Que es un shock hemorrágico",
+        "Que es neurogénico seguro"
+      ],
+      "c": 1,
+      "explicacion": "Tras un traumatismo, taquicardia e hipotensión son hemorrágicas hasta que se demuestre lo contrario. Busca sangre en tórax, abdomen, pelvis y huesos largos.",
+      "fuente": {
+        "pagina": 30
+      }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "TCE con sangre por la nariz y hay que vaciar el estómago",
+      "escenas": [
+        "Politraumatizado con hematoma en anteojos y rinorragia.",
+        "Tiene el abdomen distendido y riesgo de vomitar."
+      ],
+      "pregunta": "¿Cómo se coloca la sonda gástrica?",
+      "opciones": [
+        "Por vía nasal",
+        "Por vía oral",
+        "No se coloca nunca"
+      ],
+      "c": 1,
+      "explicacion": "Ante sospecha de fractura de base de cráneo, la sonda gástrica se introduce por la boca. Sirve para reducir la distensión y el riesgo de broncoaspiración.",
+      "fuente": {
+        "pagina": 40
+      }
+    },
+    {
+      "tipo": "mito",
+      "gancho": "Una embarazada traumatizada no se radiografía",
+      "escenas": [
+        "Mujer embarazada tras un accidente de tráfico, con dolor torácico y pélvico.",
+        "Alguien propone evitar cualquier radiografía."
+      ],
+      "pregunta": "¿Qué es lo correcto?",
+      "opciones": [
+        "Evitar toda radiografía",
+        "Hacer las radiografías esenciales",
+        "Esperar al parto"
+      ],
+      "c": 1,
+      "explicacion": "No se omiten las radiografías esenciales en la embarazada. Para salvar al feto, primero hay que salvar a la madre.",
+      "fuente": {
+        "pagina": 42
+      }
+    }
+  ]
+}

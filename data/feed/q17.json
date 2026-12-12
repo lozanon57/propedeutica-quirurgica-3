@@ -1,0 +1,276 @@
+{
+  "id": "q17",
+  "emoji": "🐍",
+  "bio": "Perros, gatos, víboras, avispas y medusas; rabia y profilaxis. Y lo que hace la radiación ionizante según la dosis recibida.",
+  "historias": [
+    {
+      "titulo": "Cuatro formas de hacer daño",
+      "texto": "Un animal lesiona por trauma físico, por la saliva o el veneno, por reacciones inmunológicas y por transmisión de enfermedades. Las inmunológicas son la principal causa de muerte aquí.",
+      "fuente": { "pagina": 16 }
+    },
+    {
+      "titulo": "El perro muerde más",
+      "dato": "80 %",
+      "texto": "Las mordeduras de perro son el 80 %: sobre todo niños y en las piernas. Las de gato son menos frecuentes, en adultos y ancianos, y en los brazos.",
+      "fuente": { "pagina": 3 }
+    },
+    {
+      "titulo": "Rabia en España",
+      "dato": "1978",
+      "texto": "El último caso terrestre declarado en la península fue en 1978, salvo un perro importado en 2013. Ceuta y Melilla tuvieron casos importados en 2021 y 2022, y hay rabia en murciélagos.",
+      "fuente": { "pagina": 8 }
+    },
+    {
+      "titulo": "Víbora o culebra, por la marca",
+      "texto": "La víbora deja dos incisiones de unos 2 mm de sus colmillos acanalados. La culebra muerde en forma de V. En España solo hay tres especies venenosas.",
+      "fuente": { "pagina": 10 }
+    },
+    {
+      "titulo": "La dosis mínima",
+      "dato": "1 Gy",
+      "texto": "La dosis más baja a la que aparece alguna manifestación aguda por radiación es 1 Gy. Por encima, órganos afectados, latencia y pronóstico dependen de la dosis.",
+      "fuente": { "pagina": 23 }
+    },
+    {
+      "titulo": "Lugol contra el yodo radiactivo",
+      "texto": "Si hay yodo radiactivo incorporado, la solución de Lugol satura el tiroides de yodo no radiactivo e impide por competencia que capte el radiactivo.",
+      "fuente": { "pagina": 31 }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "comparacion",
+      "titulo": "Perro o gato: cuál se infecta más",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["", "Perro", "Gato"],
+            "filas": [
+              ["Frecuencia", "Las más frecuentes", "Menos frecuentes"],
+              ["Víctima y zona", "Niños, piernas", "Adultos y ancianos, brazos"],
+              ["Infección", "5-25 %", "30-50 %"],
+              ["Primeros síntomas", "24 horas", "12 horas"]
+            ]
+          }
+        },
+        {
+          "titulo": "Más riesgo de infección",
+          "texto": "Heridas penetrantes, por presión o desvitalizadas; heridas en las manos; paciente inmunodeprimido. La flora es polimicrobiana, aerobia y anaerobia."
+        }
+      ],
+      "pie": "La mordedura de gato es pequeña y profunda: parece menos, pero se infecta más. #mordeduras",
+      "fuente": { "pagina": 3 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Cuándo dar antibiótico tras una mordedura",
+      "slides": [
+        {
+          "titulo": "Profilaxis siempre si hay",
+          "items": [
+            "Diabetes, inmunosupresión o cáncer",
+            "Herida profunda con hueso o tendón expuesto",
+            "Tejido desvitalizado",
+            "Heridas en manos, genitales o cuello, o que requieren cirugía"
+          ]
+        },
+        {
+          "titulo": "Qué y cuánto",
+          "texto": "Amoxicilina-clavulánico 5-7 días. Si ya hay infección, cultivo y tratamiento 7-14 días, y 3-6 semanas si afecta al hueso."
+        }
+      ],
+      "pie": "La profilaxis sistemática en todas las mordeduras es controvertida; en estos supuestos, no. #antibioticos #mordeduras",
+      "fuente": { "pagina": 4 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Profilaxis antirrábica según el animal",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["Animal", "Estado", "Qué hacer"],
+            "filas": [
+              ["Silvestre", "Rabioso siempre", "Inmunoglobulina y vacuna"],
+              ["Doméstico", "Sano y en observación", "Nada de entrada"],
+              ["Doméstico", "Desconocido", "Inmunoglobulina y vacuna"]
+            ]
+          }
+        },
+        {
+          "titulo": "La pauta",
+          "texto": "Inmunoglobulina una vez, 20 UI/kg: mitad alrededor de la herida, mitad intramuscular. Vacuna en cinco dosis: días 0, 3, 7, 14 y 28."
+        }
+      ],
+      "pie": "El doméstico se observa 10 días. Si aparece cualquier signo de rabia, se empieza la profilaxis completa. #rabia #profilaxis",
+      "fuente": { "pagina": 7 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Rabia: tres fases y siempre mortal",
+      "slides": [
+        {
+          "items": [
+            "Prodrómica: fiebre, malestar y disfagia por espasmo doloroso",
+            "Excitación aguda: ansiedad, agitación y convulsiones",
+            "Paralítica: parálisis, arritmias y coma"
+          ]
+        },
+        {
+          "titulo": "En la necropsia",
+          "texto": "Cuerpos de inclusión de Negri en las células piramidales del asta de Amón. Sin tratamiento, la muerte es invariable."
+        }
+      ],
+      "pie": "El virus puede quedarse días en el punto de inoculación antes de avanzar por los nervios: por eso la profilaxis tras la mordedura funciona. #rabia",
+      "fuente": { "pagina": 6 }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "La abeja solo pica una vez",
+      "slides": [
+        {
+          "texto": "Los himenópteros tienen el aguijón al final del abdomen. Salvo la abeja, retienen el aguijón y pueden picar varias veces."
+        },
+        {
+          "titulo": "Lo que mata",
+          "texto": "La toxicidad directa exige cientos de picaduras en un adulto. La mayoría de las muertes son por **reacciones alérgicas graves**: ante anafilaxia, adrenalina."
+        }
+      ],
+      "pie": "Quien ya tuvo una reacción grave a una picadura debe desensibilizarse. #picaduras #anafilaxia",
+      "fuente": { "pagina": 12 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Medusa: qué hacer en la playa",
+      "slides": [
+        {
+          "items": [
+            "Lavar con agua de mar",
+            "Retirar los filamentos",
+            "Analgesia"
+          ]
+        },
+        {
+          "titulo": "Cómo se ve",
+          "texto": "Máculo-pápula roja con picor y escozor en distribución lineal, tipo zóster. Puede hacer vesículas y escaras. Las reacciones sistémicas son excepcionales."
+        }
+      ],
+      "pie": "Los nematocistos siguen inoculando tóxico incluso con el animal muerto. #medusas #verano",
+      "fuente": { "pagina": 14 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Contaminación, incorporación o irradiación",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["Mecanismo", "Qué pasa"],
+            "filas": [
+              ["Contaminación", "Material radiactivo en piel, heridas o quemaduras"],
+              ["Incorporación", "Entra por intestino o inhalación"],
+              ["Irradiación", "Fuente externa, sin material encima"]
+            ]
+          }
+        },
+        {
+          "titulo": "Lo práctico",
+          "texto": "El contaminado es radiactivo y peligroso para su entorno: hay que descontaminarlo. La incorporación es la más difícil de tratar."
+        }
+      ],
+      "pie": "La irradiación deja lesiones fibrosas incluso años después: radiodermitis, linfedema, enteritis actínica, neumonitis. #radiacion",
+      "fuente": { "pagina": 22 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Descontaminar a una víctima radiactiva",
+      "slides": [
+        {
+          "items": [
+            "Quitar toda la ropa y pertenencias",
+            "Agua abundante y jabón, insistiendo en pliegues, uñas y dedos",
+            "Ojos y nariz con suero fisiológico; afeitar el pelo",
+            "Desbridar si hay partículas incrustadas en heridas"
+          ]
+        },
+        {
+          "titulo": "Cuándo parar",
+          "texto": "Se monitoriza con contadores de radiación y solo termina cuando la radiación del sujeto es mínima."
+        }
+      ],
+      "pie": "Orden de prioridades: triaje, descontaminación, lesiones con riesgo vital y soporte. #radiacion #descontaminacion",
+      "fuente": { "pagina": 31 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Por qué la médula y el intestino caen primero",
+      "slides": [
+        {
+          "texto": "La radiosensibilidad crece con la tasa de proliferación celular y baja con la diferenciación. Por eso sufren antes la sangre y la mucosa digestiva."
+        },
+        {
+          "titulo": "En la sangre, por orden",
+          "items": [
+            "Linfocitos: bajan entre las 12 horas y los 2 días",
+            "Neutrófilos: más despacio",
+            "Plaquetas: las últimas en bajar y en recuperarse"
+          ]
+        }
+      ],
+      "pie": "Neutrófilos indetectables a los 4-5 días indican muy mal pronóstico. #radiacion #sar",
+      "fuente": { "pagina": 25 }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "caso",
+      "gancho": "Le muerde un zorro durante una excursión",
+      "escenas": [
+        "Excursionista mordido en la mano por un zorro que huye.",
+        "El animal no se puede capturar ni observar."
+      ],
+      "pregunta": "¿Qué profilaxis antirrábica necesita?",
+      "opciones": ["Ninguna", "Observar al animal 10 días", "Inmunoglobulina y vacuna"],
+      "c": 2,
+      "explicacion": "El animal silvestre se considera siempre rabioso: inmunoglobulina antirrábica una vez, mitad en la herida y mitad intramuscular, y cinco dosis de vacuna.",
+      "fuente": { "pagina": 7 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Picadura de avispa y la voz se le cierra",
+      "escenas": [
+        "Mujer de 40 años picada por una avispa en el jardín.",
+        "En minutos: habones, disnea e hipotensión."
+      ],
+      "pregunta": "¿Qué fármaco es el primero?",
+      "opciones": ["Antihistamínico tópico", "Adrenalina", "Hielo local"],
+      "c": 1,
+      "explicacion": "Es un shock anafiláctico de aparición inmediata. Las reacciones alérgicas graves causan la mayoría de las muertes por picadura; el tratamiento es la adrenalina.",
+      "fuente": { "pagina": 12 }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "Dos puntitos en el tobillo tras pisar una serpiente",
+      "escenas": [
+        "Dos incisiones de 2 mm, edema y necrosis alrededor.",
+        "Horas después, sangra por la herida y se le altera la coagulación."
+      ],
+      "pregunta": "¿Qué indica el suero antiofídico?",
+      "opciones": ["Cualquier mordedura de culebra", "Mordedura de víbora demostrada o sospechada con afectación sistémica", "Solo el dolor local"],
+      "c": 1,
+      "explicacion": "Dos incisiones de colmillo acanalado son de víbora, cuyo veneno es proteolítico y anticoagulante. El suero se da si la mordedura de víbora está demostrada o si se sospecha y hay afectación sistémica, con observación por riesgo de anafilaxia.",
+      "fuente": { "pagina": 11 }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "Accidente nuclear: vomita en la primera hora",
+      "escenas": [
+        "Incidente con muchas víctimas tras una exposición a radiación.",
+        "Uno de ellos presenta vómitos y postración en las primeras horas, señal de dosis muy alta."
+      ],
+      "pregunta": "¿Cómo se le prioriza en el triaje?",
+      "opciones": ["Transporte prioritario", "Descontaminación y alivio sintomático, sin prioridad de traslado", "Alta tras observación"],
+      "c": 1,
+      "explicacion": "Con dosis superiores a 10 Gy el cuadro prodrómico aparece en las primeras horas y la supervivencia es prácticamente nula: descontaminación y alivio sintomático, pero no transporte prioritario.",
+      "fuente": { "pagina": 30 }
+    }
+  ]
+}

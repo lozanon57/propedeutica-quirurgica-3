@@ -1,0 +1,386 @@
+{
+  "id": "q37",
+  "lite": true,
+  "n": 37,
+  "tema": "Tema 37",
+  "titulo": "Gestión y calidad del proceso quirúrgico",
+  "subtitulo": "Gestión por procesos, ciclo PDCA, gestión de riesgos, lista de espera y cirugía mayor ambulatoria",
+  "bloque": "proceso",
+  "bloquesTemario": [
+    "Proceso quirúrgico y seguridad del paciente"
+  ],
+  "fuente": "Gestion y calidad del proceso quirúrgico.pdf",
+  "glosario": [],
+  "test": [
+    {
+      "q": "Un ensayo clínico demuestra que una nueva técnica quirúrgica funciona en condiciones ideales, y después un registro poblacional analiza si consigue el mismo resultado en la práctica habitual de los hospitales. ¿Qué concepto evalúa este segundo estudio, según las definiciones de la clase?",
+      "o": [
+        "La eficacia",
+        "La eficiencia",
+        "La efectividad",
+        "La equidad"
+      ],
+      "c": 2,
+      "e": [
+        "La eficacia es lo que mide el ensayo en condiciones ideales, no el registro en la práctica habitual.",
+        "La eficiencia relaciona resultados y recursos, y el enunciado no habla de costes.",
+        "Medir el resultado en condiciones reales y en la población es medir la efectividad. Eficacia: condiciones ideales; efectividad: condiciones reales y en la población; eficiencia: el resultado con el mínimo de recursos.",
+        "La equidad no forma parte de las tres definiciones de la diapositiva."
+      ],
+      "p": 5
+    },
+    {
+      "q": "Varón de 63 años diagnosticado de un adenocarcinoma de colon resecable, sin metástasis, que se incluye en la lista de espera quirúrgica. Según los niveles de priorización de la clase, ¿qué prioridad le corresponde y en qué plazo orientativo debe operarse?",
+      "o": [
+        "Prioridad 1, en general en menos de 30 días",
+        "Prioridad 2, en general entre 90 y 180 días",
+        "Prioridad 3, en general en más de 180 días",
+        "Prioridad 2, en general en menos de 30 días"
+      ],
+      "c": 0,
+      "e": [
+        "El cáncer operable es prioridad 1. Prioridad 1 (menos de 30 días): cáncer operable o isquemia crítica; prioridad 2: hernias complejas; prioridad 3: juanetes o varices leves.",
+        "Es el plazo de la prioridad 2.",
+        "Es el de la prioridad 3.",
+        "Mezcla el nivel 2 con el plazo del nivel 1."
+      ],
+      "p": 46
+    },
+    {
+      "q": "En una sesión sobre calidad asistencial, la clase presenta la calidad ligada a la idea de mejora continua. ¿Cuál de las siguientes afirmaciones sobre el concepto de calidad recoge la diapositiva?",
+      "o": [
+        "Es un término absoluto, igual para todos los centros",
+        "Se alcanza cuando se supera un nivel mínimo fijado por ley",
+        "Depende solo de la satisfacción subjetiva del paciente",
+        "Es relativa, sin nivel mínimo, y hay que lograr que su nivel crezca"
+      ],
+      "c": 3,
+      "e": [
+        "La calidad es un concepto relativo, no absoluto.",
+        "Fijar un nivel mínimo es propio del modelo de acreditación, no de la idea de mejora continua.",
+        "La satisfacción es un componente subjetivo, pero la clase pide además medir con indicadores objetivos.",
+        "Recoge literalmente las tres ideas de la diapositiva. La calidad es relativa: no hay un nivel mínimo y se trata de hacerla crecer midiendo con indicadores y comparando con estándares."
+      ],
+      "p": 23
+    },
+    {
+      "q": "Mujer de 52 años, autónoma y con apoyo familiar, operada de una hernia inguinal en régimen de cirugía mayor ambulatoria. A las cuatro horas tiene tensión y frecuencia estables y el dolor controlado con analgesia oral, pero el apósito se empapa de sangre de forma progresiva. ¿Qué decisión es la adecuada?",
+      "o": [
+        "Darle el alta, porque cumple la mayoría de los criterios",
+        "Darle el alta con una cita para revisar la herida en una semana",
+        "Darle el alta, porque tiene un buen entorno familiar",
+        "No darle el alta, porque no cumple el criterio de ausencia de sangrado"
+      ],
+      "c": 3,
+      "e": [
+        "Los criterios de alta no se cumplen por mayoría; el sangrado activo impide el alta.",
+        "El sangrado debe valorarse antes de que la paciente se vaya, no una semana después.",
+        "El entorno familiar es un requisito de selección, pero no compensa un criterio de alta no cumplido.",
+        "La ausencia de sangrado es un criterio de alta y no se cumple. Para el alta en CMA hacen falta signos vitales estables, dolor controlable y ausencia de sangrado; basta que falle uno para no darla."
+      ],
+      "p": 50
+    },
+    {
+      "q": "Varón de 35 años con hemofilia A, autónomo, que vive con su pareja cerca del hospital y tiene una hernia umbilical pequeña. Solicita que se le opere en cirugía mayor ambulatoria para no ingresar. Según los requisitos de selección de la clase, ¿qué factor desaconseja ese régimen?",
+      "o": [
+        "La edad joven, que aumenta el riesgo anestésico",
+        "La coagulopatía, que es una contraindicación mayor",
+        "El tipo de hernia, que exige siempre hospitalización",
+        "La convivencia con su pareja, que no garantiza la vigilancia"
+      ],
+      "c": 1,
+      "e": [
+        "La juventud no es una contraindicación en la clase.",
+        "La coagulopatía es una contraindicación mayor para la cirugía mayor ambulatoria. Contraindicaciones mayores para CMA: coagulopatías y alteraciones psiquiátricas graves, aunque el resto de requisitos se cumplan.",
+        "La clase no excluye la hernia umbilical de la ambulatoria.",
+        "La convivencia con su pareja es precisamente un entorno familiar adecuado."
+      ],
+      "p": 50
+    },
+    {
+      "q": "La clase clasifica los procesos hospitalarios en asistenciales, de apoyo o soporte y estratégicos. ¿En qué grupo se incluye el proceso de farmacia del hospital?",
+      "o": [
+        "En los procesos asistenciales, junto al proceso quirúrgico",
+        "En los procesos de apoyo o soporte, con citas y laboratorio",
+        "En los procesos estratégicos, junto a la planificación estratégica",
+        "En los programas de calidad y mejora del área estratégica"
+      ],
+      "c": 1,
+      "e": [
+        "El proceso quirúrgico es asistencial, pero la farmacia no.",
+        "La farmacia es un proceso de apoyo o soporte. Asistenciales: enfermería, hospitalización y quirúrgico; de apoyo: citas, farmacia y laboratorio; estratégicos: planificación y calidad.",
+        "La planificación estratégica es otro grupo.",
+        "Los programas de calidad y mejora son procesos estratégicos."
+      ],
+      "p": 6
+    },
+    {
+      "q": "Un servicio de cirugía quiere demostrar que cumple un nivel de calidad mínimo establecido por una sociedad científica, definiendo su estructura óptima e introduciendo métodos de medida para comprobar el grado de cumplimiento. ¿Qué modelo de gestión de la calidad está aplicando?",
+      "o": [
+        "La mejora continua basada en el ciclo PDCA",
+        "La gestión por procesos de forma horizontal",
+        "La norma técnica de aplicación voluntaria",
+        "La acreditación"
+      ],
+      "c": 3,
+      "e": [
+        "La mejora continua no parte de un nivel mínimo fijado.",
+        "La gestión por procesos es la estructura horizontal del modelo de calidad, no la comprobación frente a un mínimo.",
+        "Las normas son documentos voluntarios aprobados por un organismo de normalización.",
+        "Mejora continua: todo se puede mejorar; acreditación: un nivel mínimo fijado, la estructura acorde y medidas para comprobar su cumplimiento."
+      ],
+      "p": 24
+    },
+    {
+      "q": "Un hospital obtiene la certificación de su sistema de gestión de la calidad conforme a una norma ISO. Según la clase, ¿qué característica define a las normas que sirven de referencia para esa certificación?",
+      "o": [
+        "Son voluntarias, consensuadas y aprobadas por un organismo de normalización",
+        "Son de obligado cumplimiento por ley para todos los hospitales públicos",
+        "Fijan un nivel mínimo de calidad definido por una sociedad científica",
+        "Las aprueba el Ministerio de Sanidad mediante un real decreto de calidad"
+      ],
+      "c": 0,
+      "e": [
+        "Recoge los tres rasgos de la diapositiva. Las normas (ISO) son voluntarias, consensuadas y aprobadas por un organismo de normalización como AENOR; sobre ellas se certifica un sistema de calidad.",
+        "El matiz clave es que la norma es voluntaria, no de obligado cumplimiento.",
+        "El nivel mínimo fijado por una sociedad científica es propio de la acreditación.",
+        "No las aprueba el ministerio por decreto, sino un organismo de normalización."
+      ],
+      "p": 25
+    },
+    {
+      "q": "Un servicio de cirugía tiene que elegir qué proceso rediseñar primero dentro de la gestión por procesos. Según los criterios de la clase para la selección de procesos, ¿cuál debería priorizarse?",
+      "o": [
+        "Uno poco frecuente pero novedoso y atractivo para el servicio",
+        "Uno con resultados ya excelentes y sin apenas variabilidad entre cirujanos",
+        "Uno frecuente, variable, con impacto en resultados y costes y opciones de mejora",
+        "Uno que dependa de otro hospital y que no se pueda modificar"
+      ],
+      "c": 2,
+      "e": [
+        "Un proceso poco frecuente aporta poco beneficio global al mejorarlo.",
+        "Si no hay variabilidad y los resultados ya son excelentes, el margen de mejora es mínimo.",
+        "Reúne todos los criterios de selección de la clase. Se seleccionan primero los procesos frecuentes, variables, con impacto en resultados y costes y con posibilidades reales de mejora.",
+        "Sin posibilidades reales de mejora no tiene sentido empezar por ese proceso. Una vez elegido el proceso, se crea un grupo de trabajo interdisciplinar para definirlo."
+      ],
+      "p": 32
+    },
+    {
+      "q": "Seis meses después de implantar un protocolo para reducir la infección de herida, el equipo compara los resultados obtenidos con los objetivos, recoge el feedback y analiza las causas de no cumplimiento. ¿A qué fase del ciclo PDCA corresponde esta tarea?",
+      "o": [
+        "Planificar (plan)",
+        "Hacer (do)",
+        "Actuar (act)",
+        "Comprobar (check)"
+      ],
+      "c": 3,
+      "e": [
+        "Planificar es la fase previa a la implantación.",
+        "Hacer es implantar las acciones y medir, no compararlas con los objetivos.",
+        "Actuar viene después y consiste en corregir las desviaciones y replanificar.",
+        "Comparar resultados y objetivos y analizar el incumplimiento es comprobar. PDCA: planificar (problema, objetivos, acciones), hacer (implantar y medir), comprobar (comparar con objetivos) y actuar (corregir y replanificar)."
+      ],
+      "p": 35
+    },
+    {
+      "q": "Un grupo de trabajo ha detectado errores frecuentes en la medicación de alto riesgo y quiere representar sus causas agrupadas en prescripción, transcripción, dispensación, administración y monitorización. ¿Qué herramienta de la clase es la adecuada para este análisis?",
+      "o": [
+        "El diagrama de Pareto",
+        "El diagrama de causa y efecto de Ishikawa",
+        "El ciclo PDCA",
+        "La matriz de gravedad por frecuencia"
+      ],
+      "c": 1,
+      "e": [
+        "El diagrama de Pareto se usa para ordenar y priorizar problemas, no para desglosar sus causas.",
+        "Pareto para priorizar problemas; Ishikawa (causa y efecto), grupo nominal o tormenta de ideas para analizar sus causas.",
+        "El PDCA es el ciclo de evaluación y mejora, no una herramienta de análisis de causas.",
+        "La matriz sirve para evaluar el riesgo."
+      ],
+      "p": 36
+    },
+    {
+      "q": "En la matriz de evaluación de riesgos de la clase, el índice de prioridad del riesgo (IPR) se obtiene cruzando gravedad y frecuencia. Un riesgo grave con frecuencia moderada obtiene un IPR de 48. ¿Qué nivel de riesgo le corresponde según la tabla?",
+      "o": [
+        "Medio, porque está entre 5 y 50",
+        "Muy alto, porque la gravedad es grave",
+        "Medio, porque la frecuencia es moderada",
+        "Alto, porque está entre 25 y 64"
+      ],
+      "c": 3,
+      "e": [
+        "El intervalo medio termina en 20, no en 50.",
+        "El nivel no depende solo de la gravedad; un riesgo grave con frecuencia muy alta (80) sí sería muy alto, pero con frecuencia moderada no.",
+        "Tampoco depende solo de la frecuencia.",
+        "48 está entre 25 y 64. Tras evaluar el riesgo se implantan medidas correctoras. IPR: 1-4 bajo, 5-20 medio, 25-64 alto, 75-125 muy alto; el nivel sale del cruce de gravedad y frecuencia, no de uno solo."
+      ],
+      "p": 40
+    },
+    {
+      "q": "La gestión de la lista de espera quirúrgica (LEQ) es uno de los procesos administrativos del servicio de cirugía. ¿Cuál es la definición de LEQ que recoge la clase?",
+      "o": [
+        "El conjunto de pacientes derivados que están pendientes de una primera consulta con el cirujano",
+        "El listado de pacientes urgentes que esperan un quirófano libre durante la guardia del día",
+        "El registro de pacientes con cirugía programada indicada y pendientes de fecha en un centro público",
+        "El registro de pacientes ya operados que están pendientes de la revisión postoperatoria"
+      ],
+      "c": 2,
+      "e": [
+        "Los pacientes que esperan una primera consulta todavía no tienen una indicación quirúrgica.",
+        "La LEQ se refiere a la cirugía programada, no urgente.",
+        "Recoge los elementos de la definición: indicación por especialista, cirugía programada, pendiente de fecha y centro público. La LEQ es el registro formal de pacientes con indicación de cirugía programada, pendientes de fecha en un centro público, gestionado con transparencia, equidad y eficiencia.",
+        "Los pacientes ya operados han salido de la lista."
+      ],
+      "p": 44
+    },
+    {
+      "q": "Mujer de 57 años incluida en la lista de espera quirúrgica por un proceso para el que el decreto autonómico de garantías fija un plazo máximo de espera. Ese plazo se ha superado sin que se le asigne fecha. Según la clase, ¿qué consecuencia puede tener este incumplimiento?",
+      "o": [
+        "La paciente debe empezar de nuevo todo el proceso desde la consulta de cirugía",
+        "Puede tener derecho a operarse en un centro concertado o privado a cargo del sistema público",
+        "La paciente debe abonar la cirugía en un centro privado y reclamar después el reembolso",
+        "La paciente sale de la lista y deja de computar en los datos de espera publicados"
+      ],
+      "c": 1,
+      "e": [
+        "La clase no contempla reiniciar el proceso.",
+        "Superar el plazo garantizado puede dar derecho a operarse en un centro concertado o privado a cargo del sistema público.",
+        "La cirugía se realiza con cargo al sistema público.",
+        "Sacar a la paciente para mejorar las cifras sería contrario a la transparencia que exige la normativa."
+      ],
+      "p": 45
+    },
+    {
+      "q": "La cirugía mayor ambulatoria (CMA) es uno de los modelos que la clase relaciona con la eficiencia del proceso quirúrgico. ¿Cuál es su rasgo definitorio según la clase?",
+      "o": [
+        "Alta el mismo día de la operación, sin pernoctar en el hospital",
+        "Se opera siempre con anestesia local y sin presencia del anestesiólogo",
+        "El paciente ingresa la víspera de la cirugía y se va a las 24 horas",
+        "Se limita a procedimientos menores de piel con anestesia local"
+      ],
+      "c": 0,
+      "e": [
+        "CMA: cirugía con cuidados postoperatorios poco intensivos y cortos, alta el mismo día sin pernoctar; reduce listas, estancias y costes.",
+        "La clase habla de técnicas anestésicas avanzadas, no de prescindir del anestesiólogo.",
+        "Pasar la noche en el hospital es justo lo que se evita.",
+        "Es cirugía mayor, no limitada a procedimientos menores."
+      ],
+      "p": 48
+    }
+  ],
+  "cortas": [
+    {
+      "q": "La clase define tres conceptos que suelen confundirse al hablar de gestión: eficacia, efectividad y eficiencia. Defina, en un máximo de veinte palabras, qué se entiende por eficiencia.",
+      "r": "Capacidad de lograr los resultados deseados con el mínimo posible de recursos",
+      "k": [
+        [
+          "resultado"
+        ],
+        [
+          "minim"
+        ],
+        [
+          "recurso"
+        ]
+      ],
+      "e": "La clase define gestionar como el proceso de planificación, organización, dirección y control de los recursos, servicios y políticas con el objetivo de mejorar la eficiencia y la efectividad del sistema. Distingue tres conceptos. La eficacia es la capacidad de lograr el efecto que se desea o se espera en condiciones ideales, como las de un ensayo clínico. La efectividad es la capacidad de lograr ese efecto en condiciones reales, evaluando el impacto en la población. La eficiencia añade la dimensión del coste: es la capacidad de lograr los resultados deseados con el mínimo posible de recursos. Una intervención puede ser eficaz y efectiva y, sin embargo, poco eficiente si consume más recursos de los necesarios. Se considera acertada la respuesta que relacione el logro de los resultados con el mínimo consumo de recursos; definir la eficiencia como simple capacidad de conseguir un efecto la confunde con la eficacia.",
+      "max": 24,
+      "p": 5
+    },
+    {
+      "q": "En la etapa de evaluación de la gestión por procesos, la clase utiliza el ciclo PDCA de mejora continua. Enumere, en un máximo de veinte palabras y en su orden, las cuatro fases de ese ciclo.",
+      "r": "Planificar, hacer, comprobar y actuar (plan, do, check, act)",
+      "k": [
+        [
+          "planificar"
+        ],
+        [
+          "hacer"
+        ],
+        [
+          "comprobar"
+        ],
+        [
+          "actuar"
+        ]
+      ],
+      "e": "El ciclo PDCA es la herramienta de mejora continua que la clase sitúa en la evaluación del proceso, y su lógica es circular: el final de una vuelta es el comienzo de la siguiente. En la fase de planificar se identifican los problemas, se formulan los objetivos, se analizan las causas y se planifican las acciones correctoras. En la de hacer se implantan esas acciones y se miden los resultados. En la de comprobar se comparan los resultados con los objetivos, se recoge el feedback y se analizan las causas de no cumplimiento. En la de actuar se modifican o eliminan las causas de las desviaciones y se vuelve a planificar. El ciclo traduce la idea fundamental de la mejora continua: todo lo que hacemos se puede mejorar. Se considera acertada la respuesta que recoja las cuatro fases en orden, en castellano o con sus nombres en inglés.",
+      "max": 24,
+      "p": 35
+    },
+    {
+      "q": "Para la etapa de definición del proceso, la clase recomienda crear un grupo de trabajo con unas características concretas. Indique, en un máximo de veinte palabras, cuántas personas debe tener, cómo debe estar compuesto y quién lo dirige.",
+      "r": "Entre 3 y 7 personas, interdisciplinar, dirigido por un coordinador",
+      "k": [
+        [
+          "3"
+        ],
+        [
+          "7"
+        ],
+        [
+          "coordinador"
+        ]
+      ],
+      "e": "La definición del proceso es la segunda etapa de la gestión por procesos, después de la selección y antes del análisis, la evaluación y la mejora. Para abordarla la clase recomienda crear un grupo de trabajo de entre tres y siete personas, de carácter interdisciplinar, porque el proceso atraviesa varios servicios y profesiones y nadie lo conoce entero desde un solo puesto. El grupo necesita una metodología: un coordinador, una referencia escrita de las reuniones, una periodicidad y duración definidas y un reparto de tareas. Su producto es la ficha de proceso y el diagrama de flujos, que describen las entradas, las actividades y las salidas. Un grupo demasiado pequeño pierde perspectivas y uno demasiado grande se vuelve inoperante. Se considera acertada la respuesta que recoja el tamaño de tres a siete personas y la figura del coordinador; la composición interdisciplinar completa la respuesta.",
+      "max": 24,
+      "p": 33
+    },
+    {
+      "q": "La cirugía mayor ambulatoria se presenta en la clase como un modelo que mejora la eficiencia del proceso quirúrgico. Indique, en un máximo de veinte palabras, las tres contribuciones concretas a la eficiencia que se le atribuyen.",
+      "r": "Contribuye a reducir las listas de espera, disminuye las estancias hospitalarias y optimiza los costes",
+      "k": [
+        [
+          "listas de esper"
+        ],
+        [
+          "estancia"
+        ],
+        [
+          "coste"
+        ]
+      ],
+      "e": "La cirugía mayor ambulatoria es un modelo de atención en el que se realizan intervenciones que, por su naturaleza, requieren cuidados postoperatorios poco intensivos y de corta duración, de modo que el paciente es dado de alta el mismo día sin pernoctar en el hospital. La clase destaca tres rasgos: es mínimamente invasiva, porque usa técnicas quirúrgicas y anestésicas avanzadas que permiten una recuperación rápida; humaniza la asistencia, porque la recuperación se hace en el domicilio; y es eficiente. Esa eficiencia se concreta en que contribuye a reducir las listas de espera quirúrgica, disminuye las estancias hospitalarias y optimiza los costes. Por eso la clase la cita también entre los factores de gestión de la lista de espera. Se considera acertada la respuesta que recoja la reducción de la lista de espera, de las estancias y de los costes.",
+      "max": 24,
+      "p": 49
+    }
+  ],
+  "largas": [
+    {
+      "q": "El servicio de cirugía de un hospital comprueba que la colecistectomía programada, su intervención más frecuente, presenta estancias y tasas de complicaciones muy distintas según el cirujano. La dirección propone mejorar el proceso. Exponga, en un máximo de 350 palabras, cómo se aplicaría la gestión por procesos: su concepto, las etapas, los criterios para seleccionar el proceso, la definición y el análisis del proceso, las herramientas de evaluación y la sistematización y monitorización final.",
+      "guia": "Escribe primero tu respuesta (máximo 350 palabras) y después compárala con la respuesta modelo y la rúbrica.",
+      "modelo": "La gestión por procesos es un modelo de calidad con una estructura de funcionamiento horizontal. Un proceso es un conjunto de actividades relacionadas y secuenciales que transforman unas entradas en resultados o salidas, con unos recursos humanos y materiales, aportando un valor añadido en forma de mayor calidad o reducción de costes. Se desarrolla en cinco etapas: selección, definición, análisis, evaluación y mejora del proceso. En la selección se priorizan los procesos más importantes de la cartera de servicios según su frecuencia elevada, su variabilidad conocida, su impacto en los resultados, su impacto en los costes y las posibilidades reales de mejora. La colecistectomía programada los cumple todos: es la intervención más frecuente, varía según el cirujano y repercute en estancias, complicaciones y gasto. Para la definición se crea un grupo de trabajo de tres a siete personas, interdisciplinar, con un coordinador, actas de las reuniones, periodicidad fijada y reparto de tareas. El grupo elabora la ficha de proceso y el diagrama de flujos. El análisis revisa la calidad técnica, es decir, si la práctica se corresponde con la evidencia científica; la efectividad clínica, medida con indicadores; la satisfacción del paciente y la calidad percibida, mediante cuestionarios, entrevistas y reclamaciones; los tiempos o plazos; y el consumo de recursos. La evaluación se organiza con el ciclo PDCA: planificar, hacer, comprobar y actuar. Se detectan problemas concretos y se priorizan, por ejemplo con el diagrama de Pareto, según magnitud, severidad, eficacia de la solución y factibilidad. Las causas se analizan con el diagrama de causa y efecto de Ishikawa, la técnica del grupo nominal o el brainstorming, y se hace una evaluación de riesgo que cruza gravedad y frecuencia en un índice de prioridad. Después se implantan medidas correctoras. Por último, se sistematiza y rediseña el proceso con las nuevas medidas: se rehace el diagrama de flujos y se usan protocolos, guías de práctica clínica, vías clínicas y procedimientos normalizados. El proceso se monitoriza de forma continua mediante indicadores, que permiten comparar los resultados con los objetivos y reiniciar el ciclo de mejora.",
+      "rubrica": [
+        {
+          "c": "Define la gestión por procesos como estructura horizontal que transforma entradas en salidas con valor añadido",
+          "p": 1.7
+        },
+        {
+          "c": "Enumera las cinco etapas en orden",
+          "p": 1.7
+        },
+        {
+          "c": "Justifica la selección con los criterios de la clase",
+          "p": 1.7
+        },
+        {
+          "c": "Describe el grupo de trabajo interdisciplinar, la ficha de proceso y el diagrama de flujos",
+          "p": 0.8
+        },
+        {
+          "c": "Expone los aspectos del análisis del proceso",
+          "p": 1.7
+        },
+        {
+          "c": "Aplica las herramientas de evaluación: PDCA, Pareto, Ishikawa y evaluación de riesgos",
+          "p": 1.7
+        },
+        {
+          "c": "Cierra con la sistematización (protocolos, vías clínicas) y la monitorización con indicadores",
+          "p": 0.7
+        }
+      ],
+      "p": 31
+    }
+  ]
+}

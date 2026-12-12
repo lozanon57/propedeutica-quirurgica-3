@@ -1,0 +1,295 @@
+{
+  "id": "q22",
+  "emoji": "🧠",
+  "bio": "Glasgow, epidural frente a subdural, la pupila que se dilata y la médula que no perdona un mal traslado.",
+  "historias": [
+    {
+      "titulo": "Lo que más mata en el trauma",
+      "texto": "La principal causa de muerte por traumatismo es la lesión del sistema nervioso central. La principal causa de muerte prevenible es la hemorragia con coagulopatía.",
+      "fuente": { "pagina": 5 }
+    },
+    {
+      "titulo": "La hipotensión no es del cráneo",
+      "texto": "Una hipotensión en un traumatizado casi nunca se debe al TCE: en el cráneo cabe poca sangre. Busca el sangrado en otro sitio.",
+      "fuente": { "pagina": 9 }
+    },
+    {
+      "titulo": "Ojos de mapache",
+      "texto": "La equimosis periorbitaria, con rinorrea y anosmia, apunta a una fractura frontobasilar. El signo de Battle y la otorragia, a la fosa media.",
+      "fuente": { "pagina": 11 }
+    },
+    {
+      "titulo": "El intervalo lúcido es la excepción",
+      "dato": "30 %",
+      "texto": "Es característico del hematoma epidural, pero solo aparece en el 30 % de los casos. Que no haya intervalo lúcido no lo descarta.",
+      "fuente": { "pagina": 12 }
+    },
+    {
+      "titulo": "La mayoría de los TCE son leves",
+      "dato": "80 %",
+      "texto": "El 80 % de los TCE son leves, con Glasgow de 13 a 15. Moderado: 9 a 12. Grave: 3 a 8, que equivale a coma.",
+      "fuente": { "pagina": 17 }
+    },
+    {
+      "titulo": "La lesión también se hace en el traslado",
+      "dato": "3-25 %",
+      "texto": "Entre el 3 y el 25 % de las lesiones medulares se producen durante el traslado o después del impacto inicial. Ante la duda, se inmoviliza.",
+      "fuente": { "pagina": 24 }
+    },
+    {
+      "titulo": "Time is spine",
+      "texto": "Descompresión quirúrgica en las primeras 24 horas si hay hematoma compresivo o inestabilidad vertebral con afectación medular, si el paciente lo permite.",
+      "fuente": { "pagina": 33 }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "concepto",
+      "titulo": "Primarias, secundarias y terciarias",
+      "slides": [
+        {
+          "titulo": "Primarias",
+          "texto": "Ocurren en el momento del impacto: fracturas, hematomas, contusiones, laceraciones y lesión axonal difusa."
+        },
+        {
+          "titulo": "Secundarias",
+          "texto": "Aparecen tras un intervalo y admiten tratamiento: swelling cerebral, herniación, isquemia y alteración de la autorregulación y de la barrera hematoencefálica."
+        },
+        {
+          "titulo": "Terciarias",
+          "texto": "Inducen muerte neuronal y glial de forma retardada."
+        }
+      ],
+      "pie": "La patología intracraneal es muy dinámica. El objetivo esencial es evitar un deterioro neurológico adicional. #tce #neurotrauma",
+      "fuente": { "pagina": 8 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Hematoma epidural frente a subdural",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["", "Epidural", "Subdural"],
+            "filas": [
+              ["Paciente típico", "Niños y jóvenes", "Ancianos y alcohólicos"],
+              ["Vaso", "Arterial, meníngea media", "Venoso, venas corticales"],
+              ["Forma en la TC", "Biconvexa, respeta suturas", "Semilunar, cruza suturas"],
+              ["Mortalidad", "15-30 %", "40-60 % en agudos"]
+            ]
+          }
+        },
+        {
+          "titulo": "Por qué el subdural va peor",
+          "texto": "Su peor pronóstico viene del daño cerebral subyacente. Supone el 30 % de los TCE graves."
+        }
+      ],
+      "pie": "Lente en el epidural, media luna en el subdural. Es la imagen que más se pregunta. #epidural #subdural",
+      "fuente": { "pagina": 12 }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "TC normal y paciente en coma",
+      "slides": [
+        {
+          "texto": "Las lesiones difusas son la forma más común de TCE. Pueden dar un TC normal y, aun así, un coma profundo."
+        },
+        {
+          "titulo": "Según el coma",
+          "items": [
+            "Concusión leve: conciencia preservada",
+            "Concusión clásica: pérdida transitoria y reversible",
+            "Lesión axonal difusa: coma prolongado"
+          ]
+        },
+        {
+          "titulo": "De dónde viene la axonal",
+          "texto": "De la rotura de la interfase entre sustancia gris y blanca por una desaceleración brusca."
+        }
+      ],
+      "pie": "Un TC limpio no explica un Glasgow bajo, pero tampoco lo descarta. #lesionaxonaldifusa",
+      "fuente": { "pagina": 14 }
+    },
+    {
+      "tipo": "numero",
+      "titulo": "PIC normal: 7-15 mmHg",
+      "slides": [
+        {
+          "titulo": "Monro-Kellie",
+          "texto": "El volumen intracraneal es constante. Si algo crece y no se compensa, sube la presión intracraneal. Es anormal por encima de 20 mmHg."
+        },
+        {
+          "titulo": "La perfusión",
+          "texto": "**PPC = PAM − PIC**. Si la PIC sube o la presión arterial cae, el cerebro deja de recibir sangre."
+        },
+        {
+          "titulo": "Reflejo de Cushing",
+          "texto": "Cuando la PIC aumenta, sube la presión arterial sistémica y aparecen bradicardia y bradipnea."
+        }
+      ],
+      "pie": "El principal factor pronóstico del TCE grave sobre el que se puede actuar es mantener la perfusión y la oxigenación cerebral. #pic #cushing",
+      "fuente": { "pagina": 15 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Herniación del uncus: pupila de un lado, brazo del otro",
+      "slides": [
+        {
+          "titulo": "La pupila",
+          "texto": "Un hematoma supratentorial o el edema empujan el cerebro hacia abajo y comprimen el III par. Sus fibras parasimpáticas van por fuera: midriasis ipsilateral."
+        },
+        {
+          "titulo": "La fuerza",
+          "texto": "El uncus herniado comprime la vía piramidal: hemiparesia o hemiplejia contralateral."
+        },
+        {
+          "titulo": "Al final",
+          "texto": "En fase terminal, la disfunción de la unión bulbomedular produce shock neurogénico."
+        }
+      ],
+      "pie": "Asimetría pupilar y hemiparesia están entre las indicaciones de cirugía. #herniacion #iiipar",
+      "fuente": { "pagina": 16 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Qué hacer según el Glasgow",
+      "slides": [
+        {
+          "titulo": "Glasgow 15",
+          "texto": "Observación en domicilio con instrucciones. No hace falta TC salvo otorragia, rinorrea, otorrea, focalidad o anticoagulación."
+        },
+        {
+          "titulo": "Glasgow 13-14",
+          "texto": "TC craneal y observación hospitalaria. Un 3 % se deteriora de forma inesperada."
+        },
+        {
+          "titulo": "Glasgow 9-12",
+          "texto": "TC siempre, observación en el hospital y valoración por neurocirugía. Entre el 10 y el 20 % se deteriora y entra en coma."
+        },
+        {
+          "titulo": "Glasgow 3-8",
+          "items": [
+            "Intubación y ventilación mecánica",
+            "TC cuando esté estabilizado",
+            "UCI, monitorización de PIC y medidas antiedema"
+          ]
+        }
+      ],
+      "pie": "El TC craneal es el gold standard para diagnosticar las lesiones y seguir su evolución. #glasgow #tcecraneal",
+      "fuente": { "pagina": 19 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Shock neurogénico no es shock medular",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["", "Neurogénico", "Medular"],
+            "filas": [
+              ["Qué es", "Pérdida de las vías simpáticas", "Flaccidez y anestesia bajo la lesión, 6-8 semanas"],
+              ["Clínica", "Hipotensión y bradicardia", "Luego hiperreflexia y reflejos patológicos"]
+            ]
+          }
+        },
+        {
+          "titulo": "Cómo se trata el neurogénico",
+          "texto": "Primero se descarta el origen hemorrágico. Después, atropina o dopamina con objetivo de presión sistólica mayor de 90 mmHg."
+        }
+      ],
+      "pie": "Hipotensión con bradicardia en un lesionado medular: piensa en neurogénico, pero descarta antes la hemorragia. #shockneurogenico #trm",
+      "fuente": { "pagina": 31 }
+    },
+    {
+      "tipo": "error",
+      "titulo": "Confundir el nivel óseo con el nivel medular",
+      "slides": [
+        {
+          "texto": "La médula es mucho más corta que la columna vertebral. Por eso el nivel medular no se corresponde del todo con la vértebra fracturada."
+        },
+        {
+          "titulo": "Nivel neurológico",
+          "texto": "Es el segmento más caudal con función sensitiva y motora (3/5) en ambos lados. T1 separa la tetraplejia de la paraplejia."
+        },
+        {
+          "titulo": "Completa o incompleta",
+          "texto": "Incompleta si queda alguna función bajo la lesión, incluida la preservación sacra: sensibilidad perianal, esfínteres o movilidad de los dedos del pie."
+        }
+      ],
+      "pie": "Puntos clave de sensibilidad: T4 en el pezón, T10 en el ombligo, S4-S5 en la región perianal. #nivelmedular",
+      "fuente": { "pagina": 30 }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "caso",
+      "gancho": "Golpe en la sien con un bate. Habla, luego se duerme.",
+      "escenas": [
+        "Joven de 19 años, golpe en la región frontotemporal. Al principio está consciente.",
+        "Una hora después, somnolencia y pupila derecha dilatada.",
+        "El TC muestra una colección biconvexa que no cruza las suturas."
+      ],
+      "pregunta": "¿Qué lesión es?",
+      "opciones": [
+        "Hematoma subdural agudo",
+        "Hematoma epidural",
+        "Hemorragia subaracnoidea",
+        "Lesión axonal difusa"
+      ],
+      "c": 1,
+      "explicacion": "Epidural: joven, sangrado arterial de la meníngea media, imagen lenticular que respeta suturas e intervalo lúcido, presente solo en un 30 %. La midriasis indica herniación.",
+      "fuente": { "pagina": 12 }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "TCE con Glasgow 9 y tensión de 70. ¿Es por la cabeza?",
+      "escenas": [
+        "Atropello. Herida pequeña en el cuero cabelludo que ya no sangra.",
+        "Hipotenso y taquicárdico.",
+        "Un compañero lo atribuye al traumatismo craneal."
+      ],
+      "pregunta": "¿Qué hay que hacer?",
+      "opciones": [
+        "Atribuirlo al TCE y pedir TC craneal",
+        "Buscar otro foco de sangrado",
+        "Tratarlo como un reflejo de Cushing"
+      ],
+      "c": 1,
+      "explicacion": "En el cráneo cabe poca sangre: la hipotensión casi nunca se debe al TCE. Excepciones: sangrado profuso del cuero cabelludo, gran hematoma en el lactante o fase terminal bulbomedular.",
+      "fuente": { "pagina": 9 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Cae de un andamio. Tensión baja y pulso a 50.",
+      "escenas": [
+        "Varón de 45 años, no mueve las piernas ni los brazos.",
+        "TA 80/45, frecuencia cardíaca 50 lpm, piel caliente.",
+        "E-FAST y radiografía de pelvis sin hallazgos."
+      ],
+      "pregunta": "¿Qué tipo de shock es más probable?",
+      "opciones": [
+        "Hipovolémico",
+        "Neurogénico",
+        "Shock medular"
+      ],
+      "c": 1,
+      "explicacion": "Hipotensión con bradicardia por pérdida del tono simpático: shock neurogénico. Descartada la hemorragia, atropina o dopamina. El shock medular es la flaccidez bajo la lesión, no una alteración hemodinámica.",
+      "fuente": { "pagina": 32 }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "Lesión medular C3-C4. ¿Respira solo?",
+      "escenas": [
+        "Zambullida en aguas poco profundas.",
+        "Tetraplejia con nivel en C3-C4."
+      ],
+      "pregunta": "¿Qué necesitará casi seguro?",
+      "opciones": [
+        "Nada: mantiene el diafragma",
+        "Ventilación mecánica",
+        "Solo oxígeno en gafas nasales"
+      ],
+      "c": 1,
+      "explicacion": "En C3-C4 se afecta el nervio frénico: requiere ventilación mecánica. En C4-C5 se conserva el diafragma y el paciente respira con el abdomen.",
+      "fuente": { "pagina": 32 }
+    }
+  ]
+}

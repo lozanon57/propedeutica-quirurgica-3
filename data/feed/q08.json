@@ -1,0 +1,275 @@
+{
+  "id": "q08",
+  "emoji": "🧫",
+  "bio": "Rubor, calor, tumor. De la inflamación aguda a la crónica: neutrófilos, macrófagos, granuloma, fibrosis y cáncer.",
+  "historias": [
+    {
+      "titulo": "Cuatro pasos tras una herida",
+      "texto": "Primero hemostasia: vasoconstricción y tapón plaquetario. Después respuesta inflamatoria, respuesta inmunológica y, por último, cicatrización.",
+      "fuente": { "pagina": 2 }
+    },
+    {
+      "titulo": "Los primeros en llegar ya estaban",
+      "texto": "La primera línea son los macrófagos y mastocitos residentes en el tejido. Los mastocitos liberan histamina; los macrófagos, IL-1, IL-6 y TNF.",
+      "fuente": { "pagina": 7 }
+    },
+    {
+      "titulo": "De qué está hecho el pus",
+      "texto": "Los neutrófilos liberan proteasas que licúan el tejido. Ese líquido viscoso y rico en proteínas, junto con los neutrófilos muertos, es el pus.",
+      "fuente": { "pagina": 6 }
+    },
+    {
+      "titulo": "La fiebre también es defensa",
+      "texto": "Es parte de la inmunidad innata. Citoquinas como la IL-1 y el TNF actúan en el hipotálamo: más producción de calor y menos pérdida por vasoconstricción.",
+      "fuente": { "pagina": 11 }
+    },
+    {
+      "titulo": "Casi todos los circulantes son T",
+      "dato": "80 %",
+      "texto": "El 80 % de los linfocitos circulantes son T. Maduran en el timo; los B, en la médula ósea. Ambos son los órganos linfoides primarios.",
+      "fuente": { "pagina": 16 }
+    },
+    {
+      "titulo": "Inflamación que no se apaga",
+      "texto": "Si el estímulo persiste o falla la resolución, la inflamación se hace crónica: infiltrado mononuclear, fibroblastos y angiogénesis durante semanas o meses.",
+      "fuente": { "pagina": 18 }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "comparacion",
+      "titulo": "Aguda o crónica: cambian las células",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["", "Aguda", "Crónica"],
+            "filas": [
+              ["Célula clave", "Neutrófilo", "Macrófago, linfocito, plasmática"],
+              ["Duración", "Días, autolimitada", "Semanas o meses"],
+              ["Qué añade", "Edema y exudado", "Fibroblastos y angiogénesis"],
+              ["Desenlace", "Resolución", "Daño y reparación a la vez"]
+            ]
+          }
+        },
+        {
+          "titulo": "Por qué separarlas",
+          "texto": "Participan células y mediadores distintos. La crónica mezcla grados de inflamación, reparación por fibrosis y agresión al mismo tiempo."
+        }
+      ],
+      "pie": "Si en una pregunta aparece infiltrado mononuclear, piensa en crónica. Si aparecen neutrófilos y pus, en aguda. #inflamacion",
+      "fuente": { "pagina": 18 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Los signos clásicos tienen explicación vascular",
+      "slides": [
+        {
+          "titulo": "Rubor y calor",
+          "texto": "Vasodilatación y aumento del flujo sanguíneo en la zona agredida."
+        },
+        {
+          "titulo": "Tumor",
+          "texto": "Aumento de la permeabilidad vascular: salen fluidos, que forman el edema, y células, neutrófilos y macrófagos."
+        },
+        {
+          "titulo": "Quién lo enciende",
+          "texto": "La histamina de los mastocitos dilata el vaso y lo hace permeable; con el líquido salen también complemento y PCR."
+        }
+      ],
+      "pie": "La inflamación aguda es defensiva y reparadora. Solo cuando persiste o se descontrola lleva a daño tisular, fallo orgánico o cronicidad. #inflamacion",
+      "fuente": { "pagina": 5 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Cómo sale un neutrófilo del vaso",
+      "slides": [
+        {
+          "items": [
+            "Rodamiento",
+            "Captura",
+            "Adhesión y activación",
+            "Extensión",
+            "Extravasación o diapedesis"
+          ]
+        },
+        {
+          "titulo": "Y luego, a comer",
+          "texto": "Extiende pseudópodos alrededor de la bacteria, forma una vacuola y los lisosomas se funden con ella para digerirla."
+        }
+      ],
+      "pie": "La quimiotaxis la dirigen las citoquinas de los macrófagos: IL-1, IL-6 y TNF atraen neutrófilos y monocitos. #quimiotaxis #fagocitosis",
+      "fuente": { "pagina": 9 }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "El macrófago hace de todo",
+      "slides": [
+        {
+          "items": [
+            "Fagocita tejido dañado, bacterias y neutrófilos muertos",
+            "Libera citoquinas que llaman a más células",
+            "Presenta antígenos a los linfocitos",
+            "Secreta factores de crecimiento que arrancan la cicatrización"
+          ]
+        },
+        {
+          "titulo": "Y los AINE",
+          "texto": "Las ciclooxigenasas COX-1 y COX-2 convierten el ácido araquidónico en PGE2. Los AINE inhiben ambas."
+        }
+      ],
+      "pie": "Los monocitos que salen del vaso se convierten en macrófagos en el tejido: es la misma célula en otro sitio. #macrofago",
+      "fuente": { "pagina": 8 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "La hipótesis del daño de Matzinger",
+      "slides": [
+        {
+          "titulo": "La señal",
+          "texto": "El agresor libera moléculas con patrón de daño o de patógeno, **DAMP** y **PAMP**. El LPS de los gramnegativos es una PAMP."
+        },
+        {
+          "titulo": "El sensor",
+          "texto": "Células epiteliales, dendríticas y macrófagos tienen receptores de reconocimiento de patrón: los tipo Toll en membrana y los NOD dentro de la célula."
+        },
+        {
+          "titulo": "La respuesta",
+          "texto": "Al detectar la señal secretan quimoquinas y citoquinas. Se activan la inmunidad innata, con fagocitosis y fiebre, y la adaptativa, con linfocitos B y T."
+        }
+      ],
+      "pie": "El descubrimiento de estos receptores mereció el Nobel de Medicina de 2011. #inmunidadinnata #toll",
+      "fuente": { "pagina": 12 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Innata o adaptativa",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["", "Innata", "Adaptativa"],
+            "filas": [
+              ["Papel", "Detecta y da la primera defensa", "Respuesta específica"],
+              ["Rapidez", "Primera en actuar", "Más lenta"],
+              ["Actores", "Macrófagos, neutrófilos, complemento", "Linfocitos B y T"]
+            ]
+          }
+        },
+        {
+          "titulo": "B y T",
+          "texto": "Los B producen anticuerpos: inmunidad humoral. Los T atacan células infectadas por virus u hongos y células tumorales."
+        }
+      ],
+      "pie": "La innata activa a la adaptativa: las células dendríticas y los macrófagos le presentan el antígeno a los linfocitos. #inmunidad",
+      "fuente": { "pagina": 14 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Tres tipos de granuloma",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["Tipo", "Ejemplos"],
+            "filas": [
+              ["Infeccioso", "Tuberculosis, lepra, micosis"],
+              ["Cuerpo extraño", "Suturas, material no absorbible"],
+              ["Inmunológico", "Sarcoidosis, Crohn"]
+            ]
+          }
+        },
+        {
+          "titulo": "Qué se ve al microscopio",
+          "items": [
+            "Células epitelioides, que son macrófagos activados",
+            "Células gigantes multinucleadas",
+            "Corona de linfocitos T",
+            "Fibrosis periférica en fases tardías"
+          ]
+        }
+      ],
+      "pie": "Un granuloma en una cicatriz quirúrgica antigua puede ser una reacción al hilo de sutura no absorbible. #granuloma",
+      "fuente": { "pagina": 19 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Cuando la inflamación crónica acaba en cáncer",
+      "slides": [
+        {
+          "titulo": "Mecanismos",
+          "items": [
+            "Radicales libres que mutan el ADN",
+            "Proliferación sostenida con errores de replicación",
+            "Factores de crecimiento que estimulan angiogénesis",
+            "Fibrosis que crea un microambiente favorable"
+          ]
+        },
+        {
+          "titulo": "Ejemplos clásicos",
+          "items": [
+            "Colitis ulcerosa crónica: cáncer colorrectal",
+            "Gastritis por H. pylori: adenocarcinoma y linfoma MALT",
+            "Cirrosis: carcinoma hepatocelular",
+            "Fístulas y cicatrices antiguas: carcinoma escamoso"
+          ]
+        }
+      ],
+      "pie": "La fibrosis, por su parte, la dirige el TGF-beta de los macrófagos: fibroblastos activados, colágeno y rigidez del órgano. #inflamacioncronica #cancer",
+      "fuente": { "pagina": 24 }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "caso",
+      "gancho": "Un bulto duro en una cicatriz de hace años.",
+      "escenas": [
+        "Mujer operada de una hernia con material no absorbible.",
+        "Nódulo indurado sobre la cicatriz, sin fiebre.",
+        "La biopsia muestra macrófagos epitelioides y células gigantes."
+      ],
+      "pregunta": "¿Qué es lo más probable?",
+      "opciones": ["Absceso agudo", "Granuloma por cuerpo extraño", "Granuloma infeccioso tuberculoso"],
+      "c": 1,
+      "explicacion": "Células epitelioides y gigantes con corona linfocitaria definen el granuloma. Si hay suturas o material no absorbible, el tipo es por cuerpo extraño. El absceso agudo tendría neutrófilos y pus.",
+      "fuente": { "pagina": 19 }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "El neutrófilo, ¿célula de la inflamación crónica?",
+      "escenas": [
+        "Te enseñan una biopsia con un infiltrado de linfocitos, macrófagos y células plasmáticas.",
+        "Hay fibroblastos y vasos de neoformación."
+      ],
+      "pregunta": "¿Qué tipo de inflamación es?",
+      "opciones": ["Aguda", "Crónica", "Ninguna, es tejido normal"],
+      "c": 1,
+      "explicacion": "El infiltrado mononuclear con proliferación de fibroblastos y angiogénesis es propio de la inflamación crónica. La aguda la protagonizan los neutrófilos y se resuelve en días.",
+      "fuente": { "pagina": 18 }
+    },
+    {
+      "tipo": "mito",
+      "gancho": "La fiebre es un fallo del cuerpo que hay que cortar ya.",
+      "escenas": [
+        "Paciente con una herida infectada y 38,5 °C.",
+        "Un compañero dice que la fiebre no sirve para nada."
+      ],
+      "pregunta": "¿Qué es la fiebre según la fisiopatología?",
+      "opciones": ["Un error del termostato sin función", "Un componente de la inmunidad innata", "Una respuesta de la inmunidad adaptativa"],
+      "c": 1,
+      "explicacion": "Los receptores Toll de monocitos y macrófagos liberan citoquinas que actúan en el hipotálamo y suben la temperatura. Es parte de la inmunidad innata, no un fallo.",
+      "fuente": { "pagina": 11 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Un fumador con los bronquios llenos de macrófagos.",
+      "escenas": [
+        "Varón de 62 años, fumador de toda la vida.",
+        "Disnea progresiva y flujo aéreo reducido.",
+        "El humo activa los macrófagos de la pared bronquial."
+      ],
+      "pregunta": "¿Qué explica la pérdida de elasticidad pulmonar?",
+      "opciones": ["Destrucción de la pared alveolar por inflamación crónica", "Edema agudo por histamina", "Granulomas por cuerpo extraño"],
+      "c": 0,
+      "explicacion": "En la EPOC los macrófagos activados por el humo liberan mediadores y atraen neutrófilos y linfocitos. La inflamación crónica degrada la pared alveolar y destruye el parénquima.",
+      "fuente": { "pagina": 21 }
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "id": "q18",
+  "emoji": "🚗",
+  "bio": "Cuánto pesa el trauma en el mundo, qué es un sistema de trauma y cómo leer el mecanismo para adivinar las lesiones.",
+  "historias": [
+    {
+      "titulo": "Qué es una lesión",
+      "texto": "Un suceso dañino producido por una forma concreta de energía física, o por barreras al flujo normal de esa energía.",
+      "fuente": { "pagina": 5 }
+    },
+    {
+      "titulo": "Donde menos recursos hay",
+      "dato": "90 %",
+      "texto": "El 90 % de las muertes por traumatismos se producen en países de renta baja y media, donde menos capacidad hay para tratar y rehabilitar.",
+      "fuente": { "pagina": 12 }
+    },
+    {
+      "titulo": "Vidas que se podrían salvar",
+      "dato": "2 millones",
+      "texto": "Se calcula que se salvarían 2 millones de vidas al año en países de renta baja y media con una política sistemática para prevenir y tratar los traumatismos.",
+      "fuente": { "pagina": 14 }
+    },
+    {
+      "titulo": "Alcohol y drogas al volante",
+      "dato": "> 40 %",
+      "texto": "Más del 40 % de las muertes de tráfico se relacionan con alcohol, drogas o psicofármacos. Y en cerca del 40 % hubo exceso de velocidad, distracción o ambas.",
+      "fuente": { "pagina": 16 }
+    },
+    {
+      "titulo": "El casco en moto",
+      "dato": "85 %",
+      "texto": "En las colisiones de moto, el traumatismo craneoencefálico grave causa el 85 % de las muertes. El casco reduce mucho el riesgo y la gravedad.",
+      "fuente": { "pagina": 33 }
+    },
+    {
+      "titulo": "Minas: víctimas civiles",
+      "dato": "80 %",
+      "texto": "El 80 % de las víctimas de minas antipersona son civiles, la mitad de ellas niños. Un 50 % muere en las primeras horas.",
+      "fuente": { "pagina": 42 }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "concepto",
+      "titulo": "Un sistema de trauma, de la calle a la rehabilitación",
+      "slides": [
+        {
+          "titulo": "Definición",
+          "texto": "Un esfuerzo organizado y coordinado en un área geográfica definida, integrado en el sistema de salud local, que ofrece el mejor rango de cuidados a todos los traumatizados."
+        },
+        {
+          "titulo": "Sus piezas",
+          "items": [
+            "Prevención",
+            "Atención prehospitalaria y transporte",
+            "Atención hospitalaria inicial y secundaria",
+            "Rehabilitación",
+            "Registro y análisis de datos"
+          ]
+        }
+      ],
+      "pie": "La idea clave: el traumatizado no depende de un solo hospital, sino de toda la cadena. #sistemadetrauma",
+      "fuente": { "pagina": 14 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Compresión o desaceleración",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["", "Compresión", "Desaceleración"],
+            "filas": [
+              ["Mecanismo", "Víscera aplastada entre estructuras", "Avulsión de estructuras fijas"],
+              ["Tórax", "Contusión miocárdica, neumotórax", "Rotura aórtica"],
+              ["Abdomen", "Estallido hepático, rotura intestinal", "Laceración hepática central, desgarro mesentérico"],
+              ["Otras", "Rotura diafragmática", "Hematomas intracraneales"]
+            ]
+          }
+        }
+      ],
+      "pie": "En el trauma cerrado, el mecanismo predice la lesión: si el coche frenó en seco, busca la aorta. #biomecanica #traumacerrado",
+      "fuente": { "pagina": 30 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Por dónde cae, qué se rompe",
+      "slides": [
+        {
+          "titulo": "Caídas y precipitación",
+          "items": [
+            "Sobre los pies: calcáneos, tobillos, tibia, columna y desaceleración",
+            "Sobre las manos: fractura de Colles bilateral",
+            "Sobre la cabeza: trauma craneofacial y columna cervical"
+          ]
+        },
+        {
+          "titulo": "De qué depende la gravedad",
+          "texto": "De la altura, la superficie donde aterriza y la parte del cuerpo que impacta primero."
+        }
+      ],
+      "pie": "La caída sobre los pies es el síndrome de Don Juan: si ves dos calcáneos rotos, mira la columna. #caidas #biomecanica",
+      "fuente": { "pagina": 34 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Arma blanca o arma de fuego",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["", "Arma blanca", "Arma de fuego"],
+            "filas": [
+              ["Energía", "Baja", "Alta en rifles y escopetas"],
+              ["Trayectoria", "Lineal, habitualmente única", "Puede desviarse en los tejidos"],
+              ["Depende de", "Tamaño del arma y región", "Calibre y tipo de arma"]
+            ]
+          }
+        },
+        {
+          "titulo": "Un matiz",
+          "texto": "Las heridas por arma blanca suelen ser múltiples y pueden acompañarse de traumatismos contusos."
+        }
+      ],
+      "pie": "En el arma de fuego, la energía se disipa por la resistencia de los tejidos: el daño no sigue una línea recta. #traumapenetrante",
+      "fuente": { "pagina": 37 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Las tres lesiones de una explosión",
+      "slides": [
+        {
+          "items": [
+            "Primarias: la onda de sobrepresión golpea las cavidades con aire",
+            "Secundarias: la metralla",
+            "Terciarias: el cuerpo desplazado por el viento de explosión o el derrumbe"
+          ]
+        },
+        {
+          "titulo": "Qué las agrava",
+          "texto": "La carga, la distancia al epicentro, el espacio cerrado y el derrumbe de edificios."
+        }
+      ],
+      "pie": "Las primarias se ceban con los órganos con aire porque es ahí donde la presión cambia bruscamente. #explosion #blast",
+      "fuente": { "pagina": 39 }
+    },
+    {
+      "tipo": "numero",
+      "titulo": "Explosión en un autobús: seis veces peor",
+      "slides": [
+        {
+          "titulo": "Lesiones graves",
+          "items": [
+            "Espacio abierto: 7,8 % de los heridos",
+            "Espacio cerrado: 49 % de los heridos"
+          ]
+        },
+        {
+          "texto": "En un espacio cerrado las ondas reflejadas se magnifican hasta 8-9 veces. Bajo el agua, la presión se propaga más rápido y dura más."
+        }
+      ],
+      "pie": "Autobuses, trenes, edificios: el sitio importa tanto como la bomba. #explosion",
+      "fuente": { "pagina": 40 }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "Patinete y bicicleta no lesionan igual",
+      "slides": [
+        {
+          "titulo": "Patinete eléctrico",
+          "texto": "Más del 30 % sufre traumatismo craneoencefálico o facial. Los graves suelen ser de noche y con alcohol en un 30 %."
+        },
+        {
+          "titulo": "Bicicleta",
+          "texto": "Más del 30 % tiene lesiones torácicas. Edad media más alta y una mortalidad del 1,5 %."
+        }
+      ],
+      "pie": "La respuesta que se propone: casco obligatorio, controles de alcoholemia y restricción de horarios. #patinete #bicicleta",
+      "fuente": { "pagina": 19 }
+    },
+    {
+      "tipo": "error",
+      "titulo": "Fiarse de que el cinturón lo salva todo",
+      "slides": [
+        {
+          "titulo": "Vuelta de campana",
+          "items": [
+            "Múltiples lesiones por desaceleración",
+            "Mortalidad del 70 % si sale despedido del vehículo",
+            "Cinturón y airbag reducen la lesión mortal"
+          ]
+        },
+        {
+          "titulo": "Impacto frontal",
+          "texto": "Los órganos chocan contra las estructuras externas del cuerpo: lesiones por compresión, por desaceleración y por el propio sistema de sujeción."
+        }
+      ],
+      "pie": "El cinturón cambia el patrón de lesión, no lo elimina. #trafico #cinematica",
+      "fuente": { "pagina": 32 }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "caso",
+      "gancho": "Copiloto de un choque frontal. Otro ocupante ha muerto.",
+      "escenas": [
+        "Coche muy deformado y un acompañante fallecido.",
+        "Habla con frases entrecortadas. Saturación 83 %, 32 respiraciones por minuto.",
+        "Tensión 80/40 y pulso a 120."
+      ],
+      "pregunta": "¿Qué lesión por desaceleración hay que buscar activamente?",
+      "opciones": ["Fractura de Colles", "Rotura aórtica", "Fractura de calcáneo"],
+      "c": 1,
+      "explicacion": "Un impacto frontal de alta energía, con un muerto en el mismo vehículo, obliga a pensar en lesiones por desaceleración como la rotura aórtica, además de las de compresión torácica que explican la hipoxia.",
+      "fuente": { "pagina": 43 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Cae de un tercer piso y aterriza de pie",
+      "escenas": [
+        "Varón joven que se precipita desde una ventana.",
+        "Dolor intenso en ambos talones."
+      ],
+      "pregunta": "¿Qué más hay que descartar?",
+      "opciones": ["Fractura de columna lumbar o dorsal", "Fractura de Colles", "Nada más"],
+      "c": 0,
+      "explicacion": "Caída sobre los pies, síndrome de Don Juan: fracturas de calcáneo, tobillo, tibia y peroné, y de columna lumbar o dorsal, además de lesiones por desaceleración.",
+      "fuente": { "pagina": 34 }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "Explosión en un vagón de tren sin heridas visibles",
+      "escenas": [
+        "Una víctima a pocos metros del artefacto. No tiene metralla.",
+        "Está disneico y no oye bien."
+      ],
+      "pregunta": "¿Qué tipo de lesión explica la clínica?",
+      "opciones": ["Primaria, por la onda de sobrepresión", "Secundaria, por metralla", "Terciaria, por desplazamiento"],
+      "c": 0,
+      "explicacion": "La onda de sobrepresión daña las cavidades con aire, como pulmón y oído. En un espacio cerrado las ondas reflejadas se magnifican y las lesiones son más graves.",
+      "fuente": { "pagina": 39 }
+    }
+  ]
+}

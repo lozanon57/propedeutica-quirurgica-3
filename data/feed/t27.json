@@ -1,0 +1,269 @@
+{
+  "id": "t27",
+  "emoji": "🩹",
+  "bio": "La variz es el síntoma; la enfermedad es la presión. Insuficiencia venosa, CEAP, trombosis venosa profunda y linfedema.",
+  "historias": [
+    {
+      "titulo": "El retorno va por dentro",
+      "dato": "90 %",
+      "texto": "El 90 % del retorno venoso de la pierna va por el sistema profundo, el que está dentro del músculo. Por eso la safena se puede cerrar sin comprometerlo.",
+      "fuente": { "pagina": 4 }
+    },
+    {
+      "titulo": "La diferencia aparece al andar",
+      "texto": "De pie y quietos, sano y enfermo tienen la misma presión en el tobillo. Al andar, en el sano baja; en la insuficiencia venosa apenas baja.",
+      "fuente": { "pagina": 5 }
+    },
+    {
+      "titulo": "La presión predice la úlcera",
+      "texto": "Ninguna úlcera por debajo de 30 mmHg de presión venosa ambulatoria; todas por encima de 90. Da igual que el fallo sea superficial o profundo.",
+      "fuente": { "pagina": 8 }
+    },
+    {
+      "titulo": "Lo malo es estar quieto de pie",
+      "texto": "Si trabajas de pie: medias de compresión puestas por la mañana, cambiar de postura a menudo y mover las pantorrillas. Al descansar, piernas por encima del corazón.",
+      "fuente": { "pagina": 12 }
+    },
+    {
+      "titulo": "En la trombosis mata el pulmón",
+      "texto": "Se anticoagula para que el trombo no crezca ni se suelte, no para disolverlo. La complicación que mata es la embolia pulmonar, no la pierna.",
+      "fuente": { "pagina": 16 }
+    },
+    {
+      "titulo": "Una cadena de pequeños corazones",
+      "texto": "El linfangión es el tramo de vaso linfático entre dos válvulas, con músculo liso propio. Se contrae solo varias veces por minuto y empuja la linfa al siguiente.",
+      "fuente": { "pagina": 18 }
+    },
+    {
+      "titulo": "El pellizco que no se puede dar",
+      "texto": "Signo de Stemmer: si no puedes pellizcar la piel del dorso del segundo dedo del pie, es linfedema.",
+      "fuente": { "pagina": 20 }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "concepto",
+      "titulo": "Por qué las varices van siempre a peor",
+      "slides": [
+        {
+          "titulo": "La válvula que cae",
+          "texto": "Cuando una válvula deja de cerrar, la sangre que empuja la bomba muscular vuelve a bajar: es el **reflujo**."
+        },
+        {
+          "titulo": "El efecto dominó",
+          "texto": "El segmento de abajo recibe más volumen, se dilata y sus válvulas tampoco cierran. Cada válvula que cae sobrecarga a la siguiente."
+        },
+        {
+          "titulo": "La definición",
+          "texto": "Insuficiencia venosa crónica: alteración funcional y morfológica del sistema venoso, mantenida en el tiempo, que dificulta el retorno. Su forma más frecuente, las varices."
+        }
+      ],
+      "pie": "Sin válvulas, la bomba muscular no sirve de nada: lo que exprime vuelve a caer. #varices #insuficienciavenosa",
+      "fuente": { "pagina": 6 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Úlcera venosa: dónde sale y qué se hace primero",
+      "slides": [
+        {
+          "titulo": "Dónde y por qué",
+          "texto": "Encima del maléolo interno, donde desembocan las perforantes del tobillo. Si sus válvulas fallan, la presión del sistema profundo llega a la piel."
+        },
+        {
+          "titulo": "Qué se hace primero",
+          "items": [
+            "ITB: descartar que haya isquemia",
+            "Compresión con vendaje multicapa",
+            "Si hay reflujo superficial, cerrar pronto la vena",
+            "Eco-Doppler: reflujo en las perforantes"
+          ]
+        }
+      ],
+      "pie": "La base de toda úlcera venosa es la compresión. Todo lo demás se suma encima. #ulceravenosa #compresion",
+      "fuente": { "pagina": 9 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "CEAP: la escala de todo el mundo",
+      "slides": [
+        {
+          "titulo": "La C, de C0 a C6",
+          "items": [
+            "C1 telangiectasias o venas reticulares; C2 varices",
+            "C3 edema",
+            "C4 cambios cutáneos",
+            "C5 úlcera cicatrizada; C6 úlcera activa"
+          ]
+        },
+        {
+          "titulo": "Y el resto de letras",
+          "texto": "E de etiología, A de anatomía (superficial, profunda o perforantes) y P de fisiopatología: reflujo, obstrucción o ambas."
+        }
+      ],
+      "pie": "Es la escala que se usa en todo el mundo para decir en qué punto está un paciente. El edema, C3, es el primer escalón con hipertensión venosa de verdad. #ceap",
+      "fuente": { "pagina": 10 }
+    },
+    {
+      "tipo": "error",
+      "titulo": "La vena enferma ya no se arranca",
+      "slides": [
+        {
+          "titulo": "El orden",
+          "items": [
+            "Medias de compresión",
+            "Andar, no estar quieto de pie",
+            "Cerrar la vena enferma desde dentro con calor",
+            "Safenectomía solo si no hay otra opción"
+          ]
+        },
+        {
+          "texto": "Hoy la vena enferma no se quita: se cierra con calor desde dentro, sin abrir la pierna."
+        }
+      ],
+      "pie": "Si a «tratamiento quirúrgico de las varices» contestas safenectomía, contestas con la guía de hace años. #varices #ablacion",
+      "fuente": { "pagina": 11 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Virchow: tres vértices, tres medidas",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["Vértice", "Ejemplos", "Qué lo ataca"],
+            "filas": [
+              ["Estasis", "Encamamiento, cirugía larga, viaje largo", "Movilizar y comprimir"],
+              ["Lesión endotelial", "Catéter, traumatismo", "Técnica cuidadosa"],
+              ["Hipercoagulabilidad", "Cáncer, anticonceptivos, gestación", "Heparina"]
+            ]
+          }
+        }
+      ],
+      "pie": "Toda la profilaxis que se hace en un hospital ataca uno de estos tres vértices. Si sabes a cuál pertenece cada factor, no hace falta memorizarlos. #virchow #tvp",
+      "fuente": { "pagina": 13 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "TVP: primero una probabilidad, luego la prueba",
+      "slides": [
+        {
+          "titulo": "La pierna hinchada no basta",
+          "texto": "Una celulitis, una rotura del gemelo o un quiste de Baker roto dan lo mismo. Antes de pedir nada se calcula la probabilidad con la escala de Wells."
+        },
+        {
+          "titulo": "El algoritmo",
+          "items": [
+            "Wells improbable: dímero D; si es negativo, descartada",
+            "Wells improbable con dímero D positivo: eco-Doppler",
+            "Wells probable: eco-Doppler de compresión directamente"
+          ]
+        },
+        {
+          "texto": "El dímero D es muy sensible y nada específico: sirve para descartar, no para diagnosticar."
+        }
+      ],
+      "pie": "En el eco-Doppler de compresión se aprieta con la sonda: la vena normal se colapsa y la que tiene trombo no. #tvp #wells",
+      "fuente": { "pagina": 14 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "¿Es venoso o es linfático?",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["", "Edema venoso", "Linfedema"],
+            "filas": [
+              ["Contenido", "Agua, pobre en proteínas", "Linfa rica en proteínas"],
+              ["Dorso del pie", "Lo respeta", "Lo afecta"],
+              ["Signo de Stemmer", "Negativo", "Positivo"],
+              ["Al elevar la pierna", "Mejora mucho", "Mejora poco o nada"]
+            ]
+          }
+        },
+        {
+          "titulo": "La fóvea",
+          "texto": "El linfedema sí deja fóvea al principio. Que no la deje significa que ya está fibrosado: llegas tarde."
+        }
+      ],
+      "pie": "«El linfedema no deja fóvea» solo es verdad en fases avanzadas. #linfedema #exploracion",
+      "fuente": { "pagina": 20 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Las dos complicaciones del linfedema",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["", "Linfangitis", "Stewart-Treves"],
+            "filas": [
+              ["Frecuencia", "Frecuente", "Rara y grave"],
+              ["Qué es", "Infección por estreptococo", "Linfangiosarcoma"],
+              ["Cómo se ve", "Fiebre, línea roja que sube", "Mancha violácea"],
+              ["Qué se hace", "Antibiótico oral", "Biopsia"]
+            ]
+          }
+        },
+        {
+          "texto": "Cada episodio de linfangitis destruye más linfáticos. Stewart-Treves aparece sobre un linfedema de muchos años; el clásico, el brazo tras una mastectomía."
+        }
+      ],
+      "pie": "Una mancha violácea en un brazo con linfedema antiguo no es un hematoma hasta que se demuestre. #linfedema #stewarttreves",
+      "fuente": { "pagina": 22 }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "mito",
+      "gancho": "TVP: reposo en cama hasta que esté anticoagulado, ¿no?",
+      "escenas": [
+        "Varón de 55 años con una trombosis venosa profunda en la pantorrilla, estable.",
+        "Un familiar pide que lo ingresen en cama con la pierna en alto por miedo a la embolia."
+      ],
+      "pregunta": "¿Qué es lo correcto?",
+      "opciones": ["Reposo absoluto y heparina en vena", "Anticoagulante oral, compresión y andar", "Trombólisis con catéter"],
+      "c": 1,
+      "explicacion": "Anticoagular, comprimir y mandarle andar, en casa si no hay complicaciones. El reposo no evita la embolia pulmonar y retrasa la mejoría del dolor.",
+      "fuente": { "pagina": 15 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Úlcera encima del tobillo que no cierra en meses.",
+      "escenas": [
+        "Mujer de 66 años con varices de años y piel oscurecida en la cara interna de la pierna.",
+        "Úlcera por encima del maléolo interno.",
+        "Los pulsos pedios se palpan bien."
+      ],
+      "pregunta": "¿Cuál es la base del tratamiento, tras descartar isquemia?",
+      "opciones": ["Reposo y antibiótico", "Compresión con vendaje multicapa", "Esperar a que cierre para tratar las varices"],
+      "c": 1,
+      "explicacion": "La base de toda úlcera venosa es la compresión, tras comprobar con el ITB que no hay isquemia. Si hay reflujo superficial, se cierra pronto la vena, sin esperar a que cicatrice.",
+      "fuente": { "pagina": 9 }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "Linfedema desde el nacimiento, como su madre.",
+      "escenas": [
+        "Recién nacido con las dos piernas hinchadas.",
+        "La madre y el abuelo tienen lo mismo: herencia autosómica dominante."
+      ],
+      "pregunta": "¿Qué epónimo se espera?",
+      "opciones": ["Stewart-Treves", "Milroy", "Virchow"],
+      "c": 1,
+      "explicacion": "Linfedema primario congénito, hereditario y autosómico dominante: enfermedad de Milroy. Stewart-Treves es el linfangiosarcoma sobre un linfedema antiguo.",
+      "fuente": { "pagina": 19 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Brazo hinchado años después de una mastectomía.",
+      "escenas": [
+        "Mujer de 60 años, operada de cáncer de mama con vaciamiento axilar.",
+        "Desde entonces tiene el brazo hinchado.",
+        "Consulta por fiebre, escalofríos y una línea roja que sube por el brazo."
+      ],
+      "pregunta": "¿Qué tiene y qué se hace?",
+      "opciones": ["Linfangitis: antibiótico oral antiestreptocócico", "Stewart-Treves: biopsia", "Trombosis venosa: anticoagular"],
+      "c": 0,
+      "explicacion": "Fiebre, escalofríos y línea roja que sube sobre un linfedema: linfangitis estreptocócica. Antibiótico oral frente a estreptococo. Cada episodio destruye más linfáticos.",
+      "fuente": { "pagina": 22 }
+    }
+  ]
+}

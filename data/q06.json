@@ -1,0 +1,376 @@
+{
+  "id": "q06",
+  "lite": true,
+  "n": 6,
+  "tema": "Tema 6",
+  "titulo": "Incisiones quirúrgicas",
+  "subtitulo": "Diseño de incisiones, hemostasia, desbridamiento, intenciones de cicatrización, colgajos y terapia de vacío",
+  "bloque": "heridas",
+  "bloquesTemario": [
+    "Heridas, cicatrización y técnica quirúrgica"
+  ],
+  "fuente": "3.- INCISIONES QUIRURGICAS 2026-2027.pdf",
+  "glosario": [],
+  "test": [
+    {
+      "q": "Al planificar una incisión cutánea electiva en la cara, ¿cómo deben orientarse las incisiones respecto a las líneas de mínima tensión (líneas de Langer) según los principios de diseño de incisiones?",
+      "o": [
+        "Perpendiculares a las líneas de Langer para reducir la retracción",
+        "Oblicuas a 45° de las líneas de Langer para repartir la tensión",
+        "Paralelas a las líneas de Langer",
+        "Siguiendo el trayecto de los vasos subcutáneos de la zona"
+      ],
+      "c": 2,
+      "e": [
+        "Es justo lo contrario de lo recomendado; una incisión perpendicular a las líneas de tensión se abre y deja una cicatriz más ancha.",
+        "No existe en la clase una regla de 45°; cualquier oblicuidad aumenta la tensión transversal sobre la cicatriz.",
+        "La clase indica que las incisiones deben orientarse paralelamente a estas líneas, que coinciden con las de expresión facial. Las incisiones se orientan paralelas a las líneas de Langer; mejor larga y bien orientada que corta y mal diseñada.",
+        "El trayecto vascular no es el criterio de orientación de la incisión cutánea; lo es la dirección de las líneas de mínima tensión."
+      ],
+      "p": 2
+    },
+    {
+      "q": "En el diseño de una escisión fusiforme para extirpar una lesión cutánea, ¿qué proporción entre longitud y anchura recomienda la clase para conseguir un cierre sin tensión ni deformidad de los extremos?",
+      "o": [
+        "Longitud de unas tres veces la anchura (relación 3:1)",
+        "Longitud igual a la anchura (relación 1:1)",
+        "Longitud de unas dos veces la anchura (relación 2:1)",
+        "Longitud de unas cinco veces la anchura (relación 5:1)"
+      ],
+      "c": 0,
+      "e": [
+        "La incisión ideal es fusiforme con relación 3:1 entre longitud y anchura, con extremos de 30° como mínimo. Escisión fusiforme: longitud = 3 veces la anchura, extremos de al menos 30° y margen mínimo de 2 mm.",
+        "Una elipse tan corta como ancha produce al cerrar conos de piel redundante en los extremos y un cierre a tensión.",
+        "Una relación 2:1 se queda corta respecto a la regla de la clase y tiende a dejar orejas de perro en los vértices.",
+        "Alargar a 5:1 sacrifica piel sana sin beneficio; la clase fija la proporción en el triple de la anchura."
+      ],
+      "p": 9
+    },
+    {
+      "q": "Mujer de 52 años con una lesión pigmentada de bordes irregulares en la espalda, de crecimiento reciente. Se decide biopsia escisional en el quirófano de cirugía menor. ¿Qué planteamiento se ajusta a lo explicado en clase?",
+      "o": [
+        "Escisión tangencial «en afeitado» y cierre por segunda intención",
+        "Escisión circular ceñida al borde visible, sin margen de piel sana",
+        "Escisión fusiforme con 1 mm de margen y orientación indiferente",
+        "Escisión fusiforme con un margen mínimo de 2 mm de piel sana"
+      ],
+      "c": 3,
+      "e": [
+        "El afeitado queda reservado para lesiones pediculadas que no ofrecen dudas; en una lesión pigmentada sospechosa impide valorar la profundidad.",
+        "Un corte ceñido al borde visible deja la lesión sin margen y obliga a reintervenir si la anatomía patológica es maligna.",
+        "1 mm es inferior al margen mínimo indicado y la orientación sí importa: debe seguir las líneas de mínima tensión.",
+        "Para lesiones sospechosas se precisa una escisión fusiforme con margen de 2 mm como mínimo. En una lesión sospechosa, biopsia escisional fusiforme con margen mínimo de 2 mm de piel sana."
+      ],
+      "p": 8
+    },
+    {
+      "q": "Durante la exploración de una herida en el antebrazo se observa una salida continua, no pulsátil, de sangre de color más oscuro. Según la clasificación del tipo de sangrado de la clase, ¿de qué sangrado se trata?",
+      "o": [
+        "Arterial",
+        "Venoso",
+        "Capilar",
+        "Mixto arteriovenoso"
+      ],
+      "c": 1,
+      "e": [
+        "El sangrado arterial es de sangre roja y sale de forma pulsátil, no continua ni oscura.",
+        "La salida continua de sangre más oscura define el sangrado venoso en la clasificación de la clase. Arterial: rojo y pulsátil; venoso: continuo y oscuro; capilar: en sábana.",
+        "El sangrado capilar no sale de un punto concreto, sino difuso, «en sábana», a lo largo de toda la superficie cruenta.",
+        "La clase no describe un tipo mixto; además, un componente arterial añadiría pulsatilidad y color rojo vivo."
+      ],
+      "p": 15
+    },
+    {
+      "q": "Un paciente con una úlcera con esfacelos recibe curas con pomada de colagenasa (Iruxol). Respecto a este tipo de desbridamiento, ¿qué afirmación recoge correctamente lo explicado en clase?",
+      "o": [
+        "Se basa en mantener la cura húmeda para que actúen las enzimas endógenas",
+        "Actúa también sobre el tejido de granulación sano y lo destruye",
+        "Respeta el tejido sano, pero puede macerar los bordes por la humedad",
+        "Está contraindicado combinarlo con un desbridamiento cortante parcial"
+      ],
+      "c": 2,
+      "e": [
+        "Corresponde al desbridamiento autolítico, que aprovecha los fagocitos y las enzimas propias del lecho bajo una cura húmeda.",
+        "La clase subraya justo lo contrario: las enzimas no dañan los tejidos sanos ni los de neoformación.",
+        "No daña el tejido sano o de neoformación, pero la humedad puede macerar los bordes de la herida. El desbridamiento enzimático (colagenasa) respeta el tejido sano, macera bordes y combina bien con el cortante.",
+        "La clase indica que puede usarse solo o como coadyuvante del desbridamiento cortante parcial, no que esté contraindicado."
+      ],
+      "p": 18
+    },
+    {
+      "q": "Varón de 24 años con sinus pilonidal sacrococcígeo recidivante. Se realiza exéresis radical y se deja la herida abierta para que cierre desde el fondo mediante tejido de granulación y epitelización desde los bordes. ¿Qué tipo de cicatrización es?",
+      "o": [
+        "Por segunda intención",
+        "Por primera intención",
+        "Por tercera intención",
+        "Cierre primario con colgajo romboidal"
+      ],
+      "c": 0,
+      "e": [
+        "La herida se deja abierta, granula y epiteliza desde los bordes, y la clase cita el quiste pilonidal como ejemplo. Herida que se deja abierta y cierra sola por granulación y epitelización: segunda intención (quiste pilonidal, abscesos).",
+        "La primera intención exige aproximar quirúrgicamente los bordes de inmediato con sutura, grapas, adhesivos, colgajo o injerto.",
+        "La tercera intención implica un cierre posterior por aproximación de bordes cuando hay granulación uniforme, cosa que aquí no se hace.",
+        "Un colgajo, como el de Limberg, supone cierre por primera intención y en este caso no se realiza."
+      ],
+      "p": 22
+    },
+    {
+      "q": "Varón de 38 años politraumatizado al que se practica laparotomía de control de daños. La pared se deja abierta varios días para controlar la contaminación y, cuando el lecho presenta tejido de granulación uniforme, se cierra aproximando los bordes. ¿Qué tipo de cicatrización es?",
+      "o": [
+        "Por primera intención",
+        "Por segunda intención",
+        "Por tercera intención",
+        "Epitelización desde los bordes"
+      ],
+      "c": 2,
+      "e": [
+        "La primera intención supone aproximar los bordes de forma inmediata, no tras varios días de herida abierta.",
+        "En la segunda intención la herida no se cierra nunca quirúrgicamente, sino que granula y epiteliza hasta el final.",
+        "Herida abierta para controlar la infección y cierre posterior por aproximación de bordes sobre granulación uniforme. Tercera intención = cierre diferido: abierta para controlar la infección y cierre al aparecer granulación uniforme.",
+        "La epitelización desde los bordes es el mecanismo final de la segunda intención, no un tipo de cicatrización en sí."
+      ],
+      "p": 22
+    },
+    {
+      "q": "Varón de 19 años acude a urgencias por una mordedura de perro en el antebrazo derecho producida hace 12 horas. Tiene la vacunación antitetánica completa. Tras lavado y desbridamiento, ¿cuál es la conducta más adecuada con la herida según la clase?",
+      "o": [
+        "Sutura primaria hermética sin antibiótico tras el lavado",
+        "Cierre por segunda intención con tratamiento antibiótico",
+        "Sutura primaria y gammaglobulina antitetánica inmediata",
+        "Cierre por segunda intención sin antibiótico"
+      ],
+      "c": 1,
+      "e": [
+        "La mordedura y el tiempo de evolución contraindican la sutura primaria, y la clase asocia antibiótico al manejo de las mordeduras.",
+        "La clase indica cierre por segunda intención en mordeduras humanas y de animales, con tratamiento antibiótico. Mordedura (y más de 12 h): no sutura primaria; cierre por segunda intención con antibiótico.",
+        "Suturar está contraindicado y, con vacunación completa, la inmunoglobulina solo se plantearía en heridas de alto riesgo.",
+        "Acierta en el tipo de cierre, pero omite el antibiótico que la clase asocia expresamente al manejo de las mordeduras."
+      ],
+      "p": 24
+    },
+    {
+      "q": "Mujer de 45 años, jardinera, con una herida punzante en la mano por un rastrillo manchado de tierra; no hay gran contaminación ni tejido desvitalizado. Recibió 3 dosis de vacuna antitetánica y la última hace 7 años. Según la tabla de la clase, ¿qué profilaxis le corresponde?",
+      "o": [
+        "Ninguna, porque tiene al menos 3 dosis",
+        "Inmunoglobulina antitetánica sin vacuna",
+        "Una dosis de Td e inmunoglobulina antitetánica",
+        "Una dosis de vacuna Td sin inmunoglobulina"
+      ],
+      "c": 3,
+      "e": [
+        "Con 3 o 4 dosis y herida tetanígena, la vacuna solo deja de ser necesaria si la última dosis tiene menos de 5 años.",
+        "La inmunoglobulina sola no está indicada; la tabla la reserva para heridas de alto riesgo en vacunados con 3 o más dosis.",
+        "La IGT añadida no procede porque no se trata de una herida de alto riesgo con gran contaminación o desvitalización extensa.",
+        "Herida tetanígena, 3 dosis y más de 5 años desde la última: 1 dosis de Td, sin IGT. Herida tetanígena con 3-4 dosis: Td si la última tiene más de 5 años; IGT solo si es de alto riesgo."
+      ],
+      "p": 31
+    },
+    {
+      "q": "Varón de 41 años con infección por VIH en tratamiento, que tiene la vacunación antitetánica completa (5 dosis, la última hace 4 años). Presenta una herida tetanígena por un clavo oxidado en el pie. ¿Qué indica la clase respecto a la inmunoglobulina antitetánica?",
+      "o": [
+        "No precisa IGT, porque la última dosis tiene menos de 5 años",
+        "Precisa IGT solo si han pasado más de 24 horas desde la herida",
+        "Precisa una dosis de IGT, sea cual sea su estado vacunal",
+        "Precisa IGT solo si su peso corporal supera los 90 kg"
+      ],
+      "c": 2,
+      "e": [
+        "El razonamiento vale para un inmunocompetente, pero la inmunodepresión anula el valor de la vacunación previa a estos efectos.",
+        "El plazo de 24 horas condiciona la dosis de IGT (500 UI en lugar de 250 UI), no la indicación.",
+        "En inmunodeprimidos y usuarios de drogas por vía parenteral se da IGT ante herida tetanígena, independientemente del estado vacunal. Inmunodeprimido (incluido VIH) o usuario de drogas parenterales con herida tetanígena: IGT siempre, sea cual sea la vacunación.",
+        "El peso mayor de 90 kg es otro criterio para subir la dosis a 500 UI, no para decidir si se administra."
+      ],
+      "p": 36
+    },
+    {
+      "q": "En pacientes no vacunados con una herida tetanígena leve, atendidos todos antes de 24 horas y sin quemaduras, fracturas ni infección, ¿en cuál de los siguientes casos la clase indica administrar 500 UI de inmunoglobulina antitetánica en lugar de 250 UI?",
+      "o": [
+        "Paciente de 70 kg atendido a las 10 horas",
+        "Paciente de 80 kg atendido a las 20 horas",
+        "Paciente de 85 kg atendido a las 6 horas",
+        "Paciente de 95 kg atendido a las 4 horas"
+      ],
+      "c": 3,
+      "e": [
+        "10 horas y 70 kg quedan por debajo de los límites de 24 horas y 90 kg; dosis de 250 UI.",
+        "20 horas no alcanza las 24 horas y 80 kg no supera los 90 kg; sigue siendo la dosis habitual.",
+        "85 kg se acerca al umbral, pero no lo supera, y la atención es precoz; 250 UI.",
+        "Pesar más de 90 kg es uno de los supuestos en que la clase indica 500 UI de IGT. IGT: 250 UI; 500 UI si han pasado más de 24 h, peso > 90 kg, alto riesgo, quemaduras, fracturas o infección."
+      ],
+      "p": 34
+    },
+    {
+      "q": "Al diseñar incisiones y suturas hay que anticipar las zonas en las que la cicatriz tiene más tendencia a abrirse. Según la clase, ¿qué localizaciones son especialmente propensas a cicatrices dehiscentes?",
+      "o": [
+        "Los párpados y la piel de los labios",
+        "El abdomen y la piel sobre las articulaciones",
+        "La cara palmar de los dedos de la mano",
+        "El dorso de la nariz y la piel de las mejillas"
+      ],
+      "c": 1,
+      "e": [
+        "Párpados y labios son zonas de piel laxa y bien vascularizada, sin especial tendencia a la dehiscencia.",
+        "La clase cita el abdomen y las zonas sobre articulaciones, como las rodillas, como propensas a dehiscencia. Zonas propensas a cicatrices dehiscentes: abdomen y piel sobre articulaciones (rodillas).",
+        "La cara palmar de los dedos es una zona de riesgo por tendones y nervios, no la que la clase señala por dehiscencia.",
+        "El dorso nasal y las mejillas siguen las líneas de expresión facial y no son zonas típicas de dehiscencia."
+      ],
+      "p": 14
+    },
+    {
+      "q": "Para cubrir un defecto cutáneo en el cuero cabelludo tras extirpar un tumor se moviliza un colgajo de Limberg. ¿Qué característica diferencia un colgajo de un injerto, según la definición de la clase?",
+      "o": [
+        "Conserva un pedículo vascular con su lecho original",
+        "Se obtiene de una zona donante a distancia",
+        "Depende de la neovascularización del lecho receptor",
+        "Está formado solo por epidermis y dermis superficial"
+      ],
+      "c": 0,
+      "e": [
+        "El colgajo conserva su pedículo vascular y mantiene la irrigación durante toda la transferencia. Colgajo: tejido movilizado que conserva su pedículo vascular; el injerto no lo conserva.",
+        "El colgajo suele cubrir un defecto cercano, como el de Limberg, y no necesita una zona donante a distancia.",
+        "Depender de la revascularización del lecho receptor es lo que caracteriza al injerto, que llega sin vasos propios.",
+        "Un colgajo puede incluir planos profundos; el grosor no es lo que lo diferencia del injerto."
+      ],
+      "p": 38
+    },
+    {
+      "q": "En la cicatrización por primera intención de una incisión quirúrgica limpia y suturada, ¿cuánto tiempo tarda en formarse, según la clase, la barrera protectora que aísla la herida de la contaminación por agentes externos?",
+      "o": [
+        "Unas 6 horas",
+        "Unas 12 horas",
+        "Unas 24 horas",
+        "Unas 48 horas"
+      ],
+      "c": 3,
+      "e": [
+        "6 horas es un plazo relacionado con el retraso del tratamiento de la herida, no con el sellado de la incisión.",
+        "12 horas se cita en la clase como límite para la sutura primaria de una herida, no como tiempo de sellado.",
+        "24 horas se queda corto respecto al dato concreto que da la clase para la barrera protectora.",
+        "La clase señala que tras 48 horas se produce una barrera que aísla la herida de los agentes externos. En la primera intención, a las 48 h la herida queda sellada frente a la contaminación externa."
+      ],
+      "p": 22
+    },
+    {
+      "q": "Mujer de 67 años con una herida de laparotomía infectada, abierta y con abundante exudado y edema. Se plantea terapia de presión negativa (VAC). ¿Qué afirmación sobre esta técnica recoge la clase?",
+      "o": [
+        "Está contraindicada si la herida está infectada",
+        "Reduce el edema y la carga bacteriana y promueve la granulación",
+        "Funciona sin cambios de apósito hasta el cierre completo",
+        "Hace innecesario el desbridamiento del tejido desvitalizado"
+      ],
+      "c": 1,
+      "e": [
+        "Al contrario, la clase la considera eficaz precisamente en heridas complejas o infectadas.",
+        "Acelera la cicatrización, reduce edema y carga bacteriana y promueve la granulación del tejido. La terapia VAC (presión negativa) reduce edema y carga bacteriana, estimula la granulación y exige cambios regulares.",
+        "La clase advierte que requiere gestión continua del dispositivo y cambios regulares de apósitos.",
+        "La presión negativa no elimina la necesidad de retirar el tejido desvitalizado cuando lo hay; son medidas complementarias."
+      ],
+      "p": 50
+    }
+  ],
+  "cortas": [
+    {
+      "q": "Ante cualquier herida hay que decidir si el paciente necesita vacuna antitetánica, inmunoglobulina o ambas. Según la clase, ¿qué tres aspectos fundamentales debe contemplar la profilaxis antitetánica? Responda en un máximo de veinte palabras.",
+      "r": "Características de la herida (riesgo tetanígeno), número de dosis de vacuna recibidas y tiempo desde la última dosis",
+      "k": [
+        [
+          "herid"
+        ],
+        [
+          "dosis"
+        ],
+        [
+          "ultim"
+        ]
+      ],
+      "e": "La clase resume la profilaxis antitetánica en tres preguntas que hay que hacerse ante toda herida. La primera es si la herida tiene o no riesgo tetanígeno: una herida limpia no precisa inmunoglobulina, mientras que las heridas punzantes, contaminadas con tierra o cuerpos extraños, con tejido desvitalizado, las mordeduras o las fracturas abiertas sí lo tienen. La segunda es cuántas dosis de vacuna ha recibido el paciente, porque la tabla separa a los no vacunados o con menos de tres dosis de los que tienen tres o cuatro y de los que tienen cinco o más. La tercera es el tiempo transcurrido desde la última dosis, que decide si hace falta un recuerdo con Td. Solo combinando los tres datos se puede leer la tabla de actuación. Se considera acertada la respuesta que recoja el riesgo tetanígeno de la herida, el número de dosis previas y el tiempo desde la última dosis.",
+      "max": 24,
+      "p": 30
+    },
+    {
+      "q": "El desbridamiento elimina el tejido desvitalizado, necrótico y los desechos acumulados en el lecho de la herida para favorecer la cicatrización. Enumere, en un máximo de veinte palabras, los tres tipos de desbridamiento que recoge la clase.",
+      "r": "Desbridamiento enzimático, autolítico y mecánico o quirúrgico, este último con bisturí, tijeras o curetas",
+      "k": [
+        [
+          "enzimatic"
+        ],
+        [
+          "autolitic"
+        ]
+      ],
+      "e": "El desbridamiento es el procedimiento que elimina el tejido desvitalizado, necrótico y los desechos del lecho de la herida para dar condiciones óptimas a la cicatrización. La clase distingue tres modalidades. El enzimático usa enzimas proteolíticas como la colagenasa del Iruxol, que degradan las proteínas desnaturalizadas sin dañar el tejido sano, aunque pueden macerar los bordes. El autolítico aprovecha el proceso natural de la propia herida: cualquier apósito que mantenga una cura húmeda permite que fagocitos y enzimas endógenas licuen y separen el tejido desvitalizado. El mecánico o quirúrgico elimina el tejido con instrumentos afilados, como bisturí, tijeras o curetas, y puede retirar esfacelos, necrosis o escaras incluso con infección subyacente. El error típico es citar solo el quirúrgico, olvidando que la cura húmeda también desbrida. Se considera acertada la respuesta que recoja el enzimático y el autolítico junto con el mecánico o quirúrgico.",
+      "max": 24,
+      "p": 17
+    },
+    {
+      "q": "No todas las heridas que llegan a urgencias pueden cerrarse de forma primaria. Según la clase, ¿qué situaciones contraindican la sutura primaria de una herida? Responda en un máximo de veinte palabras.",
+      "r": "Más de 12 horas de evolución, infección, cuerpos extraños, atrición con contaminación telúrica o contaminación importante, como mordeduras",
+      "k": [
+        [
+          "12"
+        ],
+        [
+          "extran"
+        ],
+        [
+          "contamin"
+        ]
+      ],
+      "e": "El éxito del tratamiento de una herida depende de una técnica meticulosa, del conocimiento de su bacteriología y de un seguimiento atento, y cerrar una herida que va a infectarse es uno de los errores más frecuentes. La clase enumera como contraindicaciones de la sutura primaria las heridas de más de 12 horas de evolución, las infectadas, las contaminadas por cuerpos extraños como virutas o tierra, las que presentan severa atrición con contaminación telúrica, como las de asta de toro o arma de fuego, y aquellas en las que se presume una contaminación importante, como las mordeduras o las producidas en un medio séptico. En estos casos se deja la herida abierta para un cierre por segunda intención o diferido. Se considera acertada la respuesta que recoja el límite de las 12 horas, la presencia de cuerpos extraños y la contaminación importante, con o sin infección establecida.",
+      "max": 24,
+      "p": 29
+    },
+    {
+      "q": "Ante una herida con focos hemorrágicos activos, además de evacuar cualquier hematoma, hay que controlar el sangrado de forma local. Según la clase, ¿con qué medios se controlan esos focos? Responda en un máximo de veinte palabras.",
+      "r": "Electrocoagulación, ligaduras o suturas, cauterización química con nitrato de plata y selladores de fibrina o hemostáticos absorbibles",
+      "k": [
+        [
+          "electrocoagulacion"
+        ],
+        [
+          "ligadura"
+        ],
+        [
+          "nitrato de plat"
+        ]
+      ],
+      "e": "La hemostasia empieza por reconocer el tipo de sangrado: arterial, con salida de sangre roja pulsátil; venoso, con salida continua de sangre más oscura; o capilar, en sábana. Las medidas iniciales son la presión directa, la elevación del miembro y la compresión arterial proximal, pero el control definitivo es local. La clase indica que primero se evacua cualquier hematoma y después se controlan los focos hemorrágicos activos mediante electrocoagulación, ligaduras o suturas, cauterización química con nitrato de plata y otros recursos, como los selladores de fibrina o los hemostáticos absorbibles. Un error frecuente es responder solo con la compresión, que es una medida temporal y no un método de control local del foco. Se considera acertada la respuesta que recoja la electrocoagulación, las ligaduras o suturas y la cauterización química con nitrato de plata; mencionar los selladores o hemostáticos absorbibles completa la respuesta.",
+      "max": 24,
+      "p": 16
+    }
+  ],
+  "largas": [
+    {
+      "q": "Varón de 50 años, agricultor, que acude a urgencias 14 horas después de cortarse la pierna con una azada. Presenta una herida anfractuosa de 8 cm, sucia de tierra, con tejido desvitalizado y salida continua de sangre oscura; recuerda haber recibido solo dos dosis de vacuna antitetánica. Exponga, en un máximo de 350 palabras, el tratamiento de la herida: valoración inicial, hemostasia, desbridamiento, elección del tipo de cierre con su justificación y profilaxis antitetánica, incluida la dosis de inmunoglobulina.",
+      "guia": "Escribe primero tu respuesta (máximo 350 palabras) y después compárala con la respuesta modelo y la rúbrica.",
+      "modelo": "La valoración inicial empieza por la anamnesis y la exploración, teniendo en cuenta la situación anatómica de la herida: hay que valorar afectación ósea (fractura abierta), articular, nerviosa o de tendones y vascular, aunque no haya sangrado arterial, y conocer la anatomía de la zona. Es una herida tetanígena, anfractuosa, con contaminación telúrica y más de 12 horas de evolución.\n\nLa salida continua de sangre oscura corresponde a un sangrado venoso. Se controla con presión directa y elevación del miembro y, si persisten focos activos, con hemostasia local: evacuación de cualquier hematoma, electrocoagulación, ligaduras o suturas, nitrato de plata o hemostáticos absorbibles.\n\nDespués se realiza el desbridamiento, que elimina el tejido desvitalizado, necrótico y los desechos del lecho para dar condiciones óptimas a la cicatrización. La clase distingue el enzimático, el autolítico y el mecánico; en una herida sucia con tejido desvitalizado es de elección el desbridamiento quirúrgico con bisturí, tijeras o curetas, junto con una limpieza exhaustiva.\n\nLa sutura primaria está contraindicada: han pasado más de 12 horas, hay cuerpos extraños, atrición y contaminación telúrica. La herida debe dejarse abierta para que cierre por segunda intención, desde el fondo con tejido de granulación y epitelización desde los bordes, proceso lento que solo progresa en ausencia de infección. La alternativa es la tercera intención o cierre diferido: se mantiene abierta para controlar la infección y, cuando presenta un tejido de granulación uniforme, se cierra aproximando los bordes.\n\nLa profilaxis antitetánica considera las características de la herida, las dosis recibidas y el tiempo desde la última. Con menos de tres dosis y una herida tetanígena se administra una dosis de vacuna Td, completando después la pauta, y una dosis de inmunoglobulina antitetánica (IGT) en un lugar diferente. Por tratarse de una herida con alto riesgo de contaminación, la dosis de IGT es de 500 UI en lugar de 250 UI; su protección es inmediata, pero dura como máximo 4 semanas.\n\nPor último, se explican al paciente las curas, la analgesia y los signos de alarma por los que debe volver a consultar.",
+      "rubrica": [
+        {
+          "c": "Valora la situación anatómica de la herida: afectación ósea, articular, nerviosa o tendinosa y vascular",
+          "p": 1.7
+        },
+        {
+          "c": "Identifica el sangrado venoso y lo controla con presión directa, elevación del miembro y hemostasia local",
+          "p": 1.7
+        },
+        {
+          "c": "Define el desbridamiento, cita sus tipos y elige el quirúrgico para esta herida sucia",
+          "p": 1.7
+        },
+        {
+          "c": "Contraindica la sutura primaria (más de 12 horas, contaminación telúrica) y propone cierre por segunda o tercera intención, describiendo ambos",
+          "p": 2.5
+        },
+        {
+          "c": "Aplica la tabla de profilaxis: herida tetanígena con menos de tres dosis, una dosis de Td completando la pauta e IGT en un lugar diferente",
+          "p": 1.7
+        },
+        {
+          "c": "Ajusta la IGT a 500 UI por alto riesgo de contaminación y recuerda que su protección dura como máximo 4 semanas",
+          "p": 0.7
+        }
+      ],
+      "p": 29
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "id": "q02",
+  "emoji": "🩹",
+  "bio": "Traumatismo cerrado o abierto: los tres grados de contusión, el derrame de Morel-Lavallée y cómo se clasifica una herida.",
+  "historias": [
+    {
+      "titulo": "Qué es un traumatismo",
+      "texto": "Un agente externo que actúa de forma brusca sobre una zona del cuerpo y supera la resistencia de sus tejidos. La energía puede ser física o química.",
+      "fuente": { "pagina": 3 }
+    },
+    {
+      "titulo": "Cerrado o abierto",
+      "texto": "El traumatismo mecánico cerrado, sin rotura de la piel, es la contusión. El abierto, con pérdida de continuidad de piel o mucosas, es la herida.",
+      "fuente": { "pagina": 10 }
+    },
+    {
+      "titulo": "Los golpes en caliente no duelen",
+      "texto": "Tras el golpe hay una fase de vasoconstricción o estupor vascular, con conmoción de las terminaciones nerviosas. Es pasajera: dura una o dos horas.",
+      "fuente": { "pagina": 16 }
+    },
+    {
+      "titulo": "Ante una hemorragia",
+      "dato": "Comprimir",
+      "texto": "La primera medida ante cualquier herida que sangra es siempre la compresión.",
+      "fuente": { "pagina": 26 }
+    },
+    {
+      "titulo": "El orificio pequeño engaña",
+      "texto": "En la herida punzante predomina la profundidad sobre la superficie. Fuera se ve un pequeño orificio; dentro puede haber un órgano lesionado.",
+      "fuente": { "pagina": 29 }
+    },
+    {
+      "titulo": "Herida limpia",
+      "dato": "3 %",
+      "texto": "Incisa, no traumática y sin acceso a los tractos digestivo, genitourinario o respiratorio. Ejemplos: hernia inguinal, tiroidectomía o mastectomía.",
+      "fuente": { "pagina": 41 }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "comparacion",
+      "titulo": "Los tres grados de contusión",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["Grado", "Qué se rompe", "Qué se ve"],
+            "filas": [
+              ["Primero", "Piel superficial y pequeños vasos", "Equimosis (cardenal)"],
+              ["Segundo", "Capas profundas y vasos mayores", "Hematoma"],
+              ["Tercero", "Aplastamiento de partes blandas", "Zona fría, dura; necrosis"]
+            ]
+          }
+        },
+        {
+          "titulo": "Lo común",
+          "texto": "El dolor aparece en los tres grados. En el tercero pueden afectarse grasa, músculo, nervios y hueso, y la piel se vuelve frágil."
+        }
+      ],
+      "pie": "La pregunta clásica es qué distingue cada grado: el calibre del vaso roto y la profundidad del daño. #contusiones",
+      "fuente": { "pagina": 11 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "El hematoma por dentro",
+      "slides": [
+        {
+          "titulo": "Cómo evoluciona",
+          "texto": "La sangre se coagula en la periferia y queda líquida en el centro, que se va espesando. Se palpa como una tumefacción fluctuante y bien delimitada."
+        },
+        {
+          "titulo": "Qué puede pasarle",
+          "items": [
+            "Formar una cáscara fibrosa que llegue a calcificarse",
+            "Infectarse por vía sanguínea o linfática y abscesificarse",
+            "Al reabsorberse, dar un tinte subictérico si es grande"
+          ]
+        }
+      ],
+      "pie": "La hemoglobina del hematoma se transforma en bilirrubina; en los antiguos se encuentran cristales. #hematoma",
+      "fuente": { "pagina": 13 }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "Morel-Lavallée: la piel se despega de la fascia",
+      "slides": [
+        {
+          "titulo": "Qué es",
+          "texto": "Un golpe o una fuerza de cizallamiento separa la piel de la fascia profunda y rompe vasos sanguíneos y linfáticos. Queda un espacio lleno de sangre, linfa y detritos."
+        },
+        {
+          "titulo": "Dónde",
+          "texto": "Donde piel y fascia se unen con menos firmeza: región trocantérea, glúteo y muslos."
+        },
+        {
+          "titulo": "Tratamiento",
+          "texto": "Leve: reposo, frío, analgésicos y vendaje compresivo. Si hay mucho líquido: aspiración o incisión y drenaje."
+        }
+      ],
+      "pie": "La clase lo incluye entre las contusiones de segundo grado como derrame seroso. #morellavallee",
+      "fuente": { "pagina": 14 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Cómo se trata cada contusión",
+      "slides": [
+        {
+          "items": [
+            "Primer grado: agua fría, hielo, clorhexidina",
+            "Segundo grado: compresión; si es grande, punción o drenaje",
+            "Edema con dolor e impotencia: antiinflamatorios o corticoides 2-3 días",
+            "Tercer grado: igual que una herida contusa"
+          ]
+        },
+        {
+          "titulo": "Siempre",
+          "texto": "Ante cualquier contusión, piensa en lesiones internas: fracturas o roturas de órganos. Y cuidado con la infección del hematoma."
+        }
+      ],
+      "pie": "Lo que se ve por fuera no mide lo que hay por dentro. #contusiones #urgencias",
+      "fuente": { "pagina": 18 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Arterial, venosa o capilar",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["Origen", "Cómo se reconoce"],
+            "filas": [
+              ["Arterial", "Rojo rutilante, en chorro con la sístole"],
+              ["Venosa", "Más oscura, sale babeando"],
+              ["Capilar", "En sábana, desde una superficie difusa"]
+            ]
+          }
+        },
+        {
+          "titulo": "Los tres síntomas de toda herida",
+          "texto": "**Dolor**, **hemorragia** y **separación de los bordes**."
+        }
+      ],
+      "pie": "Saber de dónde sangra orienta la urgencia; la primera medida es la misma para todas: comprimir. #hemorragia",
+      "fuente": { "pagina": 24 }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "Por qué unas heridas se abren más que otras",
+      "slides": [
+        {
+          "texto": "Las fibras elásticas de la piel siguen una dirección constante en cada región: las **líneas de Langer**."
+        },
+        {
+          "items": [
+            "Herida paralela a las líneas: bordes poco separados",
+            "Herida perpendicular: bordes muy separados"
+          ]
+        }
+      ],
+      "pie": "La piel se retrae más que los tejidos profundos, y cuánto lo hace depende de cómo cortes respecto a Langer. #heridas",
+      "fuente": { "pagina": 27 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Punzante, incisa o contusa",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["Tipo", "Bordes", "Sangrado"],
+            "filas": [
+              ["Punzante", "Bien definidos, orificio pequeño", "Poco"],
+              ["Incisa", "Limpios, regulares, rectos", "Mucho"],
+              ["Contusa", "Irregulares, magullados", "Poco, pero con necrosis"]
+            ]
+          }
+        },
+        {
+          "titulo": "El riesgo de la contusa",
+          "texto": "Puede llevar cuerpos extraños, una vía importante de infección. Si combina rasgos de ambas, es una herida inciso-contusa."
+        }
+      ],
+      "pie": "La incisa se abre en forma de huso; la contusa sangra poco pero se mortifica. #heridas",
+      "fuente": { "pagina": 29 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Según el tejido afectado",
+      "slides": [
+        {
+          "items": [
+            "Abrasión: solo epidermis (escoriación)",
+            "Laceración: pérdida de integridad cutánea, a veces subcutánea y muscular",
+            "Avulsión: desgarro tisular (scalp)",
+            "Atrición: pérdida extensa de tejidos (crush)"
+          ]
+        }
+      ],
+      "pie": "Cuatro términos que se confunden: de menos a más tejido perdido. #heridas",
+      "fuente": { "pagina": 38 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Limpia, limpia-contaminada, contaminada y sucia",
+      "slides": [
+        {
+          "titulo": "Limpia-contaminada",
+          "texto": "Se abre el tubo digestivo, el tracto respiratorio o el urinario, con su flora. Contaminación endógena; infección del 5-15 %. Ejemplos: nefrectomía, neumectomía. Lleva **profilaxis antibiótica**."
+        },
+        {
+          "titulo": "Contaminada",
+          "texto": "Perforación reciente, hasta 12 h, o herida traumática con vertido digestivo. Ejemplos: úlcera gástrica perforada, cirugía ósea en fractura abierta. Lleva **tratamiento antibiótico**."
+        },
+        {
+          "titulo": "Sucia",
+          "texto": "Traumática con cuerpos extraños, o perforación de más de 12 h con abscesos o peritonitis. Ejemplos: intestino infartado, apéndice abscesificado."
+        }
+      ],
+      "pie": "El corte entre contaminada y sucia lo marcan las 12 horas desde la perforación. #infeccionquirurgica",
+      "fuente": { "pagina": 43 }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "caso",
+      "gancho": "Un golpe en la cadera y, días después, una bolsa de líquido.",
+      "escenas": [
+        "Ciclista de 35 años. Cae y se arrastra sobre la cadera.",
+        "La piel está intacta. Días después, una colección blanda y fluctuante sobre el trocánter.",
+        "La piel se ha despegado de la fascia profunda."
+      ],
+      "pregunta": "¿Qué lesión es?",
+      "opciones": ["Contusión de primer grado", "Derrame seroso de Morel-Lavallée", "Herida contusa", "Absceso cutáneo primario"],
+      "c": 1,
+      "explicacion": "Cizallamiento que separa piel y fascia profunda y rompe vasos sanguíneos y linfáticos. Típico en la región trocantérea. Si la colección es grande, se aspira o se drena.",
+      "fuente": { "pagina": 14 }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "La piel está intacta. ¿Entonces es leve?",
+      "escenas": [
+        "Atrapamiento de la pierna bajo un peso.",
+        "La piel no tiene heridas, pero la zona está fría, dura e inflamada."
+      ],
+      "pregunta": "¿Qué grado de contusión es y qué puede pasar?",
+      "opciones": ["Primer grado; se resuelve sola", "Segundo grado; basta compresión", "Tercer grado; los tejidos pueden necrosarse"],
+      "c": 2,
+      "explicacion": "En el tercer grado los vasos dejan de irrigar la zona. Se forma una escara que, al eliminarse, deja los tejidos profundos expuestos a gérmenes: un estado intermedio entre contusión y herida contusa.",
+      "fuente": { "pagina": 15 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Un pinchazo en el abdomen que apenas sangra.",
+      "escenas": [
+        "Varón con una herida por un estilete en el hipocondrio.",
+        "Fuera, un orificio de pocos milímetros, bordes nítidos y casi sin sangre."
+      ],
+      "pregunta": "¿Qué es lo importante en este tipo de herida?",
+      "opciones": ["Que el tamaño externo refleja el daño", "Que puede haber lesión de órganos internos", "Que siempre es muy sangrante"],
+      "c": 1,
+      "explicacion": "En la herida punzante predomina la profundidad sobre la superficie: un pequeño orificio puede esconder la lesión de un órgano interno. Bordes bien definidos y poco sangrado.",
+      "fuente": { "pagina": 29 }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "Úlcera perforada hace 18 horas, con peritonitis.",
+      "escenas": [
+        "Paciente con úlcera gástrica perforada.",
+        "Han pasado 18 horas. En la laparotomía hay peritonitis."
+      ],
+      "pregunta": "¿Cómo se clasifica la herida?",
+      "opciones": ["Limpia-contaminada", "Contaminada", "Sucia"],
+      "c": 2,
+      "explicacion": "Hasta 12 horas, la perforación se considera contaminada. Pasadas 12 horas, con abscesos o peritonitis, es sucia: en un porcentaje muy elevado se va a infectar.",
+      "fuente": { "pagina": 44 }
+    }
+  ]
+}

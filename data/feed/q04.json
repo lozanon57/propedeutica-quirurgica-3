@@ -1,0 +1,249 @@
+{
+  "id": "q04",
+  "emoji": "🧵",
+  "bio": "Hemostasia, inflamación, proliferación y remodelación: qué célula manda en cada fase, cuánta fuerza recupera la cicatriz y las tres intenciones.",
+  "historias": [
+    {
+      "titulo": "Reparar no es regenerar",
+      "texto": "Regenerar es recuperar la arquitectura previa sin cicatriz. Solo ocurre en el embrión, en hígado y hueso, y en organismos inferiores.",
+      "fuente": { "pagina": 4 }
+    },
+    {
+      "titulo": "La prioridad del cuerpo",
+      "texto": "Velocidad antes que exactitud. El objetivo es reintegrar el tejido a su normalidad funcional, aunque sea con tejido conectivo.",
+      "fuente": { "pagina": 5 }
+    },
+    {
+      "titulo": "Los macrófagos toman el relevo",
+      "dato": "48-96 h",
+      "texto": "Los monocitos se activan en macrófagos. Los neutrófilos entran en apoptosis y los macrófagos los fagocitan y mantienen la acción antipatógena.",
+      "fuente": { "pagina": 10 }
+    },
+    {
+      "titulo": "Colágeno III, luego I",
+      "texto": "Los fibroblastos producen primero colágeno tipo III. En la maduración se degrada y se sustituye por tipo I, que da más resistencia.",
+      "fuente": { "pagina": 14 }
+    },
+    {
+      "titulo": "Nunca vuelve al 100 %",
+      "dato": "80 %",
+      "texto": "Es la resistencia que recupera la cicatriz al año. La determinan la calidad y la cantidad del colágeno.",
+      "fuente": { "pagina": 19 }
+    },
+    {
+      "titulo": "Abierta unos días y luego cerrada",
+      "texto": "Eso es la tercera intención: una herida de segunda intención que el cirujano cierra más tarde.",
+      "fuente": { "pagina": 26 }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "comparacion",
+      "titulo": "Las cuatro fases y cuándo ocurren",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["Fase", "Cuándo", "Qué pasa"],
+            "filas": [
+              ["Hemostasia", "Días 1-3", "Tapón plaquetario, andamio de fibrina"],
+              ["Inflamación", "Días 2-5", "Vasodilatación, limpieza de detritus"],
+              ["Proliferación", "Días 5-20", "Angiogénesis, colágeno, epitelio"],
+              ["Remodelación", "Día 21 a años", "Colágeno III pasa a I; madura"]
+            ]
+          }
+        },
+        {
+          "titulo": "Fíjate",
+          "texto": "Las fases se solapan: la inflamación empieza antes de que acabe la hemostasia."
+        }
+      ],
+      "pie": "Las cifras de días son las que más se preguntan. Apréndelas como bloque. #cicatrizacion",
+      "fuente": { "pagina": 12 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Hemostasia: el coágulo también da órdenes",
+      "slides": [
+        {
+          "titulo": "Lo estructural",
+          "texto": "Agregación plaquetaria y coagulación forman el tapón. La fibrina deja el andamio de la matriz extracelular inicial."
+        },
+        {
+          "titulo": "Lo químico",
+          "texto": "Las plaquetas liberan complemento, IL-1, TNFα, TGFβ y PF4. Los factores de crecimiento clave son **PDGF** y **TGFβ**."
+        },
+        {
+          "titulo": "La consecuencia",
+          "texto": "Se activan los neutrófilos: fagocitan detritus y bacterias, secretan proteasas y estimulan la angiogénesis."
+        }
+      ],
+      "pie": "El coágulo no es solo un tapón: es la primera señal que pone en marcha todo lo demás. #hemostasia",
+      "fuente": { "pagina": 8 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "El orden de llegada de las células",
+      "slides": [
+        {
+          "items": [
+            "Neutrófilos",
+            "Monocitos",
+            "Macrófagos",
+            "Fibroblastos"
+          ]
+        },
+        {
+          "titulo": "Por qué ese orden",
+          "texto": "Los factores quimiotácticos atraen primero a los que limpian. Cuando el campo está limpio, llegan los que construyen."
+        }
+      ],
+      "pie": "Neutrófilos > monocitos > macrófagos > fibroblastos: así lo resume la fase inflamatoria. #inflamacion",
+      "fuente": { "pagina": 9 }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "TNFα, metaloproteinasas, histamina y serotonina",
+      "slides": [
+        {
+          "items": [
+            "TNFα activa las metaloproteinasas de la matriz (MMP)",
+            "Las MMP eliminan desechos y abren paso a las células en la matriz",
+            "Histamina y serotonina, de plaquetas y mastocitos, aumentan la permeabilidad"
+          ]
+        }
+      ],
+      "pie": "Tres mediadores que explican el edema y la migración celular de la fase inflamatoria. #mediadores",
+      "fuente": { "pagina": 11 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Los cuatro procesos de la fase proliferativa",
+      "slides": [
+        {
+          "items": [
+            "Angiogénesis: células endoteliales guiadas por mediadores del macrófago",
+            "Fibroplasia: fibroblastos que migran y fabrican colágeno III",
+            "Contracción: movimiento centrípeto de los bordes por miofibroblastos",
+            "Reepitelización: queratinocitos que se desanclan, movilizan y migran"
+          ]
+        }
+      ],
+      "pie": "La contracción la hacen los miofibroblastos, que derivan de los fibroblastos. #fibroplasia #miofibroblastos",
+      "fuente": { "pagina": 16 }
+    },
+    {
+      "tipo": "numero",
+      "titulo": "Cuánta fuerza tiene una cicatriz",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["Tiempo", "Resistencia"],
+            "filas": [
+              ["1.ª semana", "3 %"],
+              ["3.ª semana", "30 %"],
+              ["3 meses", "50 %"],
+              ["1 año", "80 %"]
+            ]
+          }
+        },
+        {
+          "texto": "Nunca recupera el 100 %. En la remodelación el colágeno tipo I llega a ser el 80-90 %."
+        }
+      ],
+      "pie": "Por eso una herida de una semana se abre con poca tensión, aunque por fuera parezca curada. #resistenciatensil",
+      "fuente": { "pagina": 19 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Factores que frenan la cicatrización",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["Generales", "Locales"],
+            "filas": [
+              ["Nutrición", "Isquemia y estasis venosa"],
+              ["Diabetes", "Presión"],
+              ["Tabaco", "Infección"],
+              ["Medicamentos", "Radioterapia y neoplasias"],
+              ["Cardiopatía, neumopatía, coagulopatía", "Cuerpos extraños"]
+            ]
+          }
+        }
+      ],
+      "pie": "Una herida que no cierra casi siempre tiene un porqué en esta tabla. #cicatrizacion",
+      "fuente": { "pagina": 22 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Primera, segunda o tercera intención",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["Intención", "Cuándo", "Qué predomina"],
+            "filas": [
+              ["Primera", "Limpia, bordes aproximables", "Fibroplasia, poco epitelio"],
+              ["Segunda", "Riesgo de infección o pérdida de tejido", "Granulación y contracción"],
+              ["Tercera", "Se deja abierta y se cierra días después", "Cierre diferido"]
+            ]
+          }
+        }
+      ],
+      "pie": "La segunda intención se rellena de tejido de granulación; ahí la angiogénesis, la fibroplasia y la contracción son fundamentales. #intenciones",
+      "fuente": { "pagina": 25 }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "trampa",
+      "gancho": "Día 3 tras la cirugía. ¿Qué célula manda?",
+      "escenas": [
+        "Herida quirúrgica limpia, tercer día.",
+        "La biopsia muestra muchas células fagocitando detritus y bacterias."
+      ],
+      "pregunta": "¿Cuál es la célula predominante en la fase de hemostasia e inicio de la inflamación?",
+      "opciones": ["Fibroblasto", "Neutrófilo", "Miofibroblasto", "Queratinocito"],
+      "c": 1,
+      "explicacion": "Los neutrófilos predominan al principio: fagocitan, secretan proteasas y eliminan bacterias. Entre las 48 y 96 horas los macrófagos los sustituyen.",
+      "fuente": { "pagina": 10 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "A los 9 días se abre la laparotomía al toser.",
+      "escenas": [
+        "Paciente intervenido hace nueve días. Herida de buen aspecto.",
+        "Le dan un ataque de tos y la herida cede."
+      ],
+      "pregunta": "¿Qué explica que una herida de una semana ceda?",
+      "opciones": ["Ya tiene el 80 % de su resistencia", "Tiene solo en torno al 3 % de resistencia", "El colágeno tipo I ya domina"],
+      "c": 1,
+      "explicacion": "La primera semana la herida tiene un 3 % de su resistencia; un 30 % a la tercera semana, 50 % a los tres meses y 80 % al año. El colágeno inicial es tipo III, menos resistente.",
+      "fuente": { "pagina": 19 }
+    },
+    {
+      "tipo": "mito",
+      "gancho": "Una buena cicatriz acaba siendo igual de fuerte que la piel sana.",
+      "escenas": [
+        "Ha pasado un año y la cicatriz apenas se ve.",
+        "El paciente pregunta si ya está como antes."
+      ],
+      "pregunta": "¿Qué le dices?",
+      "opciones": ["Sí, al año recupera el 100 %", "No, nunca recupera el 100 %", "Depende solo del tipo de sutura"],
+      "c": 1,
+      "explicacion": "Al año la cicatriz alcanza en torno al 80 % de la resistencia original, y nunca el 100 %. La resistencia depende de la calidad y cantidad de colágeno.",
+      "fuente": { "pagina": 19 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Pierde un trozo de piel y queda un lecho rojo y granuloso.",
+      "escenas": [
+        "Herida con pérdida de tejido que no se puede aproximar.",
+        "Se deja abierta. Semanas después se rellena de tejido rojo granuloso y se va estrechando."
+      ],
+      "pregunta": "¿Por qué intención está cicatrizando?",
+      "opciones": ["Primera intención", "Segunda intención", "Tercera intención"],
+      "c": 1,
+      "explicacion": "La segunda intención se reserva para heridas con alto riesgo de infección o gran pérdida de tejido. Queda abierta y la rellena tejido de granulación, con contracción y reepitelización.",
+      "fuente": { "pagina": 25 }
+    }
+  ]
+}

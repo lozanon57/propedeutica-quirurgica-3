@@ -1,0 +1,386 @@
+{
+  "id": "q04",
+  "lite": true,
+  "n": 4,
+  "tema": "Tema 4",
+  "titulo": "Cicatrización",
+  "subtitulo": "Fases de la cicatrización, mediadores, resistencia tensil, factores y tipos de intención",
+  "bloque": "heridas",
+  "bloquesTemario": [
+    "Heridas, cicatrización y técnica quirúrgica"
+  ],
+  "fuente": "Tema 3. Cicatrización.pdf",
+  "glosario": [],
+  "test": [
+    {
+      "q": "La clase diferencia la cicatrización, que restaura la integridad mediante tejido conectivo, de la regeneración, que restablece perfectamente la arquitectura previa sin cicatriz. ¿En qué situaciones se consigue la regeneración según la clase?",
+      "o": [
+        "En la piel del adulto cuando la herida se sutura por primera intención",
+        "En cualquier tejido del adulto siempre que la herida sea limpia, pequeña y bien suturada",
+        "En el músculo esquelético y el miocardio tras una lesión aguda",
+        "En el desarrollo embrionario, en el hígado y el hueso, y en organismos inferiores"
+      ],
+      "c": 3,
+      "e": [
+        "La sutura por primera intención acelera la reparación, pero deja una cicatriz; no regenera la arquitectura previa.",
+        "El tamaño o la limpieza de la herida no permiten regenerar; la piel adulta siempre repara con cicatriz.",
+        "La clase no incluye el músculo ni el miocardio entre los tejidos que regeneran.",
+        "La regeneración solo se consigue en el desarrollo embrionario, en el hígado y el hueso, y en organismos inferiores. Regeneración (sin cicatriz) solo en embrión, hígado y hueso, y organismos inferiores; en el resto se repara con tejido conectivo."
+      ],
+      "p": 4
+    },
+    {
+      "q": "La cicatrización se divide en cuatro fases solapadas: hemostasia, inflamación, proliferación y remodelación. ¿Qué intervalo temporal asigna la clase a la fase proliferativa y qué procesos la definen?",
+      "o": [
+        "Días 1-3; tapón plaquetario y andamio de fibrina",
+        "Días 2-5; vasodilatación, aumento de permeabilidad y quimiotaxis",
+        "Días 5-20; angiogénesis, fibroplasia, contracción y reepitelización",
+        "Días 5-20; agregación plaquetaria, coagulación y andamio de fibrina"
+      ],
+      "c": 2,
+      "e": [
+        "Corresponde a la fase de hemostasia, con tapón hemostático y andamio de fibrina.",
+        "Corresponde a la fase de inflamación, con vasodilatación, aumento de permeabilidad y activación celular.",
+        "La fase proliferativa abarca los días 5-20 e incluye angiogénesis, fibroplasia, contracción y reepitelización, con producción de colágeno III y luego I. Hemostasia 1-3 días, inflamación 2-5, proliferación 5-20 (angiogénesis, fibroplasia, contracción, reepitelización) y remodelación de 21 días a años.",
+        "El intervalo es el de la proliferación, pero la agregación plaquetaria y la coagulación son de la hemostasia."
+      ],
+      "p": 12
+    },
+    {
+      "q": "Tras una apendicectomía no complicada, la incisión se cierra con sutura y bordes bien aproximados. ¿Qué caracteriza a este tipo de cicatrización según la clase?",
+      "o": [
+        "Es una cicatrización por primera intención, con fibroplasia y modesta reepitelización",
+        "Es una cicatrización por segunda intención, con relleno por tejido de granulación",
+        "Es una cicatrización por tercera intención, con cierre diferido a los pocos días",
+        "Es una cicatrización por segunda intención, dominada por la contracción"
+      ],
+      "c": 0,
+      "e": [
+        "En las heridas limpias no contaminadas con bordes aproximados mediante sutura, lo más importante es la fibroplasia y una modesta regeneración epitelial. Primera intención: herida limpia con bordes aproximados por sutura; predomina la fibroplasia con modesta reepitelización.",
+        "La herida no se deja abierta ni se rellena de granulación; eso es la segunda intención.",
+        "No hay cierre diferido; la herida se ha suturado en el mismo acto quirúrgico.",
+        "La contracción es importante en la segunda intención, pero aquí los bordes ya están aproximados."
+      ],
+      "p": 24
+    },
+    {
+      "q": "En la fase de remodelación de la cicatriz, que se extiende desde los 21 días hasta años, cambia la composición del colágeno. ¿Qué ocurre según la clase?",
+      "o": [
+        "El colágeno tipo I se degrada y se sustituye por colágeno tipo III, más resistente",
+        "El colágeno tipo III pasa a ser el 80-90 % del total de la cicatriz",
+        "Aumenta la angiogénesis y con ella la resistencia de la cicatriz",
+        "El colágeno III se degrada por colagenasas y lo sustituye el tipo I (80-90 %)"
+      ],
+      "c": 3,
+      "e": [
+        "Invierte el proceso: es el tipo III el que se degrada y el tipo I el que lo sustituye.",
+        "El colágeno que alcanza el 80-90 % en la cicatriz madura es el tipo I.",
+        "En la remodelación disminuye la angiogénesis; la resistencia depende del colágeno.",
+        "Las colagenasas degradan el colágeno tipo III, que se sustituye por tipo I (80-90 %) y aumenta la resistencia de la cicatriz. Remodelación: colágeno III degradado por colagenasas y sustituido por colágeno I (80-90 %), que aumenta la resistencia."
+      ],
+      "p": 17
+    },
+    {
+      "q": "Un varón de 42 años, operado de una laparotomía hace tres semanas con buena evolución, pregunta si puede volver a levantar cargas pesadas en su trabajo. Según la curva de resistencia de las heridas de la clase, ¿qué porcentaje aproximado de su resistencia original tiene ahora la cicatriz?",
+      "o": [
+        "En torno al 3 %",
+        "En torno al 30 %",
+        "En torno al 50 %",
+        "En torno al 80 %"
+      ],
+      "c": 1,
+      "e": [
+        "El 3 % es la resistencia aproximada al final de la primera semana.",
+        "Hacia la tercera semana la herida tiene en torno al 30 % de la resistencia original, por lo que aún no conviene someterla a grandes esfuerzos. Resistencia de la herida: 3 % la 1.ª semana, 30 % la 3.ª, 50 % a los 3 meses y 80 % al año; nunca el 100 %.",
+        "El 50 % se alcanza hacia los tres meses.",
+        "El 80 % se alcanza aproximadamente al año."
+      ],
+      "p": 19
+    },
+    {
+      "q": "Una mujer de 29 años es intervenida de un absceso glúteo extenso; tras el drenaje y el desbridamiento, la cavidad se deja abierta con curas diarias. Semanas después está rellena de tejido rojo granular. ¿Qué tipo de cicatrización es y qué procesos predominan?",
+      "o": [
+        "Primera intención; predominan la fibroplasia y una modesta reepitelización",
+        "Tercera intención; predomina el cierre quirúrgico diferido",
+        "Segunda intención; angiogénesis, fibroplasia, reepitelización y contracción",
+        "Regeneración; el tejido se restituye sin cicatriz"
+      ],
+      "c": 2,
+      "e": [
+        "La primera intención exige bordes aproximados con sutura en una herida limpia, lo que no ocurre aquí.",
+        "En la tercera intención el cirujano cierra la herida tras dejarla abierta unos días; aquí no se ha cerrado.",
+        "En la segunda intención la herida se rellena de tejido de granulación, y son fundamentales la angiogénesis, la fibroplasia, la regeneración epitelial y la contracción. Segunda intención: herida abierta, rellena de granulación; angiogénesis, fibroplasia, reepitelización y contracción son clave.",
+        "Una cavidad abierta del adulto no regenera; cicatriza con tejido conectivo."
+      ],
+      "p": 25
+    },
+    {
+      "q": "Un varón de 51 años es operado de una peritonitis por perforación de colon. La piel y el tejido subcutáneo se dejan abiertos y, al quinto día, con la herida limpia y granulando, el cirujano la sutura. ¿Cómo se denomina este tipo de cicatrización?",
+      "o": [
+        "Primera intención",
+        "Segunda intención",
+        "Regeneración tisular",
+        "Tercera intención"
+      ],
+      "c": 3,
+      "e": [
+        "La primera intención supone cerrar en el mismo acto una herida limpia, no una contaminada dejada abierta.",
+        "En la segunda intención la herida se deja cicatrizar abierta hasta el final, sin cierre quirúrgico.",
+        "La regeneración no se produce en la piel del adulto.",
+        "En la tercera intención se deja la herida abierta algunos días y después se cierra. Tercera intención: herida con criterios de segunda intención que se deja abierta unos días y luego se cierra quirúrgicamente."
+      ],
+      "p": 26
+    },
+    {
+      "q": "Una mujer de 68 años, diabética, fumadora, desnutrida y en tratamiento con corticoides, desarrolla una dehiscencia de la herida tras la extirpación de una recidiva de cáncer de mama en una zona previamente irradiada. De sus factores de riesgo, ¿cuál es un factor local según la clase?",
+      "o": [
+        "La radioterapia previa",
+        "La diabetes",
+        "La desnutrición",
+        "El tratamiento con corticoides"
+      ],
+      "c": 0,
+      "e": [
+        "La radioterapia figura entre los factores locales, junto a isquemia, estasis venosa, presión, infección, neoplasias y cuerpos extraños. Factores generales: nutrición, cardiopulmonares, fármacos, tabaco, diabetes, coagulación; locales: isquemia, estasis, presión, infección, radioterapia, neoplasia, cuerpo extraño.",
+        "La diabetes es un factor general, ligado al estado del paciente y no al lecho de la herida.",
+        "La nutrición encabeza la lista de factores generales de la clase.",
+        "Los medicamentos, como los corticoides, figuran entre los factores generales y no entre los locales."
+      ],
+      "p": 22
+    },
+    {
+      "q": "En una herida de 72 horas de evolución, el estudio del infiltrado inflamatorio muestra un cambio en la población celular respecto a las primeras horas. ¿Qué describe la clase para este momento?",
+      "o": [
+        "Los fibroblastos fagocitan a los neutrófilos y producen colágeno tipo I",
+        "Los neutrófilos se transforman en macrófagos y persisten meses",
+        "Los monocitos pasan a macrófagos, que fagocitan a los neutrófilos apoptóticos",
+        "Los linfocitos sustituyen a los macrófagos y dan por terminada la fase inflamatoria"
+      ],
+      "c": 2,
+      "e": [
+        "Los fibroblastos llegan después y producen primero colágeno tipo III; no fagocitan neutrófilos.",
+        "Los neutrófilos no se transforman en macrófagos; los macrófagos derivan de los monocitos.",
+        "Entre las 48 y las 96 horas los monocitos se activan en macrófagos, los neutrófilos sufren apoptosis y son fagocitados, y los macrófagos mantienen la acción antipatogénica. A las 48-96 horas los monocitos se activan en macrófagos, que fagocitan a los neutrófilos apoptóticos y toman el relevo.",
+        "La clase no describe un relevo por linfocitos en la cicatrización normal."
+      ],
+      "p": 10
+    },
+    {
+      "q": "Una herida extensa del dorso que se deja cicatrizar abierta reduce su superficie de forma notable en pocas semanas, porque sus bordes se acercan al centro. ¿Qué célula media este proceso según la clase?",
+      "o": [
+        "El queratinocito, por desanclaje y migración",
+        "El miofibroblasto, derivado del fibroblasto",
+        "La célula endotelial, por proliferación y migración",
+        "El macrófago, por liberación de colagenasas"
+      ],
+      "c": 1,
+      "e": [
+        "El queratinocito protagoniza la reepitelización, que cubre la herida pero no acerca sus bordes.",
+        "Los fibroblastos se transforman en miofibroblastos, que median la movilización centrípeta de los tejidos y bordes de la herida. Contracción: movilización centrípeta de los bordes de la herida mediada por miofibroblastos.",
+        "La proliferación y migración endotelial es la angiogénesis.",
+        "Las colagenasas degradan el colágeno III en la remodelación, sin mover los bordes."
+      ],
+      "p": 15
+    },
+    {
+      "q": "En la fase inflamatoria de la cicatrización aumenta la permeabilidad del lecho capilar a proteínas y plasma, lo que explica el edema perilesional. ¿Qué mediadores y de qué células lo producen según la clase?",
+      "o": [
+        "Histamina y serotonina liberadas por plaquetas y mastocitos",
+        "Metaloproteinasas de la matriz liberadas por queratinocitos",
+        "PDGF liberado por las células endoteliales del lecho",
+        "Colagenasas liberadas por miofibroblastos"
+      ],
+      "c": 0,
+      "e": [
+        "La histamina y la serotonina, liberadas por plaquetas y mastocitos, incrementan la permeabilidad vascular del lecho capilar para proteínas y plasma. Histamina y serotonina de plaquetas y mastocitos aumentan la permeabilidad capilar en la fase inflamatoria.",
+        "Las metaloproteinasas eliminan productos de desecho y facilitan la migración celular, no aumentan la permeabilidad.",
+        "El PDGF es un factor de crecimiento de la fase de hemostasia, de origen plaquetario.",
+        "Las colagenasas actúan en la remodelación degradando colágeno tipo III."
+      ],
+      "p": 11
+    },
+    {
+      "q": "La reepitelización es el último de los cuatro procesos de la fase proliferativa que enumera la clase. ¿Qué células la llevan a cabo y mediante qué secuencia?",
+      "o": [
+        "Los fibroblastos, mediante síntesis de colágeno tipo III",
+        "Los miofibroblastos, mediante contracción centrípeta",
+        "Las células endoteliales, mediante proliferación regulada por macrófagos",
+        "Los queratinocitos, mediante desanclaje, movilización y migración"
+      ],
+      "c": 3,
+      "e": [
+        "La síntesis de colágeno tipo III por fibroblastos que migran al lecho es la fibroplasia, no la reepitelización.",
+        "La contracción centrípeta mediada por miofibroblastos es otro proceso, distinto de la reepitelización.",
+        "La proliferación y migración de células endoteliales, regulada por mediadores derivados de los macrófagos, es la angiogénesis.",
+        "Los queratinocitos de la epidermis reepitelizan la herida mediante desanclaje, movilización y migración. Fase proliferativa: angiogénesis (endotelio), fibroplasia (fibroblasto), contracción (miofibroblasto) y reepitelización (queratinocito)."
+      ],
+      "p": 16
+    },
+    {
+      "q": "En la fase de hemostasia, el coágulo genera señales celulares y las plaquetas activan la liberación de diversos mediadores. ¿Qué conjunto de mediadores atribuye la clase a las plaquetas en este momento?",
+      "o": [
+        "Histamina, colagenasas, interferón gamma y colágeno III",
+        "Complemento, IL-1, TNFα, TGFβ y PF4",
+        "IL-3, IL-4, TGFβ1 y metaloproteinasas",
+        "Bradicinina, prostaciclina, óxido nítrico y heparina"
+      ],
+      "c": 1,
+      "e": [
+        "Mezcla mediadores de otras fases y de otro tema (colagenasas de la remodelación, interferón gamma del imiquimod); no es la lista de la clase.",
+        "La clase indica que las plaquetas activan la liberación de complemento, IL-1, TNFα, TGFβ y PF4. Plaquetas en la hemostasia: complemento, IL-1, TNFα, TGFβ y PF4; factores de crecimiento PDGF y TGFβ.",
+        "La secreción de IL-3/4 que estimula el TGFβ1 se describe en la patogenia del queloide, no en la hemostasia normal.",
+        "Ninguno de estos mediadores aparece en la diapositiva de la fase de hemostasia."
+      ],
+      "p": 8
+    },
+    {
+      "q": "En la fase inflamatoria el TNFα activa unas enzimas presentes en queratinocitos, fibroblastos, monocitos y macrófagos. ¿Qué enzimas son y qué función les atribuye la clase?",
+      "o": [
+        "Colagenasas, que convierten el colágeno III en I durante la remodelación",
+        "Proteasas neutrofílicas, que generan el andamio de fibrina",
+        "Metaloproteinasas de la matriz, que retiran desechos y facilitan la migración celular",
+        "Metaloproteinasas de la matriz, que sintetizan colágeno tipo III en el lecho de la herida"
+      ],
+      "c": 2,
+      "e": [
+        "Las colagenasas aparecen en la remodelación, y la clase no las vincula a la activación por TNFα.",
+        "Las proteasas de los neutrófilos limpian la herida; el andamio de fibrina se forma en la hemostasia por la coagulación.",
+        "El TNFα activa las metaloproteinasas de la matriz, que contribuyen a eliminar los productos de desecho de la inflamación y facilitan la migración celular a través de la matriz. TNFα activa las MMP de queratinocitos, fibroblastos, monocitos y macrófagos, que limpian desechos y facilitan la migración celular.",
+        "Identifica bien la enzima, pero las metaloproteinasas degradan la matriz; no sintetizan colágeno, función de los fibroblastos."
+      ],
+      "p": 11
+    },
+    {
+      "q": "Sobre la evolución a largo plazo de la resistencia de una herida cutánea suturada, ¿cuál de las siguientes afirmaciones coincide con la curva que muestra la clase?",
+      "o": [
+        "A los tres meses recupera el 80 % y al año el 100 %",
+        "Al año recupera en torno al 50 % y a los dos años el 100 %",
+        "Al año alcanza en torno al 80 % y nunca recupera el 100 %",
+        "A los tres meses alcanza el 30 % y al año el 50 %"
+      ],
+      "c": 2,
+      "e": [
+        "El 80 % corresponde al año y a los tres meses se llega en torno al 50 %; además, nunca se alcanza el 100 %.",
+        "El 50 % se alcanza a los tres meses, no al año, y no existe recuperación completa.",
+        "La resistencia llega aproximadamente al 80 % al año y la cicatriz nunca recupera el 100 %. La cicatriz alcanza el 80 % de la resistencia original al año y nunca llega al 100 %.",
+        "El 30 % corresponde a la tercera semana y el 50 % a los tres meses."
+      ],
+      "p": 19
+    }
+  ],
+  "cortas": [
+    {
+      "q": "La clase recuerda que la cicatrización no busca reproducir exactamente el tejido original. Indique, en un máximo de veinte palabras, el objetivo de la cicatrización y qué prioriza frente a qué.",
+      "r": "Reintegrar el tejido lesionado a su normalidad funcional, priorizando la velocidad sobre la exactitud",
+      "k": [
+        [
+          "funci"
+        ],
+        [
+          "velocidad"
+        ],
+        [
+          "exactitud"
+        ]
+      ],
+      "e": "La clase define la cicatrización como el proceso biológico por el que los tejidos vivos reparan los lesionados, restaurando la integridad física mediante la formación de tejido conectivo, y le asigna un objetivo concreto: reintegrar el tejido lesionado a su normalidad funcional. La fórmula «velocidad mayor que exactitud» resume la estrategia del organismo: ante una herida, cerrar pronto la solución de continuidad tiene más valor biológico que reproducir con fidelidad la arquitectura previa, porque una herida abierta es una puerta para la infección y la pérdida de líquidos. El precio es la cicatriz, un tejido conectivo que nunca recupera toda la resistencia original. Solo la regeneración, limitada al desarrollo embrionario, al hígado y al hueso y a los organismos inferiores, restablece la arquitectura sin cicatriz. Se considera acertada la respuesta que recoja la normalidad funcional como meta y la prioridad de la velocidad sobre la exactitud.",
+      "max": 24,
+      "p": 5
+    },
+    {
+      "q": "El proceso de cicatrización se describe en fases que se solapan en el tiempo. Enumere, en un máximo de veinte palabras, las cuatro fases de la cicatrización con la cronología que les asigna la clase.",
+      "r": "Hemostasia (días 1-3), inflamación (2-5), proliferativa (5-20) y remodelación (desde el día 21 hasta años)",
+      "k": [
+        [
+          "hemost"
+        ],
+        [
+          "inflam"
+        ],
+        [
+          "prolifer"
+        ],
+        [
+          "remodel"
+        ]
+      ],
+      "e": "La clase, siguiendo el esquema de Witte y Barbul, divide la cicatrización en cuatro fases solapadas. La hemostasia ocupa los días 1 a 3 y comprende el tapón hemostático, la agregación plaquetaria, la coagulación y el andamio de fibrina. La inflamación, entre los días 2 y 5, se caracteriza por vasodilatación, aumento de permeabilidad y llegada sucesiva de neutrófilos, monocitos, macrófagos y fibroblastos. La fase proliferativa, de los días 5 a 20, reúne angiogénesis, fibroplasia, contracción y reepitelización. La remodelación se extiende desde el día 21 hasta años y madura la cicatriz con la sustitución del colágeno III por el I. El solapamiento de las fases explica que los intervalos se superpongan. Se considera acertada la respuesta que enumere las cuatro fases en orden, aunque los intervalos temporales sean aproximados.",
+      "max": 24,
+      "p": 6
+    },
+    {
+      "q": "Los neutrófilos polimorfonucleares son las células predominantes en las primeras fases de la cicatrización. Enumere, en un máximo de veinte palabras, las funciones que les atribuye la clase.",
+      "r": "Fagocitan detritus y bacterias, secretan proteasas, eliminan bacterias y estimulan la angiogénesis",
+      "k": [
+        [
+          "fagocit"
+        ],
+        [
+          "proteas"
+        ],
+        [
+          "angiogen"
+        ]
+      ],
+      "e": "Tras la hemostasia, el coágulo genera señales celulares y las plaquetas liberan complemento, IL-1, TNFα, TGFβ y PF4, que activan a los neutrófilos polimorfonucleares. Estos son las células predominantes de las fases iniciales y la clase les atribuye cuatro funciones: fagocitan detritus y bacterias, secretan proteasas, eliminan bacterias y estimulan la angiogénesis. Su papel es, por tanto, limpiar el lecho de la herida y preparar el terreno para la proliferación. Entre las 48 y las 96 horas los monocitos se activan en macrófagos, los neutrófilos sufren apoptosis y son fagocitados por los macrófagos, que los reemplazan y mantienen la acción antipatógena. Esta secuencia explica la jerarquía celular que resume la clase: neutrófilos, monocitos, macrófagos y fibroblastos. Se considera acertada la respuesta que recoja la fagocitosis de detritus y bacterias, la secreción de proteasas y el estímulo de la angiogénesis.",
+      "max": 24,
+      "p": 8
+    },
+    {
+      "q": "La primera fase de la cicatrización empieza en el momento de la lesión y deja preparada la herida para las siguientes. Describa, en un máximo de veinte palabras, qué ocurre en la fase de hemostasia según la clase.",
+      "r": "Tapón hemostático por agregación plaquetaria y coagulación, andamio de fibrina, matriz extracelular inicial y factores de crecimiento PDGF y TGFβ",
+      "k": [
+        [
+          "plaquet"
+        ],
+        [
+          "fibrin"
+        ],
+        [
+          "pdgf"
+        ]
+      ],
+      "e": "La fase de hemostasia ocupa los primeros días tras la lesión, entre el primero y el tercero. Su primer objetivo es detener la hemorragia mediante el tapón hemostático, que resulta de la agregación plaquetaria y de la coagulación. La fibrina forma un andamio sobre el que se constituye la matriz extracelular inicial, que servirá de soporte para la migración de las células de las fases siguientes. Además, las plaquetas liberan factores de crecimiento, como el PDGF y el TGFβ, y activan la liberación de complemento, IL-1, TNFα y PF4, señales que ponen en marcha la respuesta inflamatoria. La hemostasia no es, por tanto, un mero paso previo, sino la fase que organiza la cicatrización. Se considera acertada la respuesta que recoja la agregación plaquetaria con coagulación, el andamio de fibrina y la liberación de factores de crecimiento como el PDGF.",
+      "max": 24,
+      "p": 7
+    }
+  ],
+  "largas": [
+    {
+      "q": "Un varón de 60 años, diabético y fumador, es operado de una peritonitis por perforación de colon. La piel se deja abierta y se sutura al quinto día. Exponga, en un máximo de 350 palabras, la cicatrización de esta herida: concepto y diferencia con la regeneración, las cuatro fases con su cronología, células y mediadores, la evolución de la resistencia de la cicatriz, el tipo de cicatrización de este paciente frente a los otros y los factores que pueden comprometerla.",
+      "guia": "Escribe primero tu respuesta (máximo 350 palabras) y después compárala con la respuesta modelo y la rúbrica.",
+      "modelo": "La cicatrización es el proceso biológico por el que los tejidos vivos reparan los lesionados, restaurando la integridad mediante tejido conectivo. Se distingue de la regeneración, que restablece la arquitectura sin cicatriz y solo se consigue en el desarrollo embrionario, el hígado y el hueso y los organismos inferiores. Su objetivo es la normalidad funcional, con velocidad mayor que exactitud. Tiene cuatro fases solapadas. La hemostasia, de los días 1 a 3, forma el tapón por agregación plaquetaria y coagulación y un andamio de fibrina; las plaquetas liberan PDGF, TGFβ, complemento, IL-1, TNFα y PF4. La inflamación, de los días 2 a 5, cursa con vasodilatación y aumento de permeabilidad por histamina y serotonina; predominan los neutrófilos, que fagocitan detritus y bacterias, y entre las 48 y 96 horas los macrófagos los reemplazan; el TNFα activa las metaloproteinasas. La fase proliferativa, de los días 5 a 20, comprende angiogénesis por células endoteliales, fibroplasia con colágeno III producido por fibroblastos, contracción centrípeta por miofibroblastos y reepitelización por queratinocitos. La remodelación, desde el día 21 hasta años, degrada el colágeno III por colagenasas y lo sustituye por colágeno I, que llega al 80-90 %. La resistencia depende del colágeno: 3 % la primera semana, 30 % la tercera, 50 % a los tres meses y 80 % al año; nunca recupera el 100 %. En este paciente la herida se dejó abierta y se cerró al quinto día: es una cicatrización por tercera intención. La primera intención corresponde a heridas limpias con bordes aproximados mediante sutura, donde predominan la fibroplasia y una modesta reepitelización. La segunda intención se reserva a heridas con alto riesgo de infección o gran pérdida de tejido, que se rellenan de tejido de granulación con angiogénesis, fibroplasia, reepitelización y contracción. Comprometen la cicatrización factores generales, como la diabetes, el tabaco, la desnutrición, los medicamentos y las alteraciones de la coagulación, y factores locales, como la isquemia, la infección, la radioterapia o los cuerpos extraños.",
+      "rubrica": [
+        {
+          "c": "Define la cicatrización y la distingue de la regeneración, con los casos en que esta se consigue",
+          "p": 0.8
+        },
+        {
+          "c": "Describe la hemostasia y la inflamación con sus células y mediadores",
+          "p": 2.5
+        },
+        {
+          "c": "Describe los cuatro procesos de la fase proliferativa con su célula protagonista",
+          "p": 1.7
+        },
+        {
+          "c": "Explica la remodelación con la sustitución del colágeno III por el I",
+          "p": 0.8
+        },
+        {
+          "c": "Expone la curva de resistencia de la cicatriz y que nunca recupera el 100 %",
+          "p": 1.7
+        },
+        {
+          "c": "Identifica la tercera intención en el caso y la distingue de la primera y la segunda",
+          "p": 1.7
+        },
+        {
+          "c": "Enumera factores generales y locales que comprometen la cicatrización",
+          "p": 0.8
+        }
+      ],
+      "p": 12
+    }
+  ]
+}

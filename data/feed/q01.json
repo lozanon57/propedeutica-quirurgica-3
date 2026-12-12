@@ -1,0 +1,284 @@
+{
+  "id": "q01",
+  "emoji": "🏛️",
+  "bio": "Qué es la cirugía, cómo llegó hasta aquí y por qué la fisiopatología quirúrgica se apoya en el animal de experimentación y el método experimental.",
+  "historias": [
+    {
+      "titulo": "Cirugía, en una frase",
+      "texto": "Técnicas de tratamiento de ciertas enfermedades que se realizan por acción directa de la mano o con prolongaciones instrumentales de la misma.",
+      "fuente": { "pagina": 13 }
+    },
+    {
+      "titulo": "El primer gas que durmió a alguien",
+      "dato": "1844",
+      "texto": "Horace Wells, dentista de Connecticut, usa óxido nitroso para extraer piezas dentarias. La verdadera anestesia nace en el siglo XIX con los gases.",
+      "fuente": { "pagina": 16 }
+    },
+    {
+      "titulo": "Los grupos sanguíneos",
+      "dato": "1901",
+      "texto": "Karl Landsteiner describe los grupos ABO. Con ellos se pone a punto la transfusión, que había empezado a principios del siglo XX.",
+      "fuente": { "pagina": 18 }
+    },
+    {
+      "titulo": "Ligar en vez de quemar",
+      "texto": "Paré (1510-1590) defendió la ligadura vascular frente a la cauterización. De ahí salieron nuevos modelos de pinzas hemostáticas.",
+      "fuente": { "pagina": 18 }
+    },
+    {
+      "titulo": "Película, no foto fija",
+      "texto": "La anatomía patológica da fotos fijas. La fisiopatología quiere la película de la función, y para eso usa el animal de experimentación y el método experimental.",
+      "fuente": { "pagina": 24 }
+    },
+    {
+      "titulo": "Basta un caso en contra",
+      "texto": "Para Popper, mil confirmaciones no prueban un enunciado universal, pero un solo caso contrario lo refuta. El conocimiento científico es probable, no cierto.",
+      "fuente": { "pagina": 32 }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "lista",
+      "titulo": "Los seis hitos que hicieron posible la cirugía",
+      "slides": [
+        {
+          "items": [
+            "El conocimiento de la anatomía",
+            "La batalla contra el dolor",
+            "La batalla contra las infecciones",
+            "La lucha contra la hemorragia",
+            "El quirófano moderno y la cirugía actual"
+          ]
+        },
+        {
+          "titulo": "La cirugía actual",
+          "texto": "Tras el quirófano moderno llegan la cirugía laparoscópica, la cirugía asistida por imagen y la cirugía robótica."
+        }
+      ],
+      "pie": "Cada hito resolvió un límite: no saber dónde cortar, no poder soportar el dolor, morir de infección o desangrarse. #historiadelacirugia",
+      "fuente": { "pagina": 14 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "La anestesia, de los gases al propofol",
+      "slides": [
+        {
+          "titulo": "Antes",
+          "texto": "Opio con vino, cannabis, alcohol o frío: se usaron desde antes de Cristo para facilitar las operaciones."
+        },
+        {
+          "titulo": "Inhalatorios",
+          "texto": "Óxido nitroso en 1844 y éter en 1846, con Morton. A mediados del siglo XX, el halotano; después el enfluorano, y hoy el **sevofluorano** y el **desfluorano**."
+        },
+        {
+          "titulo": "Intravenosos",
+          "texto": "Barbitúricos a principios del siglo XX; en 1934, el tiopental. Hoy el agente intravenoso más usado es el **propofol**."
+        }
+      ],
+      "pie": "La batalla contra el dolor se ganó con dos líneas paralelas: los gases inhalados y los fármacos intravenosos. #anestesia",
+      "fuente": { "pagina": 16 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Asepsia y antisepsia: quién aportó qué",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["Quién", "Qué aportó"],
+            "filas": [
+              ["Semmelweis (1847)", "Lavado de manos con una sustancia clorada"],
+              ["Lister", "Pulverizar el campo con antisépticos"],
+              ["Koch", "El vapor destruye bacterias y esporas"],
+              ["Fleming (1928)", "La penicilina"]
+            ]
+          }
+        },
+        {
+          "titulo": "La idea común",
+          "texto": "Pasteur inspiró a Lister. Del vapor de Koch sale el autoclave. La infección dejó de ser el precio inevitable de operar."
+        }
+      ],
+      "pie": "Semmelweis redujo la fiebre puerperal solo con lavarse las manos. Sigue siendo la medida más barata del hospital. #asepsia #antisepsia",
+      "fuente": { "pagina": 17 }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "El hombre hemostático de los faraones",
+      "slides": [
+        {
+          "texto": "En Egipto, durante las trepanaciones, confiaban en un hombre que controlaba la hemorragia solo con su presencia. Los griegos, en cambio, perfeccionaron las ligaduras."
+        },
+        {
+          "titulo": "Y antes de operar, disecar",
+          "texto": "Las primeras disecciones humanas las hicieron médicos griegos a principios del siglo III a. C. La ley romana las prohibió, y Galeno disecó macacos y otros primates."
+        }
+      ],
+      "pie": "La anatomía y la hemostasia avanzaron a saltos, a menudo frenadas por la ley o la creencia. #historiadelacirugia",
+      "fuente": { "pagina": 18 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Qué es la fisiopatología quirúrgica",
+      "slides": [
+        {
+          "titulo": "Definición",
+          "texto": "Parte de la patología quirúrgica que estudia las alteraciones funcionales del proceso patológico. Su fuente propia es el **animal de experimentación** y su método, el **método experimental**."
+        },
+        {
+          "titulo": "Las tres fuentes según Casas",
+          "tabla": {
+            "cols": ["Rama", "Fuente de conocimiento"],
+            "filas": [
+              ["Clínica", "El hombre enfermo"],
+              ["Anatomía patológica", "El cadáver"],
+              ["Fisiopatología", "El animal de experimentación"]
+            ]
+          }
+        }
+      ],
+      "pie": "Es la pregunta de definición del tema: fuente propia y método propio. #fisiopatologia",
+      "fuente": { "pagina": 25 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Descartes frente a Bacon",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["", "Descartes", "Bacon"],
+            "filas": [
+              ["Obra", "Discurso del método (1637)", "Novum Organum (1620)"],
+              ["Fuente del saber", "La razón", "La experiencia"],
+              ["Corriente", "Racionalismo", "Empirismo"],
+              ["Método", "Deductivo", "Inductivo"]
+            ]
+          }
+        },
+        {
+          "titulo": "El contexto",
+          "texto": "En el siglo XVII se pone en duda la lógica aristotélica: sin premisa mayor no hay silogismo. Se buscan nuevos criterios de verdad."
+        }
+      ],
+      "pie": "Descartes usa la duda metódica; Bacon dice que solo es cierto lo que se repite sistemáticamente. #metodocientifico",
+      "fuente": { "pagina": 29 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Los seis pasos del método hipotético-deductivo",
+      "slides": [
+        {
+          "items": [
+            "Observar un problema que el saber actual no resuelve",
+            "Formular una o varias hipótesis explicativas",
+            "Deducir consecuencias contrastables",
+            "Contrastarlas: verificación y falsación"
+          ]
+        },
+        {
+          "items": [
+            "La hipótesis comprobada se acepta como ley",
+            "Varias leyes se unifican en una teoría general"
+          ]
+        }
+      ],
+      "pie": "Es el método de las ciencias naturales. La imaginación para formular hipótesis es indispensable. #metodoexperimental",
+      "fuente": { "pagina": 35 }
+    },
+    {
+      "tipo": "error",
+      "titulo": "Inducción incompleta no da certeza",
+      "slides": [
+        {
+          "titulo": "Completa",
+          "texto": "Parte del conocimiento individual de todos los casos de un ámbito."
+        },
+        {
+          "titulo": "Incompleta",
+          "texto": "Se apoya en una serie de casos que no abarca todos los posibles. Su conclusión no es cierta, sino **probable**, y la probabilidad depende de cuántos casos se comprueben."
+        }
+      ],
+      "pie": "El error típico es leer una serie de casos como si demostrara una ley. Solo la hace más probable. #metodocientifico",
+      "fuente": { "pagina": 34 }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "El frío no actúa igual en todas las arterias",
+      "slides": [
+        {
+          "titulo": "El experimento",
+          "texto": "Anillos vasculares en baño de órganos con registro de tensión isométrica, enfriados de forma progresiva."
+        },
+        {
+          "titulo": "El resultado",
+          "items": [
+            "Aorta de rata: se relaja con el frío",
+            "Arteria renal de cerdo: se contrae",
+            "Sin calcio intracelular desaparece la contracción renal, no la relajación aórtica"
+          ]
+        },
+        {
+          "titulo": "Tras 48 h de isquemia fría",
+          "texto": "Solo se mantiene la relajación de la aorta. Su componente elástico se relaja igual que el vaso intacto."
+        }
+      ],
+      "pie": "Un ejemplo del método experimental aplicado a una pregunta quirúrgica: cómo cambia el tono vascular durante la hipotermia. #investigacion",
+      "fuente": { "pagina": 47 }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "trampa",
+      "gancho": "¿Cuál es la fuente propia de conocimiento de la fisiopatología?",
+      "escenas": [
+        "La clínica estudia al hombre enfermo.",
+        "La anatomía patológica estudia el cadáver.",
+        "La fisiopatología quiere ver la función en movimiento."
+      ],
+      "pregunta": "¿De dónde saca su conocimiento la fisiopatología quirúrgica?",
+      "opciones": ["Del paciente quirúrgico", "De la pieza de autopsia", "Del animal de experimentación"],
+      "c": 2,
+      "explicacion": "En la división de Casas, la fisiopatología tiene como fuente el animal de experimentación y como método el método experimental, los instrumentos propios de la fisiología.",
+      "fuente": { "pagina": 23 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Mil cisnes blancos y uno negro.",
+      "escenas": [
+        "Un grupo observa mil cisnes y todos son blancos.",
+        "Concluye que todos los cisnes son blancos.",
+        "Al día siguiente aparece uno negro."
+      ],
+      "pregunta": "¿Qué diría Popper?",
+      "opciones": ["Mil casos confirman la ley", "Un solo caso contrario la refuta", "Hay que repetir la observación hasta llegar a mil uno"],
+      "c": 1,
+      "explicacion": "Popper critica la inducción: para aceptar un enunciado universal no bastan muchos casos, y para refutarlo basta uno contrario. Toda hipótesis vale mientras la experiencia no la contradiga.",
+      "fuente": { "pagina": 32 }
+    },
+    {
+      "tipo": "mito",
+      "gancho": "La ligadura vascular es un invento moderno.",
+      "escenas": [
+        "En una clase alguien afirma que antes del siglo XX solo se cauterizaba.",
+        "Repasamos la historia de la hemostasia."
+      ],
+      "pregunta": "¿Quién defendió la ligadura frente a la cauterización?",
+      "opciones": ["Paré, en el siglo XVI", "Landsteiner, en 1901", "Lister, en el siglo XIX"],
+      "c": 0,
+      "explicacion": "Paré (1510-1590) postuló la ligadura vascular frente a la cauterización. Landsteiner describió los grupos ABO en 1901, lo que permitió poner a punto la transfusión.",
+      "fuente": { "pagina": 18 }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "Racionalismo o empirismo: no los cruces.",
+      "escenas": [
+        "Un autor escribe Novum Organum en 1620.",
+        "Defiende que solo es cierto lo que se repite sistemáticamente."
+      ],
+      "pregunta": "¿De qué método es padre?",
+      "opciones": ["Del método deductivo", "Del método inductivo", "Del falsacionismo"],
+      "c": 1,
+      "explicacion": "Es Francis Bacon, padre del empirismo y del método inductivo. Descartes, con el Discurso del método, es el padre del racionalismo y del método deductivo.",
+      "fuente": { "pagina": 31 }
+    }
+  ]
+}

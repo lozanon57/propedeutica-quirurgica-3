@@ -1,0 +1,440 @@
+{
+  "id": "q32",
+  "emoji": "🧬",
+  "bio": "Células madre, trasplante de médula, CAR-T, ingeniería tisular y por qué el hígado vuelve a crecer y el corazón no.",
+  "historias": [
+    {
+      "titulo": "Células vivas como medicamento",
+      "texto": "Terapia celular es usar células vivas, cultivadas o modificadas genéticamente, para restaurar, reemplazar o mejorar a largo plazo la función de un tejido dañado.",
+      "fuente": {
+        "pagina": 4
+      }
+    },
+    {
+      "titulo": "Regenerar o cicatrizar",
+      "texto": "Hígado, epitelio intestinal y piel regeneran de verdad: recuperan estructura y función. Corazón y sistema nervioso central reparan con fibrosis.",
+      "fuente": {
+        "pagina": 10
+      }
+    },
+    {
+      "titulo": "La ventana sin defensas",
+      "dato": "7-21 días",
+      "texto": "Tras infundir los progenitores hematopoyéticos llega la aplasia: el paciente se queda sin neutrófilos y el riesgo de infección es extremo.",
+      "fuente": {
+        "pagina": 7
+      }
+    },
+    {
+      "titulo": "El feto no deja cicatriz",
+      "dato": "< 24 sem.",
+      "texto": "El feto, sobre todo antes de las 24 semanas, cicatriza sin fibrosis. El resultado es una regeneración casi perfecta.",
+      "fuente": {
+        "pagina": 11
+      }
+    },
+    {
+      "titulo": "Cuánto hígado hay que dejar",
+      "dato": "≥ 25-30 %",
+      "texto": "Es el volumen remanente mínimo en un hígado sano. Si hay esteatosis, alcohol o NASH, la exigencia sube al 40 % o más.",
+      "fuente": {
+        "pagina": 12
+      }
+    },
+    {
+      "titulo": "Tres generaciones",
+      "dato": "3",
+      "texto": "El consejo genético empieza por una historia familiar de tres generaciones. Luego, análisis molecular e información al paciente sobre riesgo y prevención.",
+      "fuente": {
+        "pagina": 18
+      }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "comparacion",
+      "titulo": "Terapia celular no modificada frente a avanzada",
+      "slides": [
+        {
+          "titulo": "Tal cual o manipuladas",
+          "tabla": {
+            "cols": [
+              "",
+              "No modificada",
+              "Modificada o avanzada"
+            ],
+            "filas": [
+              [
+                "Qué se hace",
+                "Células tal cual se obtienen",
+                "Manipulación genética o expansión"
+              ],
+              [
+                "Ejemplo 1",
+                "MSC autólogas para hueso o piel",
+                "CAR-T contra el tumor"
+              ],
+              [
+                "Ejemplo 2",
+                "Progenitores para trasplante de médula",
+                "iPSC reprogramadas o células editadas con CRISPR"
+              ]
+            ]
+          }
+        },
+        {
+          "titulo": "No todo son células madre",
+          "texto": "También se usan células diferenciadas: queratinocitos para piel en quemados, condrocitos autólogos para cartílago (MACI), fibroblastos dérmicos, linfocitos T modificados e islotes pancreáticos para la diabetes tipo 1."
+        }
+      ],
+      "pie": "La pregunta que ordena el tema: ¿la célula se usa como llega o se ha modificado en el laboratorio? #terapiacelular",
+      "fuente": {
+        "pagina": 5
+      }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "De dónde salen las células madre y dónde se usan ya en cirugía",
+      "slides": [
+        {
+          "titulo": "Fuentes",
+          "items": [
+            "Autólogas: médula ósea, grasa (ADSC) y sangre periférica",
+            "Alogénicas: donante HLA compatible o banco de cordón umbilical",
+            "Ingeniería genética: iPSC reprogramadas, terapia personalizada"
+          ]
+        },
+        {
+          "titulo": "Aplicaciones quirúrgicas actuales",
+          "items": [
+            "Úlceras crónicas: terapia celular dérmica",
+            "Regeneración ósea: injertos con MSC",
+            "Fístulas perianales en Crohn: MSC alogénicas (Alofisel)",
+            "Hígado: solo líneas de investigación, sin uso clínico"
+          ]
+        }
+      ],
+      "pie": "Ojo con el hígado: hoy la terapia celular hepática es investigación, no práctica clínica. #celulasmadre #crohn",
+      "fuente": {
+        "pagina": 6
+      }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "El trasplante de médula ósea en cinco pasos",
+      "slides": [
+        {
+          "titulo": "1. Indicaciones",
+          "items": [
+            "Leucemias agudas (LLA, LMA)",
+            "Linfoma refractario",
+            "Aplasia medular, mielofibrosis y síndromes mielodisplásicos"
+          ]
+        },
+        {
+          "titulo": "2. Donación",
+          "texto": "Autóloga, con las células del paciente criopreservadas, o alogénica, de un donante HLA compatible movilizado con G-CSF. Por aféresis se separan los CD34+."
+        },
+        {
+          "titulo": "3. Acondicionamiento",
+          "texto": "Se elimina la médula enferma con quimioterapia a dosis altas, con o sin irradiación corporal total."
+        },
+        {
+          "titulo": "4 y 5. Infusión y aplasia",
+          "texto": "Infusión por catéter venoso central en 30-60 minutos. Los progenitores migran solos a la médula (**homing**). Después, 7-21 días de aplasia con aislamiento, profilaxis antimicrobiana y transfusiones."
+        }
+      ],
+      "pie": "No se trasplanta en quirófano: se infunde por una vía central y las células encuentran solas el camino a la médula. #medulaosea #hematologia",
+      "fuente": {
+        "pagina": 7
+      }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "CAR-T: linfocitos del propio paciente reprogramados",
+      "slides": [
+        {
+          "titulo": "Para quién",
+          "items": [
+            "LLA B refractaria o en recaída",
+            "Linfoma B difuso de células grandes",
+            "Linfoma primario mediastínico",
+            "Mieloma múltiple (CAR-T anti-BCMA)"
+          ]
+        },
+        {
+          "titulo": "Cómo se fabrican",
+          "items": [
+            "Leucaféresis: se extraen los linfocitos T",
+            "Se añade el gen del CAR, normalmente con vector viral",
+            "Se multiplican en el laboratorio",
+            "Linfodepleción del paciente y luego infusión"
+          ]
+        },
+        {
+          "titulo": "Qué es el CAR",
+          "texto": "Un receptor quimérico: un dominio externo que reconoce un antígeno tumoral (CD19, BCMA) y uno interno que activa al linfocito (CD3ζ más un coestimulador, CD28 o 4-1BB)."
+        }
+      ],
+      "pie": "La linfodepleción previa no ataca al tumor: hace sitio para que las CAR-T se establezcan mejor. #cart #inmunoterapia",
+      "fuente": {
+        "pagina": 8
+      }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "La tríada de la ingeniería tisular",
+      "slides": [
+        {
+          "items": [
+            "Células: en general autólogas, células madre",
+            "Andamio (scaffold): colágeno, fibras sintéticas o matrices acelulares",
+            "Factores de crecimiento: VEGF, PDGF, TGF-β"
+          ]
+        },
+        {
+          "titulo": "Dónde se usa hoy",
+          "items": [
+            "Piel en grandes quemados",
+            "Cartílago autólogo (MACI)",
+            "Tráquea bioartificial, aún experimental"
+          ]
+        }
+      ],
+      "pie": "Células más andamio más factores: si falta una de las tres patas, no se genera un tejido funcional. #ingenieriatisular",
+      "fuente": {
+        "pagina": 9
+      }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Las tres fases de la regeneración hepática",
+      "slides": [
+        {
+          "tabla": {
+            "cols": [
+              "Fase",
+              "Cuándo",
+              "Mediadores clave"
+            ],
+            "filas": [
+              [
+                "Iniciación (priming)",
+                "Primeras horas",
+                "TNF-α e IL-6 de Kupffer; STAT3, NF-κB"
+              ],
+              [
+                "Proliferativa",
+                "24-72 h",
+                "HGF, EGF, TGF-α; VEGF"
+              ],
+              [
+                "Terminación",
+                "Final",
+                "TGF-β, matriz y remodelación"
+              ]
+            ]
+          }
+        },
+        {
+          "titulo": "Quién prolifera",
+          "texto": "Primero los hepatocitos, después colangiocitos y células estrelladas. La terminación frena el proceso para recuperar volumen y función sin sobrecrecimiento."
+        }
+      ],
+      "pie": "Resumen de examen: TNF/IL-6, luego HGF/EGF, luego TGF-β. Arranque, crecimiento y freno. #higado #regeneracion",
+      "fuente": {
+        "pagina": 12
+      }
+    },
+    {
+      "tipo": "numero",
+      "titulo": "25-30 % o 40 %: el remanente que decide si se puede resecar",
+      "slides": [
+        {
+          "titulo": "Volumen remanente mínimo (FLR)",
+          "tabla": {
+            "cols": [
+              "Hígado",
+              "Remanente mínimo"
+            ],
+            "filas": [
+              [
+                "Sano",
+                "≥ 25-30 %"
+              ],
+              [
+                "Esteatosis, alcohol o NASH",
+                "≥ 40 %"
+              ]
+            ]
+          }
+        },
+        {
+          "titulo": "Si no llega, se hace crecer",
+          "items": [
+            "Embolización portal (PVE)",
+            "Embolización portal más venas hepáticas",
+            "ALPPS: hepatectomía en dos tiempos con hipertrofia rápida"
+          ]
+        }
+      ],
+      "pie": "Un hígado enfermo regenera peor, por eso pide más remanente. Embolizar un lado hace crecer el otro antes de operar. #cirugiahepatica",
+      "fuente": {
+        "pagina": 12
+      }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "Por qué el feto cicatriza sin cicatriz",
+      "slides": [
+        {
+          "items": [
+            "Inflamación mínima",
+            "Mucho hialuronano",
+            "Predominio de FGF y TGF-β3 sobre TGF-β1"
+          ]
+        },
+        {
+          "titulo": "Y la cirugía fetal",
+          "items": [
+            "Hernia diafragmática congénita: balón traqueal (FETO)",
+            "Mielomeningocele: corrección intrauterina",
+            "Transfusión feto-feto: láser"
+          ]
+        }
+      ],
+      "pie": "La cicatrización fetal es el modelo de lo que la medicina regenerativa quiere conseguir en el adulto. #cirugiafetal",
+      "fuente": {
+        "pagina": 11
+      }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Cuándo pedir consejo genético antes de operar",
+      "slides": [
+        {
+          "titulo": "Indicaciones",
+          "items": [
+            "Síndrome de Lynch",
+            "Poliposis adenomatosa familiar",
+            "MEN 1 y MEN 2",
+            "Enfermedad poliquística hepática"
+          ]
+        },
+        {
+          "titulo": "Componentes",
+          "items": [
+            "Historia familiar de tres generaciones",
+            "Análisis molecular: MMR, APC, RET",
+            "Información sobre riesgo, prevención y opciones reproductivas"
+          ]
+        }
+      ],
+      "pie": "Patologías hereditarias con riesgo quirúrgico u oncológico: el consejo genético cambia lo que se opera y cuándo. #genetica #lynch",
+      "fuente": {
+        "pagina": 18
+      }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "caso",
+      "gancho": "Metástasis hepáticas resecables. Pero el hígado es graso.",
+      "escenas": [
+        "Varón de 62 años con metástasis hepáticas de cáncer de colon.",
+        "Tiene esteatosis. La volumetría calcula un remanente del 32 %.",
+        "El plan es una hepatectomía mayor."
+      ],
+      "pregunta": "¿Qué es lo adecuado?",
+      "opciones": [
+        "Operar ya: supera el 25-30 %",
+        "Descartar cualquier cirugía",
+        "Aumentar antes el remanente, por ejemplo con embolización portal"
+      ],
+      "c": 2,
+      "explicacion": "En un hígado con esteatosis se exige un remanente de al menos el 40 %. El 32 % no basta. Se puede hacer crecer con embolización portal, embolización portal y de venas hepáticas o ALPPS.",
+      "fuente": {
+        "pagina": 12
+      }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Sus linfocitos vuelven del laboratorio con un receptor nuevo.",
+      "escenas": [
+        "Mujer de 34 años con LLA B en recaída tras varias líneas.",
+        "Se le extraen linfocitos T por leucaféresis y se les añade el gen de un CAR anti-CD19.",
+        "Las células ya están listas para infundir."
+      ],
+      "pregunta": "¿Qué se hace justo antes de la infusión?",
+      "opciones": [
+        "Linfodepleción del paciente",
+        "Irradiación del tumor",
+        "Trasplante de médula alogénico"
+      ],
+      "c": 0,
+      "explicacion": "Antes de infundir las CAR-T se reducen los linfocitos T propios del paciente (linfodepleción) para que las células modificadas se establezcan mejor.",
+      "fuente": {
+        "pagina": 8
+      }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "Día 10 del trasplante de médula. Fiebre.",
+      "escenas": [
+        "Paciente con LMA. Recibió acondicionamiento con quimioterapia a dosis altas.",
+        "La infusión de progenitores fue hace diez días y transcurrió sin incidencias.",
+        "Hoy tiene fiebre y la analítica muestra cero neutrófilos."
+      ],
+      "pregunta": "¿Qué está pasando?",
+      "opciones": [
+        "Fracaso definitivo del injerto",
+        "La aplasia esperada tras el trasplante",
+        "Reacción a la infusión"
+      ],
+      "c": 1,
+      "explicacion": "La aplasia postrasplante dura 7-21 días tras la infusión. Es esperable, pero el riesgo de infección es extremo: aislamiento protector, profilaxis antibiótica, antiviral y antifúngica y transfusiones de soporte.",
+      "fuente": {
+        "pagina": 7
+      }
+    },
+    {
+      "tipo": "mito",
+      "gancho": "Si el hígado se regenera, el corazón también. ¿Seguro?",
+      "escenas": [
+        "Tras una hepatectomía, el hígado recupera su volumen y su función.",
+        "Tras un infarto, el miocardio necrosado se sustituye por otro tejido."
+      ],
+      "pregunta": "¿Qué ocurre en el corazón?",
+      "opciones": [
+        "Reparación con fibrosis",
+        "Regeneración verdadera, como el hígado",
+        "Regeneración sin cicatriz, como en el feto"
+      ],
+      "c": 0,
+      "explicacion": "Hígado, epitelio intestinal y piel regeneran de verdad. Corazón y sistema nervioso central reparan: cicatrizan con fibrosis y no recuperan la estructura original.",
+      "fuente": {
+        "pagina": 10
+      }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "Fístula perianal en Crohn. Células madre, ¿de quién?",
+      "escenas": [
+        "Paciente con enfermedad de Crohn y fístula perianal compleja.",
+        "Se plantea una terapia con células madre mesenquimales ya comercializada."
+      ],
+      "pregunta": "¿Qué tipo de células usa esa terapia?",
+      "opciones": [
+        "MSC autólogas de su propia grasa",
+        "MSC alogénicas",
+        "iPSC reprogramadas",
+        "Progenitores hematopoyéticos"
+      ],
+      "c": 1,
+      "explicacion": "En las fístulas perianales del Crohn se usan células madre mesenquimales alogénicas (Alofisel). Las autólogas se emplean, por ejemplo, en regeneración ósea con injertos.",
+      "fuente": {
+        "pagina": 6
+      }
+    }
+  ]
+}

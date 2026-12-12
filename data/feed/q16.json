@@ -1,0 +1,263 @@
+{
+  "id": "q16",
+  "emoji": "🥶",
+  "bio": "Congelación, pie de trinchera e hipotermia, más dos embolias que llegan sin avisar: la de aire y la de grasa.",
+  "historias": [
+    {
+      "titulo": "Cristales de hielo dentro de la célula",
+      "texto": "En la congelación el tejido se hiela: se forman cristales de hielo intracelulares, se ocluye la microcirculación y el tejido queda sin oxígeno.",
+      "fuente": { "pagina": 6 }
+    },
+    {
+      "titulo": "Frío húmedo, sin hielo",
+      "dato": "1-10 °C",
+      "texto": "El pie de trinchera aparece tras exposición prolongada a humedad con temperaturas entre 1 y 10 °C. Típico de soldados, marineros, pescadores y personas sin hogar.",
+      "fuente": { "pagina": 9 }
+    },
+    {
+      "titulo": "Recalentar en agua a 40 °C",
+      "dato": "40 °C",
+      "texto": "La parte congelada se sumerge en agua circulante a 40 °C constantes hasta que recupere el color rosado y haya signos de perfusión.",
+      "fuente": { "pagina": 11 }
+    },
+    {
+      "titulo": "Hipotermia: menos de 35 °C",
+      "dato": "< 35 °C",
+      "texto": "Sin traumatismo, hay hipotermia cuando la temperatura central baja de 35 °C. En el paciente traumatizado el umbral sube a 36 °C.",
+      "fuente": { "pagina": 16 }
+    },
+    {
+      "titulo": "No está muerto hasta que esté caliente",
+      "texto": "La hipotermia grave deprime tanto la respiración y el pulso que el paciente puede parecer muerto. No se le da por muerto hasta que esté caliente y muerto.",
+      "fuente": { "pagina": 19 }
+    },
+    {
+      "titulo": "La ventana del oxígeno hiperbárico",
+      "dato": "6 horas",
+      "texto": "En la embolia gaseosa arterial y cerebral, empezar el oxígeno hiperbárico en las primeras seis horas mejora la recuperación neurológica y reduce la mortalidad.",
+      "fuente": { "pagina": 37 }
+    },
+    {
+      "titulo": "Embolia grasa: a las 24-48 horas",
+      "dato": "24-48 h",
+      "texto": "Tras una fractura de hueso largo, la embolia grasa da la cara a las 24-48 horas con clínica respiratoria, neurológica y cutánea.",
+      "fuente": { "pagina": 56 }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "comparacion",
+      "titulo": "Los cuatro grados de la congelación",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["Grado", "Qué se ve", "Necrosis"],
+            "filas": [
+              ["Primero", "Hiperemia y edema", "Ninguna"],
+              ["Segundo", "Vesículas, hiperemia, edema", "Piel, espesor parcial"],
+              ["Tercero", "Vesículas hemorrágicas", "Piel entera y subcutáneo"],
+              ["Cuarto", "Destrucción profunda", "Incluye músculo y hueso"]
+            ]
+          }
+        },
+        {
+          "titulo": "Al llegar",
+          "texto": "La zona está dura, fría, pálida y entumecida. La gravedad real se ve después."
+        }
+      ],
+      "pie": "La pista del tercer grado: las vesículas son hemorrágicas. #congelacion #frostbite",
+      "fuente": { "pagina": 7 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Hipotermia: dos escalas según haya trauma",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["", "Sin trauma", "Con trauma"],
+            "filas": [
+              ["Umbral", "< 35 °C", "< 36 °C"],
+              ["Moderada", "32-30 °C", "36-32 °C"],
+              ["Grave", "< 30 °C", "< 32 °C"]
+            ]
+          }
+        },
+        {
+          "titulo": "Por qué",
+          "texto": "En el traumatizado el frío empeora la coagulación y la perfusión, así que se le exige más: la escala se desplaza hacia arriba."
+        }
+      ],
+      "pie": "Sin trauma, la leve va de 35 a 32 °C. Antes de clasificar, pregunta si hay lesión traumática. #hipotermia #trauma",
+      "fuente": { "pagina": 17 }
+    },
+    {
+      "tipo": "error",
+      "titulo": "Lo que no se hace con una mano congelada",
+      "slides": [
+        {
+          "items": [
+            "Frotar o masajear la zona",
+            "Aplicar calor seco en exceso",
+            "Recalentar sin analgesia"
+          ]
+        },
+        {
+          "titulo": "Por qué",
+          "texto": "La extremidad está insensible: el calor seco puede quemarla sin que el paciente lo note. Y el recalentamiento duele muchísimo."
+        }
+      ],
+      "pie": "Lo que sí: quitar la ropa húmeda y ajustada, mantas calientes, líquidos calientes si puede beber y agua circulante a 40 °C. #congelacion",
+      "fuente": { "pagina": 12 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Recalentar según la gravedad",
+      "slides": [
+        {
+          "items": [
+            "Leve: calentamiento externo no invasivo",
+            "Moderada: habitación caliente, mantas, flujo laminar caliente y sueros calientes",
+            "Grave: recalentamiento central activo",
+            "Último recurso: circulación extracorpórea"
+          ]
+        },
+        {
+          "titulo": "Recalentamiento central",
+          "texto": "Lavados con sueros calientes por sonda vesical, tubo de tórax o catéter de diálisis peritoneal."
+        }
+      ],
+      "pie": "Siempre lo primero: sacarlo del frío, cambiar la ropa mojada por mantas calientes y oxígeno con mascarilla con reservorio. #hipotermia #recalentamiento",
+      "fuente": { "pagina": 22 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Pie de trinchera: espasmo y luego rubor",
+      "slides": [
+        {
+          "titulo": "El mecanismo",
+          "texto": "Alternan vasoespasmo arterial y vasodilatación. El daño es endotelial, con estasis y oclusión vascular, sin que el tejido llegue a congelarse."
+        },
+        {
+          "titulo": "La secuencia",
+          "items": [
+            "Primero, frío y entumecido",
+            "A las 24-48 horas, hiperemia con dolor urente y disestesia",
+            "Edema, ampollas, equimosis y úlceras",
+            "Riesgo de celulitis, linfangitis y gangrena"
+          ]
+        }
+      ],
+      "pie": "Congelación y lesión sin congelación son dos mecanismos distintos: hielo frente a daño endotelial. #pietrinchera",
+      "fuente": { "pagina": 10 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Embolia gaseosa: cuatro medidas",
+      "slides": [
+        {
+          "items": [
+            "Oxígeno al 100 % de alto flujo cuanto antes",
+            "Maniobra de Durant: decúbito lateral izquierdo y cabeza baja",
+            "Sueros y, si hay shock, noradrenalina más dobutamina",
+            "Oxígeno hiperbárico en los casos moderados y graves"
+          ]
+        },
+        {
+          "titulo": "Y si hay un catéter central",
+          "texto": "Con la punta en la aurícula derecha se puede aspirar el aire. Sacar 50-100 ml mejora los signos de shock obstructivo."
+        }
+      ],
+      "pie": "La maniobra de Durant atrapa el aire en el ápice de la aurícula derecha, pero su evidencia es escasa: solo es un soporte. #embolismoaereo",
+      "fuente": { "pagina": 34 }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "Arterial o venosa: dos embolias de aire distintas",
+      "slides": [
+        {
+          "titulo": "Arterial",
+          "texto": "En segundos o minutos, clínica neurológica dramática según el territorio: pérdida de conciencia, confusión, síntomas de ictus o convulsiones."
+        },
+        {
+          "titulo": "Venosa",
+          "texto": "Durante o justo después de un procedimiento: disnea, taquipnea, dolor torácico, mareo y sensación de muerte inminente, con taquicardia, hipoxia e hipotensión."
+        }
+      ],
+      "pie": "Causas: catéteres venosos centrales mal manejados, cirugía y el ascenso demasiado rápido en el buceo. #embolismoaereo #buceo",
+      "fuente": { "pagina": 30 }
+    },
+    {
+      "tipo": "numero",
+      "titulo": "Fijar en 24 horas",
+      "slides": [
+        {
+          "titulo": "Embolia grasa",
+          "texto": "No tiene tratamiento específico y las pruebas son inespecíficas. Lo que funciona es prevenirla."
+        },
+        {
+          "titulo": "Cómo",
+          "items": [
+            "Inmovilizar pronto y bien las fracturas",
+            "Fijar los huesos largos en las primeras 24 horas"
+          ]
+        }
+      ],
+      "pie": "Un estudio prospectivo mostró que fijar las fracturas de huesos largos en 24 horas reducía el síndrome de embolia grasa. #emboliagrasa #fracturas",
+      "fuente": { "pagina": 59 }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "caso",
+      "gancho": "Motorista con fractura de pierna. A las 36 horas, se ahoga.",
+      "escenas": [
+        "Varón de 21 años, accidente de moto. Deformidad en la pierna derecha, estable al ingreso.",
+        "A las 36 horas: disnea, confusión y un exantema en la piel."
+      ],
+      "pregunta": "¿Qué sospechas?",
+      "opciones": ["Embolia grasa", "Embolia gaseosa venosa", "Hipotermia moderada"],
+      "c": 0,
+      "explicacion": "Fractura de hueso largo y, a las 24-48 horas, la tríada respiratoria, neurológica y petequial: embolia grasa. No hay tratamiento específico; se previene fijando pronto la fractura.",
+      "fuente": { "pagina": 56 }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "Ni pulso palpable ni respiración. Rescatado de un lago helado.",
+      "escenas": [
+        "Llega gris, cianótico y sin actividad cardiorrespiratoria aparente.",
+        "La temperatura central está muy por debajo de 30 °C."
+      ],
+      "pregunta": "¿Qué haces?",
+      "opciones": ["Certificar la muerte", "Reanimar y recalentar de forma activa", "Esperar a que se caliente solo"],
+      "c": 1,
+      "explicacion": "La hipotermia grave deprime tanto pulso y respiración que simula la muerte. Un hipotérmico no está muerto hasta que está caliente y muerto: se recalienta de forma central activa.",
+      "fuente": { "pagina": 19 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Le retiran la vía central y se desploma",
+      "escenas": [
+        "Paciente sentado al que retiran un catéter venoso central.",
+        "Bruscamente: disnea, dolor torácico e hipotensión."
+      ],
+      "pregunta": "¿Cuál es la primera medida?",
+      "opciones": ["TC craneal urgente", "Oxígeno al 100 % y decúbito lateral izquierdo", "Analítica con biomarcadores"],
+      "c": 1,
+      "explicacion": "Sospecha de embolia gaseosa venosa: oxígeno al 100 % de alto flujo cuanto antes y maniobra de Durant como soporte. No hay biomarcador útil y la TC es poco sensible.",
+      "fuente": { "pagina": 35 }
+    },
+    {
+      "tipo": "mito",
+      "gancho": "Una mano helada se arregla frotándola fuerte",
+      "escenas": [
+        "Montañero con los dedos duros, pálidos y entumecidos.",
+        "Un compañero se los frota y le acerca una estufa."
+      ],
+      "pregunta": "¿Qué es lo correcto?",
+      "opciones": ["Frotar y calor seco", "Agua circulante a 40 °C y analgesia", "Nieve sobre la piel"],
+      "c": 1,
+      "explicacion": "No se frota ni se masajea, y el calor seco puede quemar una piel insensible. Agua circulante a 40 °C hasta que vuelva el color, con analgesia porque el recalentamiento duele mucho.",
+      "fuente": { "pagina": 11 }
+    }
+  ]
+}

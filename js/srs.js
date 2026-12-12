@@ -27,6 +27,33 @@ export function cardsFor(cls, testAnswers = {}, pastFails = {}) {
   return [...fails, ...glos, ...cortas];
 }
 
+/** Texto plano de un post del feed (para el dorso de su tarjeta). */
+export function postSummary(p) {
+  return p.slides
+    .map((s) => [s.texto, ...(s.items ?? []), ...(s.tabla ? s.tabla.filas.map((r) => r.join(": ")) : [])].filter(Boolean).join(" · "))
+    .join(" · ")
+    .replace(/\*\*/g, "");
+}
+
+/** Tarjetas que salen del feed: reels fallados y posts que el alumno guardó. */
+export function socialCards(cls, feed, reelAnswers = {}, saved = {}) {
+  if (!feed) return [];
+  const base = { cid: cls.id, tag: `${cls.tema} · ${cls.titulo}` };
+  const reels = Object.entries(reelAnswers)
+    .filter(([i, a]) => feed.reels[i] && a !== feed.reels[i].c)
+    .map(([i]) => {
+      const r = feed.reels[i];
+      return { ...base, id: `${cls.id}:r:${i}`, kind: "Reel fallado", front: `${r.gancho} ${r.pregunta}`, back: r.opciones[r.c], extra: r.explicacion };
+    });
+  const posts = Object.keys(saved)
+    .filter((i) => feed.posts[i])
+    .map((i) => {
+      const p = feed.posts[i];
+      return { ...base, id: `${cls.id}:p:${i}`, kind: "Post guardado", front: `Recuerda: ${p.titulo}`, back: postSummary(p) };
+    });
+  return [...reels, ...posts];
+}
+
 const shuffled = (arr) => {
   const a = [...arr];
   for (let i = a.length - 1; i > 0; i--) {

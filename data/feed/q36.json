@@ -1,0 +1,288 @@
+{
+  "id": "q36",
+  "emoji": "🛡️",
+  "bio": "Riesgos del quirófano, de Semmelweis a Halsted, bisturí monopolar y bipolar, eventos adversos y por qué el error es del sistema.",
+  "historias": [
+    {
+      "titulo": "El quirófano es un lugar peligroso",
+      "texto": "Oxígeno, gases anestésicos, electricidad, bisturí eléctrico que puede quemar o provocar una explosión, láser y radiación ionizante. Y suelos mojados y cables.",
+      "fuente": { "pagina": 2 }
+    },
+    {
+      "titulo": "Lavarse las manos lo cambió todo",
+      "dato": "< 2 %",
+      "texto": "Semmelweis (1847) vio más fiebre puerperal en las salas de médicos que hacían autopsias. Con lavado de manos, la mortalidad cayó del 18-20 % a menos del 2 %.",
+      "fuente": { "pagina": 7 }
+    },
+    {
+      "titulo": "Antisepsia no es asepsia",
+      "texto": "La antisepsia destruye los gérmenes. La asepsia busca que no los haya: material estéril, autoclave, guantes, mascarilla y salas limpias.",
+      "fuente": { "pagina": 10 }
+    },
+    {
+      "titulo": "Uno de cada diez",
+      "dato": "1 de 10",
+      "texto": "Según la OMS, hasta uno de cada diez pacientes hospitalizados en países desarrollados sufre un evento adverso. Alrededor de la mitad son evitables.",
+      "fuente": { "pagina": 19 }
+    },
+    {
+      "titulo": "El bipolar no necesita placa",
+      "texto": "En el bipolar la corriente pasa solo entre las dos puntas de la pinza, sin recorrer el cuerpo. Mucho más seguro: ideal en neurocirugía y ORL.",
+      "fuente": { "pagina": 13 }
+    },
+    {
+      "titulo": "No buscar culpable",
+      "texto": "Ante un error, la reacción habitual es buscar un culpable. Lo útil es identificar los factores que lo causaron y comunicarlo para prevenir el siguiente.",
+      "fuente": { "pagina": 16 }
+    },
+    {
+      "titulo": "El informe que lo empezó todo",
+      "dato": "1999",
+      "texto": "To Err is Human, del Instituto de Medicina de EE. UU., mostró que una parte importante de los eventos adversos hospitalarios ocurría en el contexto quirúrgico.",
+      "fuente": { "pagina": 21 }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "lista",
+      "titulo": "Riesgos del paciente en quirófano",
+      "slides": [
+        {
+          "titulo": "Por estar ahí",
+          "items": [
+            "Colocación: lesiones nerviosas por compresión o elongación, decúbitos",
+            "Vías: infección y extravasación",
+            "Infección nosocomial e hipotermia",
+            "Errores de identificación y de lateralidad"
+          ]
+        },
+        {
+          "titulo": "Por la anestesia y la cirugía",
+          "items": [
+            "Vía aérea difícil, broncoaspiración, atelectasia, hipoxemia",
+            "Hipotensión y arritmias",
+            "Hemorragia, infección del sitio quirúrgico, daño inadvertido"
+          ]
+        }
+      ],
+      "pie": "Para los errores de identificación y lateralidad la herramienta es el checklist de seguridad quirúrgica. #seguridadpaciente",
+      "fuente": { "pagina": 3 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Bisturí monopolar frente a bipolar",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["", "Monopolar", "Bipolar"],
+            "filas": [
+              ["Recorrido", "Atraviesa el cuerpo", "Solo entre las dos puntas"],
+              ["Placa neutra", "Sí: muslo, glúteo o espalda", "No"],
+              ["Seguridad", "Menor", "Mucho mayor"],
+              ["Uso típico", "General", "Neurocirugía, ORL"]
+            ]
+          }
+        },
+        {
+          "titulo": "Coagular o cortar",
+          "texto": "Coagulación: onda pulsada de alto voltaje, con arcos y dispersión del calor, más riesgo de quemar tejido vecino. Corte: onda continua de bajo voltaje, menos dispersión y menos daño."
+        }
+      ],
+      "pie": "En el monopolar el paciente forma parte del circuito: la corriente sale del lápiz y vuelve al generador por la placa. #electrobisturi",
+      "fuente": { "pagina": 12 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "De la antisepsia a la asepsia en cinco nombres",
+      "slides": [
+        {
+          "items": [
+            "Semmelweis (1847): lavado de manos, antisepsia empírica",
+            "Pasteur (1860s): teoría microbiana",
+            "Lister (1865-70): antisepsia con fenol",
+            "Bergmann y Schimmelbusch: esterilización por vapor",
+            "Halsted (1890): guantes de goma"
+          ]
+        },
+        {
+          "titulo": "Y uno más",
+          "texto": "Mikulicz-Radecki introdujo la mascarilla quirúrgica en 1897 y estandarizó el lavado de manos y la colocación de bata y guantes."
+        }
+      ],
+      "pie": "Antes del siglo XIX la mortalidad de una amputación podía superar el 50 %. La infección se atribuía a los miasmas. #historiadelacirugia #asepsia",
+      "fuente": { "pagina": 11 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Efecto adverso, error y negligencia no son lo mismo",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["Término", "Qué es"],
+            "filas": [
+              ["Efecto adverso", "Daño no intencionado por la atención, no por la enfermedad"],
+              ["Error médico", "Fallo en diagnóstico, indicación o ejecución"],
+              ["EA prevenible", "Efecto adverso atribuible a un error"],
+              ["Negligencia", "EA por error con tipificación legal de descuido"]
+            ]
+          }
+        },
+        {
+          "titulo": "Ejemplos quirúrgicos de efecto adverso",
+          "texto": "Complicaciones técnicas, infección del sitio quirúrgico, dehiscencia de sutura, perforación intestinal, íleo y hemorragia postoperatoria."
+        }
+      ],
+      "pie": "Un efecto adverso no implica error. Alrededor de la mitad podría encuadrarse como error médico. #eventosadversos",
+      "fuente": { "pagina": 22 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Por qué ocurren los errores: cuatro grupos de factores",
+      "slides": [
+        {
+          "items": [
+            "Humanos: falta de experiencia, cansancio, comunicación, distracciones",
+            "Organizativos: entorno inadecuado, sin protocolos, sobrecarga",
+            "Técnicos: fallos de equipos, historia clínica confusa, prescripción",
+            "Del paciente: información incompleta, comorbilidad, no adherencia"
+          ]
+        }
+      ],
+      "pie": "La mayoría de los errores médicos son prevenibles si se identifican sus causas y se introducen estrategias adecuadas. #seguridadpaciente",
+      "fuente": { "pagina": 18 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Riesgos para el personal del quirófano",
+      "slides": [
+        {
+          "titulo": "Biológicos",
+          "items": [
+            "Sangre y fluidos: accidentes cortopunzantes",
+            "Aerosoles y salpicaduras",
+            "Hepatitis B y C, VIH: muy bajo riesgo con profilaxis postexposición"
+          ]
+        },
+        {
+          "titulo": "Químicos y físicos",
+          "items": [
+            "Anestésicos inhalatorios fuera del circuito",
+            "Desinfectantes irritantes y humo quirúrgico",
+            "Radiación ionizante, ruido y fatiga postural",
+            "Riesgo eléctrico y caídas"
+          ]
+        }
+      ],
+      "pie": "El quirófano no es peligroso solo para el paciente. #saludlaboral #quirofano",
+      "fuente": { "pagina": 4 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "La lista de verificación de la OMS en tres tiempos",
+      "slides": [
+        {
+          "titulo": "Entrada",
+          "texto": "Verificación del equipo, la anestesia y el consentimiento."
+        },
+        {
+          "titulo": "Pausa quirúrgica (time-out)",
+          "texto": "Antes de cortar: confirmar procedimiento, sitio y equipo."
+        },
+        {
+          "titulo": "Salida",
+          "texto": "Recuento de material, muestras y plan postoperatorio."
+        }
+      ],
+      "pie": "Previene los never events: paciente equivocado, lado equivocado, material olvidado y errores de tiempo en el antibiótico profiláctico. #checklist #oms",
+      "fuente": { "pagina": 24 }
+    },
+    {
+      "tipo": "error",
+      "titulo": "El error de buscar un culpable",
+      "slides": [
+        {
+          "titulo": "El error",
+          "texto": "Ante un fallo, señalar a una persona. El personal sanitario está muy cualificado; no se trata de malas personas, sino de hacer el sistema más seguro."
+        },
+        {
+          "titulo": "Lo que sí funciona",
+          "items": [
+            "Formación continua",
+            "Protocolos, listas de verificación y procesos estándar",
+            "Cultura de seguridad: comunicar errores sin miedo",
+            "Uso seguro de la tecnología y trabajo en equipo"
+          ]
+        }
+      ],
+      "pie": "Si el personal teme comunicar sus errores, nadie aprende de ellos. #culturadeseguridad",
+      "fuente": { "pagina": 23 }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "trampa",
+      "gancho": "Coagular junto a un nervio craneal. ¿Qué bisturí?",
+      "escenas": [
+        "Neurocirugía. Hay que coagular un vaso pequeño muy cerca de un nervio.",
+        "En la mesa hay un bisturí monopolar y una pinza bipolar."
+      ],
+      "pregunta": "¿Cuál es el más adecuado?",
+      "opciones": ["Monopolar en coagulación", "Bipolar", "Monopolar en corte"],
+      "c": 1,
+      "explicacion": "En el bipolar la corriente pasa solo entre las dos puntas y no recorre el cuerpo ni necesita placa. Es mucho más seguro, y por eso es el de neurocirugía y ORL.",
+      "fuente": { "pagina": 13 }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "Monopolar: ¿qué modo quema más el tejido vecino?",
+      "escenas": [
+        "Disección con bisturí monopolar cerca del intestino.",
+        "Puedes usar el modo corte o el modo coagulación."
+      ],
+      "pregunta": "¿Cuál tiene más riesgo de quemadura en tejidos cercanos?",
+      "opciones": ["Corte", "Coagulación", "Los dos igual"],
+      "c": 1,
+      "explicacion": "La coagulación usa una onda pulsada de alto voltaje que produce arcos eléctricos y dispersa el calor. El corte, onda continua de bajo voltaje, dispersa menos.",
+      "fuente": { "pagina": 12 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Perforación tras una colonoscopia bien hecha.",
+      "escenas": [
+        "Colonoscopia diagnóstica indicada correctamente y con técnica adecuada.",
+        "A las pocas horas, dolor abdominal: perforación de colon."
+      ],
+      "pregunta": "¿Cómo se clasifica?",
+      "opciones": ["Negligencia", "Efecto adverso, no necesariamente por error", "Evolución natural de su enfermedad"],
+      "c": 1,
+      "explicacion": "Es un daño no intencionado derivado de la atención, no de la enfermedad: un efecto adverso. Solo sería prevenible si se debiera a un error, y negligencia si además hubiera descuido con tipificación legal.",
+      "fuente": { "pagina": 22 }
+    },
+    {
+      "tipo": "mito",
+      "gancho": "Lister introdujo los guantes de goma.",
+      "escenas": [
+        "Pregunta de repaso: historia de la asepsia.",
+        "Un compañero asegura que los guantes son de Lister."
+      ],
+      "pregunta": "¿Qué aportó en realidad Lister?",
+      "opciones": ["Los guantes de goma", "El autoclave", "La antisepsia con fenol", "La mascarilla"],
+      "c": 2,
+      "explicacion": "Lister, inspirado en Pasteur, usó ácido carbólico (fenol) en heridas, instrumentos, manos y el ambiente del quirófano. Los guantes son de Halsted, el autoclave de Bergmann y la mascarilla de Mikulicz.",
+      "fuente": { "pagina": 9 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Un error de dosis tras 24 horas de guardia.",
+      "escenas": [
+        "Un residente, al final de una guardia con muchos ingresos, prescribe una dosis equivocada.",
+        "La enfermera lo detecta antes de administrarla."
+      ],
+      "pregunta": "¿Qué es lo más útil ahora?",
+      "opciones": ["Sancionar al residente", "Ocultarlo, no llegó al paciente", "Comunicarlo y analizar los factores que lo causaron"],
+      "c": 2,
+      "explicacion": "Cansancio y carga de trabajo son factores humanos y organizativos. Los errores deben comunicarse a la organización para estudiarlos y prevenirlos, no para buscar culpables.",
+      "fuente": { "pagina": 17 }
+    }
+  ]
+}

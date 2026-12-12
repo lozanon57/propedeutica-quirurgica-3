@@ -1,0 +1,348 @@
+{
+  "id": "q09",
+  "emoji": "⚡",
+  "bio": "Lo que hace todo el cuerpo tras una cirugía o un trauma: hormonas de estrés, SIRS y CARS, catabolismo y sueros del primer día.",
+  "historias": [
+    {
+      "titulo": "La herida es un órgano endocrino",
+      "texto": "El tejido lesionado libera DAMP que detectan macrófagos y células dendríticas. Salen IL-1, IL-6 y TNF-alfa, con efecto local y en todo el cuerpo.",
+      "fuente": {
+        "pagina": 4
+      }
+    },
+    {
+      "titulo": "De qué depende la intensidad",
+      "texto": "De tres cosas: la severidad de la agresión, el estado general del paciente, con su edad, nutrición y enfermedades, y la aparición de complicaciones.",
+      "fuente": {
+        "pagina": 2
+      }
+    },
+    {
+      "titulo": "La IL-6 habla con el hígado",
+      "texto": "Estimula la respuesta de fase aguda: suben la PCR y el fibrinógeno, bajan la albúmina y la transferrina.",
+      "fuente": {
+        "pagina": 6
+      }
+    },
+    {
+      "titulo": "La inflamación no se apaga sola",
+      "texto": "No termina por agotamiento, sino por resolución activa: lipoxinas y resolvinas, IL-10, apoptosis de neutrófilos y macrófagos que pasan de M1 a M2.",
+      "fuente": {
+        "pagina": 10
+      }
+    },
+    {
+      "titulo": "Lo que se pierde en un día",
+      "dato": "2.400 ml",
+      "texto": "Un adulto pierde unos 1.200 ml de orina, 200 ml en heces y 1.000 ml por perspiración insensible. El aporte básico de las primeras 24 horas busca reponerlo.",
+      "fuente": {
+        "pagina": 17
+      }
+    },
+    {
+      "titulo": "Menos incisión, menos respuesta",
+      "texto": "La cirugía abierta da una inflamación sistémica fuerte, con IL-6, PCR y cortisol altos. La laparoscópica y la robótica, menor, y la recuperación es más rápida.",
+      "fuente": {
+        "pagina": 16
+      }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "comparacion",
+      "titulo": "Dos ejes hormonales que se encienden con el dolor",
+      "slides": [
+        {
+          "tabla": {
+            "cols": [
+              "",
+              "Simpático-adreno-medular",
+              "Hipotálamo-hipófiso-adrenal"
+            ],
+            "filas": [
+              [
+                "Hormonas",
+                "Adrenalina, noradrenalina",
+                "ACTH, cortisol, ADH"
+              ],
+              [
+                "Efecto visible",
+                "Taquicardia, sube la PA",
+                "Respuesta metabólica"
+              ],
+              [
+                "Además",
+                "Renina-angiotensina: oliguria",
+                "Modula inflamación e inmunidad"
+              ]
+            ]
+          }
+        },
+        {
+          "titulo": "Resultado común",
+          "texto": "Catecolaminas y cortisol suben el glucagón y bajan la insulina: aparece hiperglucemia por glucogenólisis y neoglucogénesis."
+        }
+      ],
+      "pie": "La oliguria del postoperatorio inmediato no siempre es hipovolemia: también es aldosterona y ADH reteniendo agua y sodio. #estresquirurgico",
+      "fuente": {
+        "pagina": 5
+      }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Respuesta metabólica en cinco cambios",
+      "slides": [
+        {
+          "items": [
+            "Hiperglucemia con resistencia periférica a la glucosa",
+            "Catabolismo de proteína muscular",
+            "Lipólisis: cuerpos cetónicos como combustible",
+            "Hipoalbuminemia",
+            "Retención de sodio y agua por aldosterona y ADH"
+          ]
+        },
+        {
+          "titulo": "Por qué baja la albúmina",
+          "texto": "Se escapa al sitio quirúrgico por el aumento de la permeabilidad vascular y entra en las células para la proliferación y la matriz extracelular."
+        }
+      ],
+      "pie": "Todo apunta a lo mismo: movilizar sustrato energético y conservar volumen para superar la agresión. #metabolismo",
+      "fuente": {
+        "pagina": 7
+      }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Las tres fases tras la agresión",
+      "slides": [
+        {
+          "tabla": {
+            "cols": [
+              "Fase",
+              "Cuándo",
+              "Cómo está el paciente"
+            ],
+            "filas": [
+              [
+                "Agresión",
+                "Días 1-3",
+                "Postrado, oligúrico, íleo"
+              ],
+              [
+                "Catabólica",
+                "Días 4-8",
+                "Se interesa, vuelve el apetito"
+              ],
+              [
+                "Anabólica",
+                "3-4 semanas",
+                "Gana masa, persiste la fatiga"
+              ]
+            ]
+          }
+        },
+        {
+          "titulo": "La clave de cada una",
+          "texto": "La primera preserva órganos vitales. La segunda inicia la reparación y aumenta la diuresis. La tercera normaliza las hormonas y vuelve el balance nitrogenado positivo."
+        }
+      ],
+      "pie": "Si en el día 5 el paciente pide comer y orina más, va por buen camino: la fase de agresión ha terminado. #postoperatorio",
+      "fuente": {
+        "pagina": 9
+      }
+    },
+    {
+      "tipo": "numero",
+      "titulo": "Dos criterios bastan para hablar de SIRS",
+      "slides": [
+        {
+          "titulo": "Criterios",
+          "items": [
+            "Temperatura > 38 °C o < 36 °C",
+            "Frecuencia cardiaca > 90 lpm",
+            "Frecuencia respiratoria > 20 rpm o PaCO2 < 32 mmHg",
+            "Leucocitos > 12.000 o < 4.000/mm³, o > 10 % inmaduros"
+          ]
+        },
+        {
+          "texto": "Al principio puede ser adaptativo. Si es excesivo o desregulado, daña el endotelio, altera la microcirculación y lleva a disfunción orgánica."
+        }
+      ],
+      "pie": "Ojo a los criterios que van en los dos sentidos: hipotermia y leucopenia también cuentan. #sirs",
+      "fuente": {
+        "pagina": 11
+      }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "CARS: el freno que puede pasarse",
+      "slides": [
+        {
+          "titulo": "Qué es",
+          "texto": "La respuesta antiinflamatoria compensadora que sigue al SIRS para limitar una inflamación excesiva."
+        },
+        {
+          "titulo": "Cómo actúa",
+          "items": [
+            "Citoquinas antiinflamatorias: IL-4 e IL-10",
+            "Menos inmunidad celular",
+            "Desplazamiento de Th1 a Th2"
+          ]
+        }
+      ],
+      "pie": "Ese descenso de la inmunidad celular ayuda a entender por qué el postoperatorio es terreno fértil para infecciones. #cars #inmunidad",
+      "fuente": {
+        "pagina": 12
+      }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "La anestesia también frena el estrés",
+      "slides": [
+        {
+          "titulo": "General",
+          "texto": "Atenúa la respuesta neuroendocrina, pero no la elimina. En la intubación y la incisión aún puede haber un pico de catecolaminas."
+        },
+        {
+          "titulo": "Regional",
+          "texto": "Epidural, raquídea o bloqueos cortan la transmisión del dolor desde la zona operada. Inhiben mejor la respuesta simpática y endocrina."
+        },
+        {
+          "titulo": "Lo que se gana",
+          "items": [
+            "Menos hiperglucemia",
+            "Menos catabolismo proteico",
+            "Mejor función pulmonar y motilidad intestinal"
+          ]
+        }
+      ],
+      "pie": "La epidural continua en cirugía abdominal mayor libera menos catecolaminas y cortisol que la anestesia general sola. #anestesia #eras",
+      "fuente": {
+        "pagina": 14
+      }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Los sueros del primer día, en un adulto de 70 kg",
+      "slides": [
+        {
+          "titulo": "Aporte básico en 24 horas",
+          "items": [
+            "1.500 ml de glucosado al 5 %: 75 g de glucosa",
+            "1.000 ml de salino: 154 mEq de sodio",
+            "Potasio: 10 mEq por cada 500 ml, 50 mEq en total"
+          ]
+        },
+        {
+          "titulo": "Si el ayuno se alarga",
+          "texto": "Si se prevé ayuno de 7 días o más, aminoácidos para el balance nitrogenado. Si es aún más prolongado, nutrición parenteral total."
+        }
+      ],
+      "pie": "Y lo que más ayuda no va por la vía: tolerancia oral o enteral y movilización lo antes posible. #fluidoterapia",
+      "fuente": {
+        "pagina": 17
+      }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Qué combina la recuperación mejorada",
+      "slides": [
+        {
+          "items": [
+            "Anestesia regional",
+            "Analgesia multimodal: AINE, paracetamol, opioides, bloqueos",
+            "Reducción del ayuno"
+          ]
+        },
+        {
+          "titulo": "Para qué",
+          "texto": "Controlar el estrés quirúrgico reduce hiperglucemia, inmunosupresión e infecciones, disminuye el catabolismo y favorece la cicatrización."
+        }
+      ],
+      "pie": "Los protocolos ERAS son la aplicación práctica de toda esta fisiopatología. #eras #recuperacion",
+      "fuente": {
+        "pagina": 15
+      }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "caso",
+      "gancho": "Primer día tras una colectomía abierta. Orina poco.",
+      "escenas": [
+        "Varón de 65 años, 24 horas después de la cirugía.",
+        "Taquicárdico, con íleo y diuresis escasa.",
+        "Glucemia alta sin ser diabético."
+      ],
+      "pregunta": "¿En qué fase de la respuesta a la agresión está?",
+      "opciones": [
+        "Fase de agresión",
+        "Fase catabólica",
+        "Fase anabólica"
+      ],
+      "c": 0,
+      "explicacion": "La fase de agresión, días 1-3, preserva órganos vitales: vasoconstricción periférica, taquicardia, oliguria, atonía intestinal, retención de agua y sodio e hiperglucemia.",
+      "fuente": {
+        "pagina": 8
+      }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "Albúmina baja al tercer día. ¿Desnutrición?",
+      "escenas": [
+        "Paciente bien nutrido antes de una cirugía mayor.",
+        "A las 72 horas, la albúmina ha caído."
+      ],
+      "pregunta": "¿Qué lo explica mejor?",
+      "opciones": [
+        "Desnutrición aguda",
+        "Respuesta a la agresión: fase aguda y extravasación",
+        "Fallo hepático"
+      ],
+      "c": 1,
+      "explicacion": "La IL-6 baja la síntesis de albúmina en la respuesta de fase aguda, y la albúmina se extravasa al sitio quirúrgico por el aumento de la permeabilidad. No hace falta desnutrición.",
+      "fuente": {
+        "pagina": 7
+      }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Fiebre, taquicardia y taquipnea tras una peritonitis.",
+      "escenas": [
+        "Temperatura de 38,6 °C.",
+        "Frecuencia cardiaca de 110 lpm.",
+        "Leucocitos normales."
+      ],
+      "pregunta": "¿Cumple criterios de SIRS?",
+      "opciones": [
+        "No, los leucocitos son normales",
+        "Sí, basta con dos criterios",
+        "Solo si hay hemocultivos positivos"
+      ],
+      "c": 1,
+      "explicacion": "El SIRS exige 2 o más criterios: temperatura > 38 °C y frecuencia cardiaca > 90 lpm ya los cumplen. No hace falta alterar los leucocitos ni demostrar infección.",
+      "fuente": {
+        "pagina": 11
+      }
+    },
+    {
+      "tipo": "mito",
+      "gancho": "Con anestesia general el cuerpo no se entera de la cirugía.",
+      "escenas": [
+        "Paciente dormido, sin movimientos.",
+        "En la incisión, la frecuencia cardiaca y la PA suben."
+      ],
+      "pregunta": "¿Qué está pasando?",
+      "opciones": [
+        "Un fallo del anestésico",
+        "Pico de catecolaminas que la general no suprime del todo",
+        "Reacción alérgica"
+      ],
+      "c": 1,
+      "explicacion": "La anestesia general atenúa pero no elimina la respuesta neuroendocrina: en la intubación y la incisión aún puede haber un pico de catecolaminas. La regional bloquea mejor la nocicepción.",
+      "fuente": {
+        "pagina": 14
+      }
+    }
+  ]
+}

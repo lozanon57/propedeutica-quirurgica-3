@@ -1,0 +1,265 @@
+{
+  "id": "q24",
+  "emoji": "⚡",
+  "bio": "Epineuro, perineuro y endoneuro; Seddon y Sunderland; lo que se regenera solo y lo que necesita quirófano.",
+  "historias": [
+    {
+      "titulo": "Todo lo que queda fuera del SNC",
+      "texto": "El sistema nervioso periférico son los nervios y ganglios que comunican el sistema nervioso central con los órganos diana: 12 pares craneales y 31 pares espinales.",
+      "fuente": { "pagina": 5 }
+    },
+    {
+      "titulo": "Un fascículo, muchas fibras",
+      "texto": "Cada fascículo puede contener a la vez fibras motoras, sensitivas y simpáticas. Por eso una lesión parcial da déficits mezclados.",
+      "fuente": { "pagina": 12 }
+    },
+    {
+      "titulo": "Neuroapraxia: se va la mielina, queda el axón",
+      "texto": "Se lesionan las vainas de mielina pero no el axón. La conducción se interrumpe y se recupera rápido, en las semanas siguientes.",
+      "fuente": { "pagina": 23 }
+    },
+    {
+      "titulo": "La velocidad del nervio",
+      "dato": "1 mm/día",
+      "texto": "En la axonotmesis el nervio regenera a 1 mm al día. Cuanto más lejos esté la lesión del músculo diana, más tardará en recuperarse.",
+      "fuente": { "pagina": 24 }
+    },
+    {
+      "titulo": "El reloj de la placa motora",
+      "dato": "12-18 meses",
+      "texto": "En la neurotmesis hay que operar antes de 12-18 meses: después desaparecen los receptores de la placa neuromuscular.",
+      "fuente": { "pagina": 26 }
+    },
+    {
+      "titulo": "Túnel del carpo: casi todos mejoran",
+      "texto": "Con la cirugía, prácticamente todos los pacientes con síndrome del túnel carpiano experimentan una mejoría muy satisfactoria.",
+      "fuente": { "pagina": 44 }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "comparacion",
+      "titulo": "Tres envolturas del nervio",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["Capa", "Qué rodea"],
+            "filas": [
+              ["Epineuro", "Agrupa y protege los grupos fasciculares"],
+              ["Perineuro", "Cada fascículo"],
+              ["Endoneuro", "Cada fibra nerviosa, mielínica o amielínica"]
+            ]
+          }
+        },
+        {
+          "titulo": "Un detalle útil",
+          "texto": "Dentro del epineuro, de tejido areolar laxo, el tronco nervioso tiene una movilidad considerable. La proporción de tejido nervioso y conectivo varía según el nervio y la zona."
+        }
+      ],
+      "pie": "De fuera a dentro: epi, peri, endo. La Sunderland se entiende sabiendo qué capa se rompe. #nerviperiferico #histologia",
+      "fuente": { "pagina": 17 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Clasificación de Seddon",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["Tipo", "Qué se lesiona", "Recuperación"],
+            "filas": [
+              ["Neuroapraxia", "Mielina, sin daño del axón", "Rápida, en semanas"],
+              ["Axonotmesis", "Axón y mielina; conectivo intacto", "Sin cirugía, 1 mm/día"],
+              ["Neurotmesis", "Interrupción anatómica completa", "No sin cirugía"]
+            ]
+          }
+        },
+        {
+          "titulo": "Lo que decide",
+          "texto": "Si las estructuras conjuntivas siguen intactas, el axón tiene un camino por el que volver a crecer. Si el nervio está seccionado, ese camino hay que reconstruirlo."
+        }
+      ],
+      "pie": "La pregunta clave en cada tipo es si se recupera sola o necesita quirófano. #seddon #lesionnerviosa",
+      "fuente": { "pagina": 22 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Degeneración walleriana",
+      "slides": [
+        {
+          "texto": "Es la destrucción del axón y de su vaina de mielina tras una lesión del axón o del soma neuronal."
+        },
+        {
+          "titulo": "Dónde aparece",
+          "texto": "En la axonotmesis, aunque el nervio conserve su continuidad, se producen degeneración walleriana y regeneración en el segmento distal."
+        }
+      ],
+      "pie": "Distal a la lesión, el axón degenera; después, regenera desde arriba a 1 mm al día. #walleriana",
+      "fuente": { "pagina": 25 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Sunderland: la axonotmesis en tres grados",
+      "slides": [
+        {
+          "titulo": "Sunderland va de I a VI",
+          "texto": "Dividió la axonotmesis de Seddon en tres grados, del II al IV."
+        },
+        {
+          "items": [
+            "Tipo II: favorable; depende de la distancia a recorrer a 1 mm/día",
+            "Tipo III: se rompe el endoneuro; puede quedar incompleta por fibrosis",
+            "Tipo IV: degeneración retrógrada y más fibrosis; recuperación muy pobre"
+          ]
+        }
+      ],
+      "pie": "Cuanto más profunda la rotura de las envolturas, más fibrosis interfascicular y peor pronóstico. #sunderland",
+      "fuente": { "pagina": 27 }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "Neuroma en continuidad o en el muñón",
+      "slides": [
+        {
+          "texto": "Un neuroma es la regeneración descontrolada e ineficaz del tejido nervioso donde el nervio se ha lesionado, por un traumatismo o una sección iatrogénica."
+        },
+        {
+          "items": [
+            "Sección parcial: neuroma en continuidad",
+            "Sección completa: neuroma en el muñón proximal"
+          ]
+        }
+      ],
+      "pie": "El axón intenta crecer, pero sin guía forma un ovillo. #neuroma",
+      "fuente": { "pagina": 33 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Técnicas quirúrgicas del nervio periférico",
+      "slides": [
+        {
+          "items": [
+            "Liberación y transposición",
+            "Neurólisis, externa e interna",
+            "Sutura nerviosa, epineural o fascicular",
+            "Injertos nerviosos y tubulaciones de vena",
+            "Anastomosis cruzadas"
+          ]
+        }
+      ],
+      "pie": "La sutura puede unir el epineuro o los fascículos uno a uno. #microcirugia #cirugiaplastica",
+      "fuente": { "pagina": 34 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Parálisis facial central frente a periférica",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["", "Central", "Periférica"],
+            "filas": [
+              ["Dónde está la lesión", "En el cerebro", "En el nervio facial"],
+              ["Qué se afecta", "Solo la mitad inferior de la cara", "Toda la hemicara"],
+              ["Ceja y ojo", "Los mueve", "No puede levantar ni cerrar"]
+            ]
+          }
+        },
+        {
+          "titulo": "Pronóstico",
+          "texto": "La periférica es relativamente frecuente y, en general, va bien con tratamiento conservador. En algunos casos queda una paresia o una parálisis completa."
+        }
+      ],
+      "pie": "Pide que cierre el ojo y levante la ceja: si puede, piensa en una causa central. #paralisisfacial",
+      "fuente": { "pagina": 48 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Túnel del carpo: un mediano atrapado",
+      "slides": [
+        {
+          "titulo": "Qué pasa",
+          "texto": "Cualquier causa que aumente la presión dentro del túnel carpiano puede lesionar el nervio mediano."
+        },
+        {
+          "titulo": "Tratamiento",
+          "items": [
+            "Leve: inmovilizar la muñeca o infiltrar corticoides",
+            "Avanzado: cirugía, liberando el nervio"
+          ]
+        }
+      ],
+      "pie": "Es el síndrome compresivo de referencia del nervio periférico. #tunelcarpiano #mediano",
+      "fuente": { "pagina": 44 }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "caso",
+      "gancho": "Se durmió con el brazo colgando del sofá.",
+      "escenas": [
+        "Varón de 30 años, despierta sin poder extender la muñeca.",
+        "No hay herida. El nervio está en continuidad.",
+        "En pocas semanas recupera la fuerza por completo."
+      ],
+      "pregunta": "¿Qué tipo de lesión de Seddon encaja mejor?",
+      "opciones": [
+        "Neuroapraxia",
+        "Axonotmesis",
+        "Neurotmesis"
+      ],
+      "c": 0,
+      "explicacion": "Recuperación rápida, en semanas, sin daño del axón: neuroapraxia. Se afecta la mielina y se interrumpe la conducción, pero el axón está intacto.",
+      "fuente": { "pagina": 23 }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "Nervio en continuidad tras una fractura. ¿Hay que operar?",
+      "escenas": [
+        "Fractura con lesión nerviosa por estiramiento. El nervio no está seccionado.",
+        "Los axones han degenerado, pero el tejido conjuntivo está intacto."
+      ],
+      "pregunta": "¿Qué se espera según la clase?",
+      "opciones": [
+        "Que no se recupere sin sutura",
+        "Regeneración sin cirugía, a 1 mm al día",
+        "Recuperación en horas"
+      ],
+      "c": 1,
+      "explicacion": "Axonotmesis: el conectivo intacto guía la regeneración, que es completa y sin cirugía a 1 mm/día. Sunderland afina el pronóstico: el tipo IV se recupera muy mal.",
+      "fuente": { "pagina": 24 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Corte con un cristal en la muñeca. Pasa un año y medio.",
+      "escenas": [
+        "Sección completa del nervio, no reparada en su momento.",
+        "Consulta 20 meses después por debilidad persistente."
+      ],
+      "pregunta": "¿Qué problema tiene reparar ahora el nervio?",
+      "opciones": [
+        "Ninguno: el nervio regenera siempre",
+        "Pasados 12-18 meses desaparecen los receptores de la placa motora",
+        "Solo que la cicatriz es más dura"
+      ],
+      "c": 1,
+      "explicacion": "Neurotmesis: sin cirugía no hay recuperación y hay que intervenir antes de 12-18 meses. Después desaparecen los receptores de la placa neuromuscular.",
+      "fuente": { "pagina": 26 }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "No sonríe por un lado, pero cierra bien el ojo.",
+      "escenas": [
+        "Mujer de 68 años con la comisura bucal derecha caída.",
+        "Levanta las dos cejas y cierra ambos ojos sin problema."
+      ],
+      "pregunta": "¿Dónde está la lesión?",
+      "opciones": [
+        "En el nervio facial periférico",
+        "A nivel cerebral: parálisis facial central",
+        "En el nervio trigémino"
+      ],
+      "c": 1,
+      "explicacion": "La parálisis facial central solo afecta a la mitad inferior de la cara: no cuesta cerrar el ojo ni levantar la ceja. La periférica afecta a toda la hemicara.",
+      "fuente": { "pagina": 48 }
+    }
+  ]
+}

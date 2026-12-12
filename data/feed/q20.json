@@ -1,0 +1,277 @@
+{
+  "id": "q20",
+  "emoji": "🔪",
+  "bio": "Arma blanca, arma de fuego y asta de toro: trayectorias, orificios y cuándo hay que operar sin esperar a nada más.",
+  "historias": [
+    {
+      "titulo": "La más frecuente en nuestro medio",
+      "texto": "El arma blanca es la causa de traumatismo penetrante más frecuente aquí. Puede haber varias heridas y asociar trauma cerrado: explora al paciente entero.",
+      "fuente": { "pagina": 3 }
+    },
+    {
+      "titulo": "Una herida pequeña puede ocultar mucho",
+      "texto": "Las heridas punzantes, por agujas o punzones, dejan un orificio a veces invisible a primera vista, pero pueden producir lesiones profundas.",
+      "fuente": { "pagina": 4 }
+    },
+    {
+      "titulo": "El diafragma sube más de lo que crees",
+      "dato": "> 5 cm",
+      "texto": "En la espiración el diafragma se desplaza más de 5 cm. Por eso una herida torácica desde el 5.º espacio intercostal hacia abajo puede afectar a vísceras abdominales.",
+      "fuente": { "pagina": 10 }
+    },
+    {
+      "titulo": "La salida, mayor que la entrada",
+      "texto": "En el arma de fuego el orificio de salida es mayor que el de entrada y suele ser estrellado. La entrada es igual o menor que el calibre, salvo a muy corta distancia.",
+      "fuente": { "pagina": 16 }
+    },
+    {
+      "titulo": "Lo más frecuente aquí: escopetas de caza",
+      "texto": "En nuestro medio, la mayoría de las heridas por arma de fuego las causan armas largas de caza.",
+      "fuente": { "pagina": 15 }
+    },
+    {
+      "titulo": "Cornada en la pierna",
+      "dato": "65 %",
+      "texto": "La extremidad inferior concentra el 65 % de las heridas por asta de toro, más en el lado derecho. La región inguinal, un 10 %, arriesga los vasos femorales.",
+      "fuente": { "pagina": 21 }
+    },
+    {
+      "titulo": "Más quirófano que el trauma cerrado",
+      "texto": "Las heridas penetrantes siguen los principios del ATLS, pero precisan tratamiento quirúrgico con más frecuencia que el trauma cerrado.",
+      "fuente": { "pagina": 26 }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "comparacion",
+      "titulo": "Cuatro heridas por arma blanca",
+      "slides": [
+        {
+          "titulo": "Según cómo hiere el instrumento",
+          "tabla": {
+            "cols": ["Tipo", "Qué la produce", "Ejemplo"],
+            "filas": [
+              ["Punzante", "Punta sin filo", "Aguja, punzón"],
+              ["Incisa", "Filo de un instrumento cortante", "Cuchillo jamonero"],
+              ["Inciso-punzante", "Punta de un instrumento con filo", "La puñalada típica"],
+              ["Inciso-contusa", "Filo romo de un instrumento pesado", "El hachazo"]
+            ]
+          }
+        },
+        {
+          "titulo": "Y las defensivas",
+          "texto": "Suelen ser incisas y aparecen cuando la víctima intenta protegerse de la agresión. Tienen importancia médico-legal."
+        }
+      ],
+      "pie": "La punzante es la que más engaña: orificio mínimo, lesión profunda. #armablanca #traumapenetrante",
+      "fuente": { "pagina": 4 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Cuándo se opera de urgencia una herida por arma blanca",
+      "slides": [
+        {
+          "items": [
+            "Inestabilidad hemodinámica",
+            "Hemotórax de más de 1000-1500 cc",
+            "Evisceración o arma in situ",
+            "Sospecha de lesión de víscera hueca o sólida no apta para manejo no operatorio",
+            "Empeoramiento hemodinámico, respiratorio o peritonismo en el seguimiento"
+          ]
+        },
+        {
+          "titulo": "Si no hay indicación",
+          "texto": "El manejo no operatorio de las lesiones del tronco es seguro en centros con todos los medios. La angioembolización sirve para víscera sólida con sangrado activo y vasos de difícil acceso."
+        }
+      ],
+      "pie": "Primero la pregunta clave del algoritmo: ¿está estable? Si no, se busca el sangrado y se controla en quirófano. #urgencias #cirugia",
+      "fuente": { "pagina": 12 }
+    },
+    {
+      "tipo": "error",
+      "titulo": "Explorar con el dedo una herida torácica",
+      "slides": [
+        {
+          "titulo": "Nunca en el tórax",
+          "texto": "La exploración local de la herida no está indicada en las heridas torácicas. En el tórax: descartar lesiones de riesgo vital, radiografía con o sin E-FAST, o TC con contraste."
+        },
+        {
+          "titulo": "Dónde sí, y con qué criterio",
+          "texto": "En la pared abdominal anterior, con anestesia local y asepsia. Es penetrante si atraviesa la fascia anterior, la posterior y el peritoneo. Si es negativa, permite el alta precoz."
+        },
+        {
+          "titulo": "Sus límites",
+          "items": [
+            "Difícil en obesos, con hematomas o intoxicados",
+            "No es posible en heridas posteriores"
+          ]
+        }
+      ],
+      "pie": "Una exploración local negativa ahorra estancia, radiación y una laparotomía innecesaria. #exploracion #abdomen",
+      "fuente": { "pagina": 8 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Herida abdominal penetrante en paciente estable",
+      "slides": [
+        {
+          "items": [
+            "Exploración clínica seriada",
+            "TC con contraste: técnica de elección en centros con recursos",
+            "Laparoscopia exploradora si se sospecha lesión digestiva o diafragmática"
+          ]
+        },
+        {
+          "titulo": "El E-FAST aquí cojea",
+          "texto": "Se ha propuesto para cribar hemoperitoneo, pero tiene una alta tasa de falsos negativos. No es fiable para diagnosticar lesiones intraabdominales."
+        }
+      ],
+      "pie": "El TC con contraste tiene un valor predictivo negativo del 100 % en esta situación. #ecofast #tc",
+      "fuente": { "pagina": 11 }
+    },
+    {
+      "tipo": "numero",
+      "titulo": "Energía cinética = ½ m·v²",
+      "slides": [
+        {
+          "titulo": "La velocidad pesa más",
+          "texto": "La masa entra tal cual; la velocidad, al cuadrado. Por eso hoy se busca aumentar la velocidad de salida con pólvoras más eficaces, más que el calibre."
+        },
+        {
+          "titulo": "Otro factor: el cañón",
+          "texto": "A mayor longitud del cañón, mayor velocidad de salida del proyectil. Los fusiles llegan hasta 700 m/s y las armas de guerra superan los 762 m/s."
+        }
+      ],
+      "pie": "Más energía cinética significa más destrucción tisular: es lo que define a las heridas por arma de fuego. #balistica",
+      "fuente": { "pagina": 14 }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "Orificios más balas: número par",
+      "slides": [
+        {
+          "texto": "Para reconstruir el trayecto se une el orificio de entrada con el de salida, o con la bala localizada en la radiografía, colocando al paciente en la postura que tenía al recibir el disparo."
+        },
+        {
+          "titulo": "La cuenta",
+          "texto": "Orificios más proyectiles retenidos deben sumar un número par. Si sale impar, falta un orificio o una bala por encontrar."
+        }
+      ],
+      "pie": "Ojo con los cambios de dirección: la bala se desvía al chocar con estructuras duras como el hueso. #armadefuego",
+      "fuente": { "pagina": 16 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Herida en sedal: cuándo sí hay que operar",
+      "slides": [
+        {
+          "titulo": "Qué es",
+          "texto": "Una bala que atraviesa y deja un túnel limpio, con poca destrucción, un orificio de entrada y otro de salida. En general basta desinfectar, elevar y reposo."
+        },
+        {
+          "titulo": "Indicaciones quirúrgicas",
+          "items": [
+            "Penetración en una cavidad visceral",
+            "Sospecha de lesión de un paquete vascular, sangrado abundante o gran hematoma",
+            "Síndrome compartimental por hematoma en la pantorrilla: fasciotomía"
+          ]
+        }
+      ],
+      "pie": "La pantorrilla es un estuche aponeurótico inextensible: un hematoma ahí basta para comprimir. #sindromecompartimental",
+      "fuente": { "pagina": 18 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Lo que hace distinta a una cornada",
+      "slides": [
+        {
+          "items": [
+            "Varios trayectos en abanico",
+            "Gran destrucción tisular y necrosis muscular",
+            "Cuerpos extraños e inoculación masiva de gérmenes",
+            "Riesgo de tétanos",
+            "Lesiones contusas asociadas por proyección o pisoteo"
+          ]
+        },
+        {
+          "titulo": "Por eso",
+          "texto": "Se consideran siempre infectadas: profilaxis antitetánica, antibioterapia de amplio espectro y, a menudo, desbridamiento quirúrgico."
+        }
+      ],
+      "pie": "En España hay 20 a 25 heridos graves por asta de toro al año, la mayoría en festejos populares. #astadetoro",
+      "fuente": { "pagina": 22 }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "caso",
+      "gancho": "Puñalada bajo la mamila. Respira bien y está estable.",
+      "escenas": [
+        "Varón de 30 años, herida inciso-punzante en el 6.º espacio intercostal izquierdo.",
+        "Tensión y frecuencia normales. Radiografía de tórax sin hallazgos.",
+        "El residente quiere darle el alta porque la herida es torácica."
+      ],
+      "pregunta": "¿Qué hay que tener en cuenta?",
+      "opciones": [
+        "Que la herida torácica nunca afecta al abdomen",
+        "Que puede haber lesión abdominal por la excursión del diafragma",
+        "Que hay que explorar la herida con el dedo"
+      ],
+      "c": 1,
+      "explicacion": "El diafragma desciende más de 5 cm en la espiración: desde el 5.º espacio intercostal puede haber vísceras abdominales afectadas. Y la exploración local nunca está indicada en el tórax.",
+      "fuente": { "pagina": 10 }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "El cuchillo sigue clavado. ¿Lo sacas en el box?",
+      "escenas": [
+        "Mujer estable con un cuchillo clavado en el flanco.",
+        "El mango se mueve con cada respiración."
+      ],
+      "pregunta": "¿Dónde se extrae el arma?",
+      "opciones": [
+        "En urgencias, para explorar la herida",
+        "Bajo control quirúrgico",
+        "Se deja hasta que cicatrice alrededor"
+      ],
+      "c": 1,
+      "explicacion": "El arma in situ es indicación quirúrgica y se extrae bajo control quirúrgico. No siempre hay lesión visceral, así que puede hacerse por laparoscopia o toracoscopia.",
+      "fuente": { "pagina": 9 }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "Dos orificios en el muslo tras una cornada. ¿Cuál es la entrada?",
+      "escenas": [
+        "Corredor de encierro con dos heridas en la cara interna del muslo.",
+        "Una es amplia y desgarrada; la otra, bastante menor."
+      ],
+      "pregunta": "¿Qué dice la clase sobre las aberturas de una cornada?",
+      "opciones": [
+        "La salida casi siempre es la de menos extensión",
+        "La salida siempre es estrellada y mayor",
+        "Ambas tienen siempre el mismo tamaño"
+      ],
+      "c": 0,
+      "explicacion": "Justo al revés que en el arma de fuego: en la cornada con dos aberturas, la de salida casi siempre es menos extensa. La salida mayor y estrellada es propia del proyectil.",
+      "fuente": { "pagina": 22 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Piel intacta tras la embestida. ¿Alta?",
+      "escenas": [
+        "Varón volteado por un toro. Dolor abdominal difuso.",
+        "No hay herida visible en la piel.",
+        "Solo se queja del tobillo, que está muy hinchado."
+      ],
+      "pregunta": "¿Qué hay que sospechar?",
+      "opciones": [
+        "Una contusión sin importancia",
+        "Una cornada envainada con lesiones internas graves",
+        "Solo un esguince de tobillo"
+      ],
+      "c": 1,
+      "explicacion": "La cornada envainada deja la piel íntegra pero afecta a planos profundos y puede pasar desapercibida. Además, el paciente tiende a señalar la lesión más dolorosa, no la más grave.",
+      "fuente": { "pagina": 24 }
+    }
+  ]
+}

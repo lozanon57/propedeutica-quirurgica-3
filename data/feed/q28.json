@@ -1,0 +1,267 @@
+{
+  "id": "q28",
+  "emoji": "🧬",
+  "bio": "Biología tumoral, cascada metastásica, del pólipo al carcinoma, poliposis familiar, inestabilidad de microsatélites, GIST y biopsias.",
+  "historias": [
+    {
+      "titulo": "La biología es el rey",
+      "texto": "La frase de Blake Cady: la biología manda, la selección de casos es la reina y los detalles técnicos rara vez vencen a largo plazo a esas dos fuerzas.",
+      "fuente": { "pagina": 3 }
+    },
+    {
+      "titulo": "Diez años de pólipo a cáncer",
+      "dato": "10 años",
+      "texto": "Los pólipos tienen su pico de incidencia a los 50 años y el carcinoma a los 60. Sugiere un lapso de unos 10 años para completar la secuencia adenoma-carcinoma.",
+      "fuente": { "pagina": 9 }
+    },
+    {
+      "titulo": "In situ: la basal sigue intacta",
+      "texto": "La displasia y el carcinoma in situ son lesiones precursoras: la membrana basal está intacta. Al perder E-cadherina y ganar motilidad, el tumor se hace invasivo.",
+      "fuente": { "pagina": 4 }
+    },
+    {
+      "titulo": "Más de 100 pólipos",
+      "dato": "> 100",
+      "texto": "En la poliposis adenomatosa familiar aparecen más de 100 pólipos adenomatosos en colon y recto. Todos los pacientes acaban desarrollando un cáncer colorrectal.",
+      "fuente": { "pagina": 10 }
+    },
+    {
+      "titulo": "El GIST viene de Cajal",
+      "texto": "Antes se confundía con leiomiomas y sarcomas. Hoy se sabe que deriva de las células intersticiales de Cajal, los marcapasos intestinales.",
+      "fuente": { "pagina": 15 }
+    },
+    {
+      "titulo": "Nadie decide solo",
+      "texto": "Cirujanos, oncólogos médicos, radioterapeutas, radiólogos, patólogos, nutricionistas y psicólogos: el comité multidisciplinar diseña la estrategia de tratamiento.",
+      "fuente": { "pagina": 20 }
+    }
+  ],
+  "posts": [
+    {
+      "tipo": "comparacion",
+      "titulo": "Oncogenes y supresores: acelerador y freno",
+      "slides": [
+        {
+          "tabla": {
+            "cols": ["", "Oncogenes", "Genes supresores"],
+            "filas": [
+              ["Alteración", "Ganancia de función", "Pérdida de función"],
+              ["Ejemplos", "RAS, BRAF, EGFR, HER2, MYC", "APC, TP53, RB1, SMAD4"]
+            ]
+          }
+        },
+        {
+          "titulo": "Y además",
+          "items": [
+            "Reparación del ADN: MMR y BRCA1/2",
+            "Epigenética: hipermetilación que silencia supresores",
+            "Telomerasa: evasión de la senescencia"
+          ]
+        }
+      ],
+      "pie": "El daño de partida puede ser químico (tabaco), físico (UV, radiación ionizante) o biológico (HPV, virus de hepatitis, H. pylori). #biologiatumoral #oncogenes",
+      "fuente": { "pagina": 4 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "La cascada metastásica, paso a paso",
+      "slides": [
+        {
+          "items": [
+            "Invasión local",
+            "Intravasación",
+            "Supervivencia en la circulación",
+            "Extravasación",
+            "Colonización: nichos premetastásicos"
+          ]
+        },
+        {
+          "titulo": "Dos teorías",
+          "texto": "**Seed and soil** (Paget, 1889): interacción biológica entre célula y órgano, como mama-hueso. **Primer filtro capilar** (Ewing, 1928): factores mecánicos, como colon-hígado o sarcomas-pulmón."
+        }
+      ],
+      "pie": "Paget pone el acento en la tierra; Ewing, en la tubería. El colon drena al hígado por la porta, y el hígado es su primer filtro. #metastasis",
+      "fuente": { "pagina": 5 }
+    },
+    {
+      "tipo": "numero",
+      "titulo": "El tamaño del pólipo pesa",
+      "slides": [
+        {
+          "titulo": "Riesgo de cáncer",
+          "items": [
+            "Adenoma tubular menor de 1 cm: menos del 5 %",
+            "Entre 1 y 2 cm: más del 30 %",
+            "Adenoma velloso de más de 2 cm: más del 50 %"
+          ]
+        },
+        {
+          "titulo": "Cómo se quitan",
+          "texto": "Los pediculados se extirpan con un lazo que cauteriza. Los sésiles se elevan antes con una inyección submucosa de suero, y tienen más riesgo."
+        }
+      ],
+      "pie": "La displasia depende del tiempo que lleve el pólipo y de las mutaciones acumuladas. Por eso en un carcinoma invasivo aún se ven áreas de adenoma. #polipos #colon",
+      "fuente": { "pagina": 9 }
+    },
+    {
+      "tipo": "concepto",
+      "titulo": "Poliposis adenomatosa familiar en cuatro slides",
+      "slides": [
+        {
+          "titulo": "Herencia",
+          "texto": "Autosómica dominante, por mutación germinal del gen **APC** en el cromosoma 5 (5q21). Un 30 % son mutaciones de novo, sin historia familiar."
+        },
+        {
+          "titulo": "Una pista en el ojo",
+          "texto": "Hipertrofia congénita del epitelio pigmentario de la retina."
+        },
+        {
+          "titulo": "Los síndromes asociados",
+          "items": [
+            "Gardner: quistes epidérmicos, osteomas, desmoides, tumores periampulares",
+            "Turcot: tumores cerebrales"
+          ]
+        },
+        {
+          "titulo": "Tratamiento",
+          "texto": "Colectomía total con anastomosis ileorrectal, o coloproctectomía total con anastomosis ileoanal si hay muchos pólipos en el recto o más riesgo de cáncer rectal."
+        }
+      ],
+      "pie": "La variante por mutación en MYH es recesiva, con menos pólipos y más tardíos. #pafcolon #cancerhereditario",
+      "fuente": { "pagina": 10 }
+    },
+    {
+      "tipo": "sabias",
+      "titulo": "Inestabilidad de microsatélites: el corrector que falla",
+      "slides": [
+        {
+          "texto": "Los genes MMR (MLH1, MSH2, MSH6, PMS2…) corrigen los errores de replicación del ADN. Si fallan, aparece inestabilidad de microsatélites."
+        },
+        {
+          "titulo": "Dónde aparece",
+          "texto": "En el síndrome de Lynch y en un 15 % del cáncer colorrectal esporádico, la mayoría por metilación anormal del promotor de MLH1: la secuencia de ADN está íntegra."
+        }
+      ],
+      "pie": "Por eso a toda biopsia de cáncer colorrectal se le determina MMR o MSI. #msi #lynch",
+      "fuente": { "pagina": 12 }
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "GIST: dónde aparece y qué lo mueve",
+      "slides": [
+        {
+          "titulo": "Localización",
+          "tabla": {
+            "cols": ["Lugar", "Frecuencia"],
+            "filas": [
+              ["Estómago", "40-60 %"],
+              ["Intestino delgado", "30 %"],
+              ["Colon", "15 %"]
+            ]
+          }
+        },
+        {
+          "titulo": "Molecular",
+          "items": [
+            "Mutación de KIT en el 75 %",
+            "PDGFRA en el 10 %",
+            "Marcador inmunohistoquímico: CD117"
+          ]
+        }
+      ],
+      "pie": "Metastatiza al peritoneo y al hígado; a ganglios linfáticos, rara vez. Un 30 % se encuentra por casualidad. #gist",
+      "fuente": { "pagina": 16 }
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Imatinib en el GIST: cuándo",
+      "slides": [
+        {
+          "items": [
+            "Adyuvante: 1 año si riesgo intermedio, 3 años si alto",
+            "Neoadyuvante: localmente avanzados con resección muy mórbida",
+            "Irresecables: para hacerlos resecables",
+            "Irresecables y metastásicos: mantenimiento"
+          ]
+        },
+        {
+          "texto": "El imatinib es un inhibidor competitivo de KIT y PDGFRA. La base sigue siendo la cirugía con márgenes libres."
+        }
+      ],
+      "pie": "Un ejemplo de manual de tratamiento dirigido a la diana molecular del tumor. #gist #imatinib",
+      "fuente": { "pagina": 17 }
+    },
+    {
+      "tipo": "error",
+      "titulo": "Citología y histología no son lo mismo",
+      "slides": [
+        {
+          "titulo": "Tipos de biopsia",
+          "items": [
+            "PAAF: da citología, células sueltas",
+            "BAG: cilindro de tejido, da histología",
+            "Quirúrgica incisional: se toma una parte",
+            "Quirúrgica excisional: se quita la lesión entera"
+          ]
+        }
+      ],
+      "pie": "Error típico: pensar que una PAAF da la arquitectura del tejido. Para eso hace falta un cilindro o una pieza. #biopsia",
+      "fuente": { "pagina": 18 }
+    }
+  ],
+  "reels": [
+    {
+      "tipo": "caso",
+      "gancho": "22 años y el colon tapizado de pólipos.",
+      "escenas": [
+        "Colonoscopia en un joven por rectorragia: cientos de pólipos adenomatosos.",
+        "No hay antecedentes familiares conocidos.",
+        "En el fondo de ojo, hipertrofia del epitelio pigmentario de la retina."
+      ],
+      "pregunta": "¿Qué gen buscarías primero?",
+      "opciones": ["BRCA1", "APC", "KIT"],
+      "c": 1,
+      "explicacion": "Poliposis adenomatosa familiar: mutación germinal de APC. La falta de historia familiar no la descarta: un 30 % son mutaciones de novo.",
+      "fuente": { "pagina": 10 }
+    },
+    {
+      "tipo": "caso",
+      "gancho": "Una masa gástrica que tiñe para CD117.",
+      "escenas": [
+        "Varón de 63 años con hemorragia digestiva y una masa submucosa gástrica.",
+        "Células fusiformes; la inmunohistoquímica es positiva para CD117."
+      ],
+      "pregunta": "¿Qué diagnóstico y qué fármaco dirigido?",
+      "opciones": ["Linfoma: rituximab", "GIST: imatinib", "Adenocarcinoma: trastuzumab"],
+      "c": 1,
+      "explicacion": "CD117 es el marcador del KIT, mutado en el 75 % de los GIST. El imatinib inhibe KIT y PDGFRA, en adyuvancia, neoadyuvancia o enfermedad avanzada.",
+      "fuente": { "pagina": 15 }
+    },
+    {
+      "tipo": "trampa",
+      "gancho": "Cáncer de colon con metástasis hepáticas. ¿Por qué el hígado?",
+      "escenas": [
+        "Paciente con cáncer de sigma y tres metástasis hepáticas.",
+        "Te piden explicar el destino de las metástasis."
+      ],
+      "pregunta": "¿Qué teoría lo explica mejor?",
+      "opciones": ["Seed and soil, de Paget", "Primer filtro capilar, de Ewing", "Ninguna: es azar"],
+      "c": 1,
+      "explicacion": "Ewing se centra en factores mecánicos y anatómicos: el primer lecho capilar que encuentra la célula. Colon-hígado y sarcomas-pulmón son sus ejemplos. Paget explica afinidades como mama-hueso.",
+      "fuente": { "pagina": 5 }
+    },
+    {
+      "tipo": "mito",
+      "gancho": "Un pólipo pequeño no tiene importancia, ¿verdad?",
+      "escenas": [
+        "Colonoscopia de cribado: un adenoma velloso de 3 cm.",
+        "El paciente pregunta si lo pueden dejar para otro año."
+      ],
+      "pregunta": "¿Qué riesgo de cáncer tiene?",
+      "opciones": ["Menos del 5 %", "Alrededor del 10 %", "Más del 50 %"],
+      "c": 2,
+      "explicacion": "Adenoma velloso de más de 2 cm: riesgo de carcinoma superior al 50 %. Los tubulares menores de 1 cm están por debajo del 5 %. El tamaño y la histología pesan.",
+      "fuente": { "pagina": 9 }
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "id": "q13",
+  "lite": true,
+  "n": 13,
+  "tema": "Tema 13",
+  "titulo": "Infección quirúrgica",
+  "subtitulo": "Infección del sitio quirúrgico: clasificación CDC, fiebre postoperatoria, profilaxis y tratamiento",
+  "bloque": "infeccion",
+  "bloquesTemario": [
+    "Infección quirúrgica"
+  ],
+  "fuente": "INFECCION QUIRÚRGICA 2026-2027.pdf",
+  "glosario": [],
+  "test": [
+    {
+      "q": "Según la definición empleada en la clase, ¿cuál es el periodo de tiempo dentro del cual una infección relacionada con la incisión se considera infección del sitio quirúrgico cuando en la intervención se ha implantado material protésico?",
+      "o": [
+        "Dentro de los 7 días siguientes a la intervención",
+        "Dentro del año siguiente a la intervención",
+        "Dentro de los 30 días siguientes al alta hospitalaria",
+        "Dentro de los 6 meses siguientes a la intervención"
+      ],
+      "c": 1,
+      "e": [
+        "Siete días no recoge ni el plazo general de 30 días ni el ampliado para prótesis.",
+        "Con material protésico el periodo de vigilancia se extiende a un año. ISQ: hasta 30 días tras la cirugía, o hasta un año si se implantó material protésico.",
+        "Los 30 días se cuentan desde el procedimiento, no desde el alta, y además corresponden a la cirugía sin implante.",
+        "Seis meses no es un plazo recogido en la definición; el umbral es un año."
+      ],
+      "p": 2
+    },
+    {
+      "q": "Varón de 30 años intervenido de urgencia por una herida penetrante abdominal por arma blanca producida 6 horas antes. Según la clasificación por grado de contaminación de la herida que se presenta en la clase, ¿cómo se clasifica esta cirugía?",
+      "o": [
+        "Cirugía limpia",
+        "Cirugía limpia-contaminada",
+        "Cirugía contaminada",
+        "Cirugía sucia"
+      ],
+      "c": 3,
+      "e": [
+        "La cirugía limpia es electiva, sin entrada en cavidades ni inflamación.",
+        "La limpia-contaminada implica entrada controlada en cavidades con mínima violación de la técnica estéril, no un traumatismo.",
+        "El traumatismo penetrante solo se considera contaminado si tiene menos de 4 horas de evolución.",
+        "El traumatismo penetrante de más de 4 horas se clasifica como cirugía sucia, con tasas de infección superiores al 40 %. Traumatismo penetrante: menos de 4 horas, contaminada; más de 4 horas, sucia."
+      ],
+      "p": 40
+    },
+    {
+      "q": "Según la clase, ¿cuál es el microorganismo aislado con mayor frecuencia en la infección del sitio quirúrgico, que además coloniza de forma asintomática las fosas nasales y la piel de aproximadamente el 30 % de las personas sanas?",
+      "o": [
+        "Staphylococcus aureus",
+        "Escherichia coli",
+        "Streptococcus pyogenes",
+        "Bacteroides fragilis"
+      ],
+      "c": 0,
+      "e": [
+        "Staphylococcus aureus coloniza fosas nasales, piel y mucosas del 30 % de las personas sanas, es el más frecuente en la ISQ y el segundo en infecciones hospitalarias. La ISQ procede sobre todo de la flora cutánea; Staphylococcus aureus es el germen más frecuente.",
+        "Escherichia coli predomina en incisiones infrainguinales y en cirugía intracavitaria, pero no es el más frecuente globalmente.",
+        "Streptococcus pyogenes interesa por causar ISQ necrotizantes precoces, no por su frecuencia.",
+        "Bacteroides fragilis es un anaerobio propio de la cirugía colorrectal, no un colonizador cutáneo."
+      ],
+      "p": 39
+    },
+    {
+      "q": "En la fisiopatología de la infección del sitio quirúrgico, la contaminación bacteriana de la herida es un prerrequisito. ¿A partir de qué carga bacteriana se considera, según la clase, que la contaminación da lugar a infección?",
+      "o": [
+        "Más de 10^3 unidades formadoras de colonias por cm²",
+        "Más de 10^4 unidades formadoras de colonias por cm²",
+        "Más de 10^5 unidades formadoras de colonias por cm²",
+        "Más de 10^7 unidades formadoras de colonias por cm²"
+      ],
+      "c": 2,
+      "e": [
+        "10^3 tampoco alcanza el umbral señalado.",
+        "10^4 queda un orden de magnitud por debajo.",
+        "Por encima de 10^5 UFC por cm² se considera que la contaminación progresa a ISQ. La ISQ aparece cuando la contaminación supera 10^5 UFC por cm², modulada por la virulencia y las defensas.",
+        "10^7 es una cifra muy superior y no es el umbral que define la clase."
+      ],
+      "p": 33
+    },
+    {
+      "q": "Mujer de 55 años, a las 16 horas de una colecistectomía laparoscópica presenta 38,1 °C. Refiere dolor en los puertos y respira de forma superficial. Herida sin signos inflamatorios, abdomen blando y estado general conservado. ¿Cuál es la actitud más adecuada?",
+      "o": [
+        "Iniciar antibioterapia empírica de amplio espectro",
+        "Observación, analgesia y fomentar la ventilación profunda",
+        "Solicitar tomografía computarizada abdominal urgente",
+        "Extraer hemocultivos e iniciar amoxicilina-clavulánico"
+      ],
+      "c": 1,
+      "e": [
+        "El antibiótico empírico no está indicado en la fiebre de las primeras 24 horas, como subraya la clase.",
+        "Observación y tratamiento analgésico, que además permite respirar profundamente y revertir la atelectasia. Fiebre en las primeras 24 horas: atelectasia; observación y analgesia, sin antibiótico.",
+        "No hay datos que justifiquen una tomografía; un absceso no aparece a las 16 horas.",
+        "Hemocultivos y antibiótico suponen tratar una fiebre que en este periodo es casi siempre no infecciosa."
+      ],
+      "p": 27
+    },
+    {
+      "q": "Varón de 68 años con alergia grave a betalactámicos, programado para una prótesis de cadera. Se decide profilaxis antibiótica con vancomicina. ¿Cuándo debe iniciarse su administración respecto a la incisión?",
+      "o": [
+        "Entre 15 y 45 minutos antes de la incisión",
+        "En el momento de la incisión cutánea",
+        "Entre 60 y 120 minutos antes de la incisión",
+        "La noche anterior a la intervención"
+      ],
+      "c": 2,
+      "e": [
+        "Es el intervalo general, válido para fármacos como la cefazolina, pero no para la vancomicina.",
+        "Al iniciarla en la incisión los niveles tisulares llegarían tarde.",
+        "La vancomicina y las fluoroquinolonas se administran entre 60 y 120 minutos antes de la incisión. Profilaxis: 15-45 minutos antes de la incisión; vancomicina y fluoroquinolonas, 60-120 minutos antes.",
+        "La noche anterior es demasiado pronto y los niveles habrían descendido."
+      ],
+      "p": 58
+    },
+    {
+      "q": "Varón de 60 años, al 5.º día de una laparotomía presenta fiebre, eritema y calor en la herida con salida de material purulento por la piel. La exploración no muestra afectación de la fascia y el abdomen está blando. ¿Cuál es la medida de control de la fuente indicada?",
+      "o": [
+        "Apertura y drenaje de la herida",
+        "Drenaje percutáneo guiado por tomografía",
+        "Antibiótico oral sin manipular la herida",
+        "Aplicación de un apósito oclusivo y vigilancia"
+      ],
+      "c": 0,
+      "e": [
+        "Es una ISQ incisional superficial y la medida es la apertura de la herida con drenaje. ISQ incisional: control de la fuente mediante apertura de la herida; órgano o espacio: drenaje percutáneo, laparoscópico o abierto.",
+        "El drenaje percutáneo se reserva para la ISQ de órgano o espacio.",
+        "El antibiótico solo, sin control de la fuente, es insuficiente.",
+        "Un apósito oclusivo mantiene la colección cerrada."
+      ],
+      "p": 60
+    },
+    {
+      "q": "La profilaxis antibiótica no está indicada en todas las intervenciones quirúrgicas. Según los criterios expuestos en la clase, ¿en cuál de los siguientes pacientes podría prescindirse de la administración preoperatoria de antibióticos?",
+      "o": [
+        "Varón de 50 años, diabético, sometido a tiroidectomía de 90 minutos",
+        "Mujer de 45 años sometida a hernioplastia inguinal con malla",
+        "Mujer de 40 años en hemodiálisis sometida a exéresis de un quiste",
+        "Mujer sana de 35 años sometida a exéresis de un lipoma en 40 minutos"
+      ],
+      "c": 3,
+      "e": [
+        "La diabetes es una enfermedad crónica de base que actúa como factor de riesgo.",
+        "La malla es material protésico, y la profilaxis se indica cuando la infección tendría consecuencias graves.",
+        "La insuficiencia renal es un factor de riesgo adicional.",
+        "Cirugía limpia y breve, sin prótesis ni transfusión, en una paciente sin comorbilidad. Solo se omite la profilaxis si se cumplen todos: cirugía limpia, menos de 2 horas, sin transfusión, sin prótesis, sin factores de riesgo ni infección a distancia."
+      ],
+      "p": 57
+    },
+    {
+      "q": "Varón de 58 años en una duodenopancreatectomía cefálica que recibió cefazolina 30 minutos antes de la incisión. A las 4 horas de cirugía la intervención se prolonga y la hemorragia acumulada es de 1,8 litros. ¿Cuál es la conducta correcta respecto a la profilaxis?",
+      "o": [
+        "Mantener solo la dosis inicial preoperatoria",
+        "Prolongar la profilaxis durante 7 días",
+        "Administrar una dosis adicional del antibiótico",
+        "Iniciar tratamiento antibiótico empírico"
+      ],
+      "c": 2,
+      "e": [
+        "Con 4 horas y 1,8 litros de sangrado, los niveles tisulares serían insuficientes.",
+        "La profilaxis se suspende antes de 24 horas tras el procedimiento.",
+        "Cumple dos criterios de dosis adicional. Dosis adicional de profilaxis si la cirugía supera 3-4 horas, si se pierden más de 1-2 litros de sangre o si se acorta la vida media del antibiótico.",
+        "No hay infección que tratar; la necesidad es profiláctica."
+      ],
+      "p": 58
+    },
+    {
+      "q": "Varón de 47 años en tratamiento con corticoides y metotrexato, intervenido de sigmoidectomía laparoscópica de más de 3 horas. Al 4.º día tiene 38,5 °C, heridas sin eritema ni supuración, 14 500 leucocitos y PCR de 170; radiografía de tórax y sedimento normales. ¿Qué sospecha y qué actitud son más adecuadas?",
+      "o": [
+        "Atelectasia; fisioterapia respiratoria y analgesia",
+        "ISQ de órgano o espacio; tomografía y drenaje",
+        "Infección urinaria; cultivo de orina y fluoroquinolona",
+        "ISQ incisional superficial; apertura de las heridas"
+      ],
+      "c": 1,
+      "e": [
+        "La atelectasia es la causa típica de fiebre en las primeras 24 horas, y la radiografía es normal.",
+        "Tras una anastomosis colónica en un inmunodeprimido, la sospecha es un absceso intraabdominal, que se confirma con tomografía y se drena por vía percutánea, laparoscópica o abierta. Fiebre tardía con herida limpia y focos habituales descartados: sospechar ISQ de órgano o espacio y buscar la colección.",
+        "El sedimento es normal.",
+        "Las heridas no tienen eritema ni supuración."
+      ],
+      "p": 65
+    },
+    {
+      "q": "La microbiología de la infección del sitio quirúrgico depende de la localización de la incisión y de la víscera abierta. ¿En cuál de los siguientes procedimientos cabe esperar con mayor probabilidad participación de bacterias anaerobias?",
+      "o": [
+        "Mastectomía simple",
+        "Hernioplastia inguinal con malla",
+        "Artroplastia de rodilla",
+        "Resección anterior de recto"
+      ],
+      "c": 3,
+      "e": [
+        "La mastectomía también depende de la flora cutánea grampositiva.",
+        "La hernioplastia es cirugía limpia y los gérmenes esperables son estafilococos.",
+        "En la artroplastia de rodilla, aun siendo infrainguinal, el riesgo principal es la flora cutánea y no los anaerobios.",
+        "La cirugía colorrectal expone a la flora del tubo digestivo inferior, rica en anaerobios. Piel: cocos grampositivos; intracavitaria e infrainguinal: bacilos gramnegativos; colon, genital femenino y faringe: anaerobios."
+      ],
+      "p": 38
+    },
+    {
+      "q": "Entre las medidas que la Asociación Española de Cirujanos recomienda aplicar en todos los procedimientos para prevenir la infección del sitio quirúrgico, ¿cuál es la correcta respecto al vello de la zona operatoria?",
+      "o": [
+        "No eliminarlo o hacerlo con maquinilla eléctrica",
+        "Rasurarlo con cuchilla la noche anterior a la intervención",
+        "Rasurarlo con cuchilla en el quirófano tras la inducción",
+        "Rasurarlo con cuchilla y aplicar después povidona yodada"
+      ],
+      "c": 0,
+      "e": [
+        "Es la recomendación literal de la clase. No eliminar el vello, o hacerlo con maquinilla eléctrica; nunca rasurado con cuchilla.",
+        "El rasurado con cuchilla produce microlesiones que se colonizan, y hacerlo la víspera aumenta el tiempo de colonización.",
+        "Aunque sea inmediato, sigue siendo rasurado con cuchilla, que debe evitarse.",
+        "La antisepsia recomendada es con soluciones alcohólicas, preferentemente clorhexidina alcohólica, y no corrige el daño del rasurado."
+      ],
+      "p": 55
+    },
+    {
+      "q": "Varón de 52 años intervenido de una hernia inguinal estrangulada. A las 20 horas presenta fiebre de 39 °C, dolor desproporcionado en la herida, edema y ampollas cutáneas. Según la clase, ¿qué microorganismos pueden producir una ISQ tan precoz?",
+      "o": [
+        "Staphylococcus epidermidis o especies de Enterococcus",
+        "Escherichia coli o especies de Klebsiella",
+        "Staphylococcus aureus o Clostridium difficile",
+        "Streptococcus pyogenes o Clostridium perfringens"
+      ],
+      "c": 3,
+      "e": [
+        "Staphylococcus epidermidis y los enterococos son cocos grampositivos frecuentes, pero producen infecciones de evolución más lenta.",
+        "Los bacilos gramnegativos aparecen en cirugía intracavitaria e infrainguinal, sin carácter necrotizante tan precoz.",
+        "Staphylococcus aureus es el más frecuente en la ISQ, pero no se cita como causa de la forma precoz, y Clostridium difficile produce diarrea asociada a antibióticos.",
+        "Streptococcus pyogenes y Clostridium perfringens pueden causar ISQ necrotizantes a las 24 horas. Una ISQ en las primeras 24 horas con signos de necrosis sugiere Streptococcus pyogenes o Clostridium perfringens."
+      ],
+      "p": 21
+    },
+    {
+      "q": "En la planta de cirugía se revisan las gráficas de temperatura de varios pacientes operados. Según la definición que se da en la clase, ¿cuál de los siguientes registros cumple criterios de fiebre postoperatoria?",
+      "o": [
+        "Una sola toma de 38,6 °C el día de la intervención",
+        "Dos tomas de 38,2 °C separadas 6 horas el segundo día",
+        "Dos tomas de 38,4 °C separadas 2 horas el segundo día",
+        "Dos tomas de 38,5 °C separadas 6 horas el día de la cirugía"
+      ],
+      "c": 1,
+      "e": [
+        "Una sola toma no basta y además corresponde al día de la intervención.",
+        "Cumple el umbral, las dos tomas, la separación de 6 horas y la exclusión del día operatorio. Fiebre postoperatoria: 38 °C o más en dos tomas separadas 6 horas, excluido el día de la cirugía.",
+        "La separación de 2 horas es inferior a la exigida de 6 horas.",
+        "Aunque cumple umbral e intervalo, el día de la cirugía queda excluido de la definición."
+      ],
+      "p": 25
+    },
+    {
+      "q": "Mujer de 63 años, al 8.º día de una laparotomía, presenta drenaje purulento por la herida; en la reintervención se halla infección del tejido subcutáneo que se extiende a la fascia y al músculo, sin colección intraperitoneal. Según los criterios CDC/NHSN de la clase, ¿cómo se clasifica?",
+      "o": [
+        "ISQ incisional superficial",
+        "ISQ de órgano o espacio",
+        "ISQ incisional profunda",
+        "ISQ mixta superficial y profunda"
+      ],
+      "c": 2,
+      "e": [
+        "La infección no se limita a piel y subcutáneo.",
+        "No hay colección intraperitoneal ni afectación del órgano o espacio manipulado.",
+        "La afectación simultánea superficial y profunda se clasifica como incisional profunda. Si la infección afecta a la vez al plano superficial y al profundo, se clasifica como ISQ incisional profunda.",
+        "La categoría mixta no existe en la clasificación."
+      ],
+      "p": 18
+    }
+  ],
+  "cortas": [
+    {
+      "q": "Las infecciones relacionadas con la asistencia sanitaria son un problema de salud pública prioritario. Defina, en un máximo de veinte palabras, qué es una infección nosocomial y a partir de cuándo suele considerarse como tal.",
+      "r": "Infección adquirida durante el ingreso hospitalario que no estaba presente ni incubándose al ingresar; se considera así pasadas 48 horas",
+      "k": [
+        [
+          "hospital"
+        ],
+        [
+          "48"
+        ]
+      ],
+      "e": "El término nosocomial procede del latín nosocomium, que significa hospital, y la clase lo equipara a las infecciones relacionadas con la asistencia sanitaria (IRAS). La definición tiene dos componentes: la infección se adquiere durante la estancia en el hospital y no estaba presente, ni siquiera en periodo de incubación, en el momento del ingreso. Como criterio práctico, las infecciones que aparecen más de 48 horas después del ingreso suelen considerarse nosocomiales. Las más frecuentes son la respiratoria, la quirúrgica, la urinaria y la bacteriemia asociada a catéter vascular, y muchas de ellas están causadas por microorganismos resistentes a antibióticos. Se considera acertada la respuesta que recoja que la infección se adquiere en el hospital, que no estaba presente ni incubándose al ingreso y el umbral de 48 horas.",
+      "max": 24,
+      "p": 3
+    },
+    {
+      "q": "La clase resume en una fórmula de qué depende el riesgo de que una herida quirúrgica contaminada acabe en infección del sitio quirúrgico. Escriba, en un máximo de veinte palabras, esa relación.",
+      "r": "Riesgo de ISQ = dosis de contaminación bacteriana por virulencia, dividido entre las defensas del huésped",
+      "k": [
+        [
+          "bacterian"
+        ],
+        [
+          "virulenci"
+        ],
+        [
+          "defensa"
+        ]
+      ],
+      "e": "La contaminación bacteriana de la herida quirúrgica es inevitable, porque la cirugía es la apertura deliberada de estructuras anatómicas y atraviesa las barreras epiteliales naturales. Que esa contaminación progrese a infección depende de un equilibrio: el numerador lo forman la dosis de contaminación bacteriana y la virulencia del microorganismo, y el denominador, las defensas del huésped. Por eso la prevención actúa en los dos lados de la fórmula, reduciendo el inóculo con asepsia y antisepsia y aumentando la resistencia del huésped con buena técnica quirúrgica y profilaxis antibiótica. La clase añade que la carga bacteriana es el evento más relevante, con un umbral de 10^5 unidades formadoras de colonias por cm². Se considera acertada la respuesta que recoja la contaminación y la virulencia en el numerador y las defensas del huésped en el denominador.",
+      "max": 24,
+      "p": 33
+    },
+    {
+      "q": "La profilaxis antibiótica se dirige a contener el inóculo residual que no han controlado los protocolos de asepsia. Indique, en un máximo de veinte palabras, las dos situaciones generales en que está indicada según la clase.",
+      "r": "Cuando la probabilidad de infección es alta y cuando sus consecuencias serían catastróficas, como la infección protésica",
+      "k": [
+        [
+          "probabilidad"
+        ],
+        [
+          "catastrofic"
+        ]
+      ],
+      "e": "La profilaxis antibiótica no está indicada en todas las intervenciones: su objetivo es contener el inóculo residual que no se ha podido controlar con la aplicación estricta de los protocolos de asepsia perioperatoria. La clase la justifica en dos situaciones. La primera es cuando la probabilidad de infección es alta, lo que se relaciona con el grado de contaminación de la herida (limpia-contaminada, contaminada) y con los factores de riesgo del paciente. La segunda es cuando las consecuencias de una infección serían catastróficas aunque su probabilidad sea baja, como ocurre en la cirugía limpia con implante de material protésico. En las cirugías sucias el antibiótico deja de ser profilaxis y pasa a ser tratamiento. Se considera acertada la respuesta que recoja la alta probabilidad de infección y las consecuencias catastróficas de esta.",
+      "max": 24,
+      "p": 56
+    },
+    {
+      "q": "La clase agrupa las medidas de prevención de la infección del sitio quirúrgico en dos grandes grupos según su mecanismo. Nombre, en un máximo de veinte palabras, esos dos grupos.",
+      "r": "Medidas que reducen el inóculo bacteriano en la incisión y medidas que aumentan la resistencia del huésped",
+      "k": [
+        [
+          "inocul"
+        ],
+        [
+          "resistenci"
+        ]
+      ],
+      "e": "Las medidas de prevención se entienden mejor desde la fórmula del riesgo de infección. El primer grupo reduce el inóculo bacteriano en el lugar de la incisión hasta una magnitud que el propio paciente pueda eliminar: ducha con clorhexidina, antisepsia del campo, evitar el rasurado con cuchilla, lavado de manos y guantes, paños estériles y adherencia estricta a la técnica aséptica. El segundo grupo aumenta la resistencia del huésped, es decir, la capacidad de los tejidos para eliminar las bacterias que ya han atravesado la barrera: una técnica quirúrgica cuidadosa que evite espacios muertos, tejidos desvitalizados y hematomas, y la profilaxis antibiótica. La clase recuerda que hasta la mitad de las infecciones del sitio quirúrgico son evitables. Se considera acertada la respuesta que recoja la reducción del inóculo bacteriano y el aumento de la resistencia del huésped.",
+      "max": 24,
+      "p": 47
+    }
+  ],
+  "largas": [
+    {
+      "q": "Mujer de 66 años intervenida de hemicolectomía izquierda abierta. Al quinto día presenta fiebre de 38,6 °C, dolor y eritema en la laparotomía. Exponga, en un máximo de 350 palabras, la infección del sitio quirúrgico: su definición y plazos, la clasificación según profundidad, la clínica y el momento de aparición, la microbiología esperable según la localización y la estrategia de tratamiento.",
+      "guia": "Escribe primero tu respuesta (máximo 350 palabras) y después compárala con la respuesta modelo y la rúbrica.",
+      "modelo": "La infección del sitio quirúrgico es la infección relacionada con un procedimiento quirúrgico que se produce en la incisión o cerca de ella dentro de los 30 días siguientes a la intervención, o dentro del año si se ha implantado material protésico. Se diagnostica por drenaje purulento de la incisión o de un drenaje colocado en un órgano o espacio, por el aislamiento de microorganismos en cultivo de fluido o tejido y por la sintomatología. Supone una cuarta parte de las infecciones relacionadas con la asistencia sanitaria y prolonga el ingreso unos 11 días. Según su profundidad se clasifica en incisional superficial, que afecta a piel y tejido subcutáneo; incisional profunda, que alcanza la fascia y el músculo; y de órgano o espacio, como un absceso intraabdominal o una peritonitis. Las incisionales suponen alrededor del 80 %. La clínica depende de la profundidad: fiebre, dolor, signos inflamatorios, fluctuación, drenaje y leucocitosis; en la profunda puede haber crepitación y ampollas, y en la de órgano o espacio predominan los síntomas del órgano, como el íleo. Aparece característicamente hacia el cuarto o quinto día, como en esta paciente, aunque las formas necrotizantes por Streptococcus pyogenes o Clostridium perfringens pueden manifestarse a las 24 horas. La microbiología depende de la localización de la incisión y de la víscera abierta. La mayoría procede de la flora cutánea, con cocos grampositivos como Staphylococcus aureus, Staphylococcus epidermidis y enterococos; en la cirugía intracavitaria y en las incisiones infrainguinales aparecen bacilos gramnegativos como Escherichia coli y Klebsiella; y en la cirugía colorrectal, como esta hemicolectomía, son esperables las bacterias anaerobias. El tratamiento comienza con la identificación del patógeno mediante cultivo y con el control de la fuente: apertura de la herida en la infección incisional y drenaje percutáneo, laparoscópico o abierto en la de órgano o espacio. Se añade tratamiento antibiótico empírico inmediato, con desescalada en cuanto se conozca el antibiograma, y cuidado local de la herida hasta su cierre.",
+      "rubrica": [
+        {
+          "c": "Define la ISQ y sus plazos de 30 días o un año si hay prótesis",
+          "p": 1.7
+        },
+        {
+          "c": "Clasifica la ISQ en incisional superficial, incisional profunda y de órgano o espacio, con los planos de cada una",
+          "p": 1.7
+        },
+        {
+          "c": "Describe la clínica y su aparición típica al cuarto o quinto día, con la excepción de las formas necrotizantes precoces",
+          "p": 1.7
+        },
+        {
+          "c": "Relaciona la microbiología con la flora cutánea y la víscera abierta (cocos grampositivos, bacilos gramnegativos, anaerobios)",
+          "p": 1.7
+        },
+        {
+          "c": "Incluye la identificación del patógeno y el control de la fuente, con apertura de la herida o drenaje según la profundidad",
+          "p": 1.7
+        },
+        {
+          "c": "Completa el tratamiento con antibiótico empírico inmediato, desescalada y cuidado local de la herida",
+          "p": 1.5
+        }
+      ],
+      "p": 21
+    }
+  ]
+}
